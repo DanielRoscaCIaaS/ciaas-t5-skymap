@@ -6,14 +6,15 @@ CIaaS T5 tests whether spatial and seasonal context can reduce the number of can
 
 ## Current experiment
 
-Corrected Test 4E compares two task-equivalent inference arms on the same GPU model:
+V3 compared two inference arms on the same GPU model; V4 adds a third size-matched random control:
 
 1. **flat search** scores all 54 distinct candidate procedures;
-2. **T5→T3→T4 cascade** applies frozen contextual constraints and scores only the retained distinct candidates.
+2. **T5→T3→T4 cascade** applies frozen contextual constraints and scores only the retained distinct candidates;
+3. **random size-matched** scores a random subset of the same size for each case and seed.
 
-Both arms use the same cases, catalogue, cross-encoder, tokenizer, batch size, hardware and repetitions. The model emits a relevance logit for every query–candidate pair and top-1 routing accuracy is calculated from those logits. Gold-route retention, energy, elapsed time and candidate count are reported separately.
+All arms use the same cases, catalogue, cross-encoder, tokenizer, batch size, hardware and repetitions. The model emits a relevance logit for every query–candidate pair and top-1 routing accuracy is calculated from those logits. Gold-route retention, energy, elapsed time and candidate count are reported separately.
 
-The corrected benchmark is [`bridge_experiment/run_test4_energy_validation.py`](bridge_experiment/run_test4_energy_validation.py). It replaces the initial workload calibration, which repeated an identical prompt instead of scoring 54 distinct candidate hypotheses. The earlier 86.58% figure is archived as a calibration result. A replacement percentage will be reported after the corrected paired run completes.
+The corrected benchmark is [`bridge_experiment/run_test4_energy_validation.py`](bridge_experiment/run_test4_energy_validation.py). It replaces the initial workload calibration, which repeated an identical prompt instead of scoring 54 distinct candidate hypotheses. The earlier 86.58% figure is archived as a calibration result. V3 measured a 70.63% workload-energy reduction but failed the absolute accuracy gate. V4 GPU results are pending.
 
 ## Experiment separation
 
@@ -23,7 +24,8 @@ The OPT-125M files test whether semantic text serialization improves language-mo
 |---|---|---|
 | OPT-125M representation | Does semantic serialization improve LM loss and training energy? | Joint gate failed |
 | Test 4 deterministic cascade | Do frozen T5→T3→T4 constraints retain the expected route while pruning candidates? | Mechanics test completed |
-| Corrected Test 4E v3 | Does distinct-candidate pruning reduce GPU inference energy without reducing logit-derived top-1 accuracy? | Paired rerun required |
+| Test 4E v3 | Does distinct-candidate pruning reduce GPU inference energy while producing real ranking logits? | Completed: 70.63% workload-energy reduction; failed 75% absolute accuracy gate |
+| Controlled Test 4E v4 | Does CIaaS outperform size-matched random pruning at valid task accuracy? | Preregistered three-arm run |
 
 ## Dataset and files
 
@@ -39,5 +41,10 @@ The repository contains ten Romanian, ten Chinese and ten US comparative records
 ## Reporting rule
 
 Search-space reduction, task quality and measured GPU energy are independent KPIs. Candidate-count reduction is reported as energy reduction only after paired GPU measurement on the corrected benchmark.
+
+V4 preregisters top-1 ≥ 75% and requires CIaaS to exceed the size-matched random
+control on both top-1 and MRR. It additionally reports Recall@3, Recall@5,
+log-loss, Brier score, gold-score margin, paired energy confidence
+intervals and per-case top distractors.
 
 License: [Public Research Evaluation License](PUBLIC_RESEARCH_EVALUATION_LICENSE.md).
