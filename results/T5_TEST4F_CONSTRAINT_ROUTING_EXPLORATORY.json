@@ -1,0 +1,54 @@
+{
+  "test_id": "T5-TEST4F-CONSTRAINT-ROUTING-EXPLORATORY",
+  "status": "EXPLORATORY_NOT_VALIDATION",
+  "split": "in-sample; 8 distinct previously inspected cases",
+  "ranker_unchanged": false,
+  "constraint_layer_type": "replacement_ranker (deterministic symbolic scoring after candidate selection)",
+  "negation_handling": "Explicit Boolean evidence and season conditions; no natural language negation parser or separate LLM.",
+  "ambiguity_handling": "Explicit low-evidence abstention; missing and contradictory natural-language evidence are not modeled.",
+  "binary_feature_exhaustive_check": {
+    "passed": 128,
+    "total": 128,
+    "interpretation": "programmed logical invariants, not independent labels"
+  },
+  "energy_measurement": null,
+  "arm_means": {
+    "flat_54": {
+      "candidate_count": 54,
+      "top1": 1,
+      "mrr": 1,
+      "recall_at_3": 1,
+      "recall_at_5": 1,
+      "gold_retained": 1
+    },
+    "ciaas_cascade": {
+      "candidate_count": 15.875,
+      "top1": 1,
+      "mrr": 1,
+      "recall_at_3": 1,
+      "recall_at_5": 1,
+      "gold_retained": 1
+    },
+    "random_matched": {
+      "candidate_count": 15.875,
+      "top1": 0.3,
+      "mrr": 0.3,
+      "recall_at_3": 0.3,
+      "recall_at_5": 0.3,
+      "gold_retained": 0.3
+    }
+  },
+  "source": "T5_TEST4E_V5_TYPED_PROBE.json",
+  "independent_evaluation": false,
+  "transfer_diagnostic": {
+    "source": "T5_V5_CROSS_TASK_TRANSFER_DIAGNOSTIC.json",
+    "coarse_action_accuracy": 0.65,
+    "distinct_cases": 20,
+    "scope": "earlier controlled synthetic action scenarios; different target schema, not a Test4E held-out validation"
+  },
+  "limitations": [
+    "Task-specific rules authored after inspecting the original labels.",
+    "Flat and CIaaS reach identical accuracy; difference from random primarily reflects gold retention.",
+    "No new neural inference or GPU energy measurement."
+  ]
+}
