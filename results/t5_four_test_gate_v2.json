@@ -1,0 +1,68 @@
+{
+  "experiment": "CIaaS T5 FOUR-TEST GATE v2",
+  "dataset": "matched_v2",
+  "run_at": "2026-12-16T05:25:13.344Z",
+  "tests": [
+    {
+      "id": "T5-TEST1",
+      "name": "Matched Star Map 10-10-10 integrity",
+      "pass": true,
+      "metrics": {
+        "records": 30,
+        "cultures": {
+          "RO": 10,
+          "CN": 10,
+          "US": 10
+        },
+        "unchanged_evidence": true,
+        "identical_token_multiset": true
+      }
+    },
+    {
+      "id": "T5-TEST2",
+      "name": "GPU matched-representation semantic efficiency",
+      "pass": false,
+      "metrics": {
+        "seeds": 10,
+        "trainings": 30,
+        "baseline": {
+          "mean_test_loss": 4.144286299999999,
+          "mean_energy_wh": 0.0064984
+        },
+        "ciaas": {
+          "mean_test_loss": 4.2399702999999995,
+          "mean_energy_wh": 0.0064876000000000005
+        },
+        "scrambled": {
+          "mean_test_loss": 4.241206,
+          "mean_energy_wh": 0.006339600000000001
+        }
+      }
+    },
+    {
+      "id": "T5-TEST3",
+      "name": "T5 to T3 to T4 contextual routing",
+      "pass": true,
+      "metrics": {
+        "accuracy": 1,
+        "candidates_before": 54,
+        "mean_candidates_after": 3.6666666666666665
+      }
+    },
+    {
+      "id": "T5-TEST4",
+      "name": "Human Survival Sequence and sky-to-life triad",
+      "pass": true,
+      "metrics": {
+        "ablation_accuracy": 1,
+        "full_sequence_stability": 1,
+        "mean_search_reduction": 0.8703703703703706,
+        "triad": "Sky form transferred into human structure"
+      }
+    }
+  ],
+  "passed": 3,
+  "failed": 1,
+  "overall_pass": false,
+  "decision": "Dataset correction validated and the requested ten-seed experiment completed. The GPU joint quality-energy gate remains failed. Continue with a preregistered search-space benchmark using frozen holdout scenarios."
+}
