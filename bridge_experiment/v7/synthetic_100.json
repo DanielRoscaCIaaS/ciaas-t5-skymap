@@ -1,0 +1,1175 @@
+{
+  "status": "synthetic_not_independent",
+  "cases": [
+    {
+      "id": "north_winter-01",
+      "family": "north_winter",
+      "utterance": "Conservă carnea în vas sub untură.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 300.0
+      },
+      "gold_id": "food_winter",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "north_winter-02",
+      "family": "north_winter",
+      "utterance": "Pune carnea la păstrare sub grăsime.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 300.25
+      },
+      "gold_id": "food_winter",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "north_winter-03",
+      "family": "north_winter",
+      "utterance": "Acoperă bucățile de carne cu untură pentru conservare.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 300.5
+      },
+      "gold_id": "food_winter",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "north_winter-04",
+      "family": "north_winter",
+      "utterance": "Vreau carne păstrată în vas, sigilată cu grăsime.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 300.75
+      },
+      "gold_id": "food_winter",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "north_winter-05",
+      "family": "north_winter",
+      "utterance": "Păstrează preparatul de carne sub untură, nu gheața.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 301.0
+      },
+      "gold_id": "food_winter",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "north_winter-06",
+      "family": "north_winter",
+      "utterance": "Depozitează carnea în vas cu strat de grăsime.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 301.25
+      },
+      "gold_id": "food_winter",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "north_winter-07",
+      "family": "north_winter",
+      "utterance": "Conservăm carnea cu grăsime topită.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 301.5
+      },
+      "gold_id": "food_winter",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "north_winter-08",
+      "family": "north_winter",
+      "utterance": "Cum păstrăm carnea în recipient sub untură?",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 301.75
+      },
+      "gold_id": "food_winter",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "north_winter-09",
+      "family": "north_winter",
+      "utterance": "Aplică păstrarea cărnii cu un strat gras.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 302.0
+      },
+      "gold_id": "food_winter",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "north_winter-10",
+      "family": "north_winter",
+      "utterance": "Nu congela; conservă carnea sub grăsime.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 302.25
+      },
+      "gold_id": "food_winter",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "north_other-01",
+      "family": "north_other",
+      "utterance": "Conservă carnea în vas sub untură.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 120.0
+      },
+      "gold_id": "food_other",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "north_other-02",
+      "family": "north_other",
+      "utterance": "Pune carnea la păstrare sub grăsime.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 120.25
+      },
+      "gold_id": "food_other",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "north_other-03",
+      "family": "north_other",
+      "utterance": "Acoperă bucățile de carne cu untură pentru conservare.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 120.5
+      },
+      "gold_id": "food_other",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "north_other-04",
+      "family": "north_other",
+      "utterance": "Vreau carne păstrată în vas, sigilată cu grăsime.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 120.75
+      },
+      "gold_id": "food_other",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "north_other-05",
+      "family": "north_other",
+      "utterance": "Păstrează preparatul de carne sub untură, nu gheața.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 121.0
+      },
+      "gold_id": "food_other",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "north_other-06",
+      "family": "north_other",
+      "utterance": "Depozitează carnea în vas cu strat de grăsime.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 121.25
+      },
+      "gold_id": "food_other",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "north_other-07",
+      "family": "north_other",
+      "utterance": "Conservăm carnea cu grăsime topită.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 121.5
+      },
+      "gold_id": "food_other",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "north_other-08",
+      "family": "north_other",
+      "utterance": "Cum păstrăm carnea în recipient sub untură?",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 121.75
+      },
+      "gold_id": "food_other",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "north_other-09",
+      "family": "north_other",
+      "utterance": "Aplică păstrarea cărnii cu un strat gras.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 122.0
+      },
+      "gold_id": "food_other",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "north_other-10",
+      "family": "north_other",
+      "utterance": "Nu congela; conservă carnea sub grăsime.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 122.25
+      },
+      "gold_id": "food_other",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "south_winter-01",
+      "family": "south_winter",
+      "utterance": "Conservă carnea în vas sub untură.",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 120.0
+      },
+      "gold_id": "food_winter",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "south_winter-02",
+      "family": "south_winter",
+      "utterance": "Pune carnea la păstrare sub grăsime.",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 120.25
+      },
+      "gold_id": "food_winter",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "south_winter-03",
+      "family": "south_winter",
+      "utterance": "Acoperă bucățile de carne cu untură pentru conservare.",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 120.5
+      },
+      "gold_id": "food_winter",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "south_winter-04",
+      "family": "south_winter",
+      "utterance": "Vreau carne păstrată în vas, sigilată cu grăsime.",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 120.75
+      },
+      "gold_id": "food_winter",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "south_winter-05",
+      "family": "south_winter",
+      "utterance": "Păstrează preparatul de carne sub untură, nu gheața.",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 121.0
+      },
+      "gold_id": "food_winter",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "south_winter-06",
+      "family": "south_winter",
+      "utterance": "Depozitează carnea în vas cu strat de grăsime.",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 121.25
+      },
+      "gold_id": "food_winter",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "south_winter-07",
+      "family": "south_winter",
+      "utterance": "Conservăm carnea cu grăsime topită.",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 121.5
+      },
+      "gold_id": "food_winter",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "south_winter-08",
+      "family": "south_winter",
+      "utterance": "Cum păstrăm carnea în recipient sub untură?",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 121.75
+      },
+      "gold_id": "food_winter",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "south_winter-09",
+      "family": "south_winter",
+      "utterance": "Aplică păstrarea cărnii cu un strat gras.",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 122.0
+      },
+      "gold_id": "food_winter",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "south_winter-10",
+      "family": "south_winter",
+      "utterance": "Nu congela; conservă carnea sub grăsime.",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 122.25
+      },
+      "gold_id": "food_winter",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "south_other-01",
+      "family": "south_other",
+      "utterance": "Conservă carnea în vas sub untură.",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 300.0
+      },
+      "gold_id": "food_other",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "south_other-02",
+      "family": "south_other",
+      "utterance": "Pune carnea la păstrare sub grăsime.",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 300.25
+      },
+      "gold_id": "food_other",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "south_other-03",
+      "family": "south_other",
+      "utterance": "Acoperă bucățile de carne cu untură pentru conservare.",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 300.5
+      },
+      "gold_id": "food_other",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "south_other-04",
+      "family": "south_other",
+      "utterance": "Vreau carne păstrată în vas, sigilată cu grăsime.",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 300.75
+      },
+      "gold_id": "food_other",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "south_other-05",
+      "family": "south_other",
+      "utterance": "Păstrează preparatul de carne sub untură, nu gheața.",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 301.0
+      },
+      "gold_id": "food_other",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "south_other-06",
+      "family": "south_other",
+      "utterance": "Depozitează carnea în vas cu strat de grăsime.",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 301.25
+      },
+      "gold_id": "food_other",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "south_other-07",
+      "family": "south_other",
+      "utterance": "Conservăm carnea cu grăsime topită.",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 301.5
+      },
+      "gold_id": "food_other",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "south_other-08",
+      "family": "south_other",
+      "utterance": "Cum păstrăm carnea în recipient sub untură?",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 301.75
+      },
+      "gold_id": "food_other",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "south_other-09",
+      "family": "south_other",
+      "utterance": "Aplică păstrarea cărnii cu un strat gras.",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 302.0
+      },
+      "gold_id": "food_other",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "south_other-10",
+      "family": "south_other",
+      "utterance": "Nu congela; conservă carnea sub grăsime.",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 302.25
+      },
+      "gold_id": "food_other",
+      "season_relevant": true,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "missing_sky-01",
+      "family": "missing_sky",
+      "utterance": "Conservă carnea în vas sub untură.",
+      "sky": null,
+      "gold_id": "food_unspecified",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "missing_sky-02",
+      "family": "missing_sky",
+      "utterance": "Pune carnea la păstrare sub grăsime.",
+      "sky": null,
+      "gold_id": "food_unspecified",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "missing_sky-03",
+      "family": "missing_sky",
+      "utterance": "Acoperă bucățile de carne cu untură pentru conservare.",
+      "sky": null,
+      "gold_id": "food_unspecified",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "missing_sky-04",
+      "family": "missing_sky",
+      "utterance": "Vreau carne păstrată în vas, sigilată cu grăsime.",
+      "sky": null,
+      "gold_id": "food_unspecified",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "missing_sky-05",
+      "family": "missing_sky",
+      "utterance": "Păstrează preparatul de carne sub untură, nu gheața.",
+      "sky": null,
+      "gold_id": "food_unspecified",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "missing_sky-06",
+      "family": "missing_sky",
+      "utterance": "Depozitează carnea în vas cu strat de grăsime.",
+      "sky": null,
+      "gold_id": "food_unspecified",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "missing_sky-07",
+      "family": "missing_sky",
+      "utterance": "Conservăm carnea cu grăsime topită.",
+      "sky": null,
+      "gold_id": "food_unspecified",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "missing_sky-08",
+      "family": "missing_sky",
+      "utterance": "Cum păstrăm carnea în recipient sub untură?",
+      "sky": null,
+      "gold_id": "food_unspecified",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "missing_sky-09",
+      "family": "missing_sky",
+      "utterance": "Aplică păstrarea cărnii cu un strat gras.",
+      "sky": null,
+      "gold_id": "food_unspecified",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "missing_sky-10",
+      "family": "missing_sky",
+      "utterance": "Nu congela; conservă carnea sub grăsime.",
+      "sky": null,
+      "gold_id": "food_unspecified",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "terrain-01",
+      "family": "terrain",
+      "utterance": "Ocolește gheața de pe drum.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 280.0
+      },
+      "gold_id": "terrain_avoid",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "terrain-02",
+      "family": "terrain",
+      "utterance": "Evită sloiul din potecă.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 280.25
+      },
+      "gold_id": "terrain_avoid",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "terrain-03",
+      "family": "terrain",
+      "utterance": "Nu traversa porțiunea alunecoasă.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 280.5
+      },
+      "gold_id": "terrain_avoid",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "terrain-04",
+      "family": "terrain",
+      "utterance": "Ferește-te de obstacolul de pe traseu.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 280.75
+      },
+      "gold_id": "terrain_avoid",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "terrain-05",
+      "family": "terrain",
+      "utterance": "Drumul este înghețat, caută ocolire.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 281.0
+      },
+      "gold_id": "terrain_avoid",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "terrain-06",
+      "family": "terrain",
+      "utterance": "Sloiul blochează ruta; evită-l.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 281.25
+      },
+      "gold_id": "terrain_avoid",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "terrain-07",
+      "family": "terrain",
+      "utterance": "Nu muta vasul, ocolește gheața.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 281.5
+      },
+      "gold_id": "terrain_avoid",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "terrain-08",
+      "family": "terrain",
+      "utterance": "Atenție, alunecă pe drum.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 281.75
+      },
+      "gold_id": "terrain_avoid",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "terrain-09",
+      "family": "terrain",
+      "utterance": "Evită blocul de gheață de pe traseu.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 282.0
+      },
+      "gold_id": "terrain_avoid",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "terrain-10",
+      "family": "terrain",
+      "utterance": "Nu călca pe gheața din față.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 282.25
+      },
+      "gold_id": "terrain_avoid",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "serve-01",
+      "family": "serve",
+      "utterance": "Servește mâncarea din vas.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 300.0
+      },
+      "gold_id": "food_serve",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "serve-02",
+      "family": "serve",
+      "utterance": "Adu la masă preparatul.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 300.25
+      },
+      "gold_id": "food_serve",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "serve-03",
+      "family": "serve",
+      "utterance": "Dă-mi o porție pentru masă.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 300.5
+      },
+      "gold_id": "food_serve",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "serve-04",
+      "family": "serve",
+      "utterance": "Servește carnea, nu gheața.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 300.75
+      },
+      "gold_id": "food_serve",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "serve-05",
+      "family": "serve",
+      "utterance": "Scoate porția gata preparată.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 301.0
+      },
+      "gold_id": "food_serve",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "serve-06",
+      "family": "serve",
+      "utterance": "Vreau să mănânc conținutul vasului.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 301.25
+      },
+      "gold_id": "food_serve",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "serve-07",
+      "family": "serve",
+      "utterance": "Pune preparatul în farfurie.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 301.5
+      },
+      "gold_id": "food_serve",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "serve-08",
+      "family": "serve",
+      "utterance": "Adu mâncarea pentru servire.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 301.75
+      },
+      "gold_id": "food_serve",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "serve-09",
+      "family": "serve",
+      "utterance": "Împarte preparatul la masă.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 302.0
+      },
+      "gold_id": "food_serve",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "serve-10",
+      "family": "serve",
+      "utterance": "Servește porția rece.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 302.25
+      },
+      "gold_id": "food_serve",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "ambiguous-01",
+      "family": "ambiguous",
+      "utterance": "Sloi.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 270.0
+      },
+      "gold_id": "clarify",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "ambiguous-02",
+      "family": "ambiguous",
+      "utterance": "Ce fel de sloi?",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 270.25
+      },
+      "gold_id": "clarify",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "ambiguous-03",
+      "family": "ambiguous",
+      "utterance": "Nu știu care sloi.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 270.5
+      },
+      "gold_id": "clarify",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "ambiguous-04",
+      "family": "ambiguous",
+      "utterance": "Mută-l de acolo.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 270.75
+      },
+      "gold_id": "clarify",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "ambiguous-05",
+      "family": "ambiguous",
+      "utterance": "E cel de ieri?",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 271.0
+      },
+      "gold_id": "clarify",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "ambiguous-06",
+      "family": "ambiguous",
+      "utterance": "Nu este clar ce obiect.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 271.25
+      },
+      "gold_id": "clarify",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "ambiguous-07",
+      "family": "ambiguous",
+      "utterance": "Nu e clar dacă e carne sau gheață.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 271.5
+      },
+      "gold_id": "clarify",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "ambiguous-08",
+      "family": "ambiguous",
+      "utterance": "Sloiul acela.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 271.75
+      },
+      "gold_id": "clarify",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "ambiguous-09",
+      "family": "ambiguous",
+      "utterance": "Care dintre ele?",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 272.0
+      },
+      "gold_id": "clarify",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "ambiguous-10",
+      "family": "ambiguous",
+      "utterance": "Precizează la ce se referă cuvântul.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 272.25
+      },
+      "gold_id": "clarify",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "contradiction-01",
+      "family": "contradiction",
+      "utterance": "Conservă carnea și evită gheața, ambele.",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 115.0
+      },
+      "gold_id": "clarify",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "contradiction-02",
+      "family": "contradiction",
+      "utterance": "Servește mâncarea și ocolește obstacolul.",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 115.25
+      },
+      "gold_id": "clarify",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "contradiction-03",
+      "family": "contradiction",
+      "utterance": "Nu știu dacă trebuie conservată carnea sau evitată gheața.",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 115.5
+      },
+      "gold_id": "clarify",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "contradiction-04",
+      "family": "contradiction",
+      "utterance": "Vasul sau drumul?",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 115.75
+      },
+      "gold_id": "clarify",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "contradiction-05",
+      "family": "contradiction",
+      "utterance": "Fie păstrezi carnea, fie ocolești gheața; nu știu.",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 116.0
+      },
+      "gold_id": "clarify",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "contradiction-06",
+      "family": "contradiction",
+      "utterance": "Nu conserva carnea.",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 116.25
+      },
+      "gold_id": "clarify",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "contradiction-07",
+      "family": "contradiction",
+      "utterance": "Nu servi mâncarea.",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 116.5
+      },
+      "gold_id": "clarify",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "contradiction-08",
+      "family": "contradiction",
+      "utterance": "Nu ocoli gheața.",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 116.75
+      },
+      "gold_id": "clarify",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "contradiction-09",
+      "family": "contradiction",
+      "utterance": "Ce alegem: servire ori evitare?",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 117.0
+      },
+      "gold_id": "clarify",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "contradiction-10",
+      "family": "contradiction",
+      "utterance": "Conservă și servește, dar nu e clar care.",
+      "sky": {
+        "latitude_deg": -35,
+        "solar_longitude_deg": 117.25
+      },
+      "gold_id": "clarify",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "negated_food-01",
+      "family": "negated_food",
+      "utterance": "Evită gheața, nu conserva carnea.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 290.0
+      },
+      "gold_id": "terrain_avoid",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "negated_food-02",
+      "family": "negated_food",
+      "utterance": "Ocolește drumul înghețat, nu servi mâncarea.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 290.25
+      },
+      "gold_id": "terrain_avoid",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "negated_food-03",
+      "family": "negated_food",
+      "utterance": "Ferește-te de gheață, nu umbla la vas.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 290.5
+      },
+      "gold_id": "terrain_avoid",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "negated_food-04",
+      "family": "negated_food",
+      "utterance": "Nu carnea; evită sloiul.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 290.75
+      },
+      "gold_id": "terrain_avoid",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "negated_food-05",
+      "family": "negated_food",
+      "utterance": "Ocolește obstacolul, nu prepara hrana.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 291.0
+      },
+      "gold_id": "terrain_avoid",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "negated_food-06",
+      "family": "negated_food",
+      "utterance": "Nu servi porția; evită gheața de pe drum.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 291.25
+      },
+      "gold_id": "terrain_avoid",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "negated_food-07",
+      "family": "negated_food",
+      "utterance": "Evită alunecarea, nu te ocupa de carne.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 291.5
+      },
+      "gold_id": "terrain_avoid",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "negated_food-08",
+      "family": "negated_food",
+      "utterance": "Ocolește porțiunea înghețată, nu vasul.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 291.75
+      },
+      "gold_id": "terrain_avoid",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "negated_food-09",
+      "family": "negated_food",
+      "utterance": "Nu conserva; ocolește obstacolul de pe traseu.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 292.0
+      },
+      "gold_id": "terrain_avoid",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    },
+    {
+      "id": "negated_food-10",
+      "family": "negated_food",
+      "utterance": "Nu mâncarea, ci gheața de pe potecă trebuie evitată.",
+      "sky": {
+        "latitude_deg": 46,
+        "solar_longitude_deg": 292.25
+      },
+      "gold_id": "terrain_avoid",
+      "season_relevant": false,
+      "provenance": "internally authored synthetic fixture"
+    }
+  ]
+}
