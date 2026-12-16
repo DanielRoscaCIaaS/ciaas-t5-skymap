@@ -1,5 +1,7 @@
 # CIaaS T5 SkyMap — local research dataset
 
+License: [Public Research Evaluation License](PUBLIC_RESEARCH_EVALUATION_LICENSE.md) — non-commercial; no model-training or dataset-redistribution rights. Commercial licensing is available only under a separate written agreement.
+
 Status date: 2026-12-16 (Europe/Bucharest)
 
 This directory is an exploratory research workspace. The 10–10–10 package is prepared for reproducible execution in GitHub, Colab and Kaggle. No email or community contact has been made.
