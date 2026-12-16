@@ -1,0 +1,18 @@
+{
+  "query_set_id": "T5-P2-P8-RETRIEVAL-QUERIES-v1",
+  "construction": "Manually paraphrased from bounded T4 shared problems and processes; target names omitted from query text.",
+  "queries": [
+    {"query_id":"Q01","target_pair_id":"SF-01","text":"winter meat reserve made by cooking animal meat and sealing it beneath rendered fat in a storage vessel"},
+    {"query_id":"Q02","target_pair_id":"SF-02","text":"winter meat preservation using salt followed by air drying and sometimes smoke"},
+    {"query_id":"Q03","target_pair_id":"SF-03","text":"seasonal vegetables preserved through a maintained salt brine and fermentation"},
+    {"query_id":"Q04","target_pair_id":"SF-04","text":"cabbage stored for winter through salting brining and controlled fermentation"},
+    {"query_id":"Q05","target_pair_id":"SF-11","text":"fatty pork made durable by salting drying and smoking"},
+    {"query_id":"Q06","target_pair_id":"SF-12","text":"grain transformed and preserved through fermentation as a traditional drink"},
+    {"query_id":"Q07","target_pair_id":"SF-16","text":"orchard fruit preserved by long reduction into a dense spread"},
+    {"query_id":"Q08","target_pair_id":"SF-17","text":"whole muscle meat preserved and flavored with curing drying and seasoning"},
+    {"query_id":"Q09","target_pair_id":"SF-19","text":"cucumbers kept through brine driven lactic fermentation"},
+    {"query_id":"Q10","target_pair_id":"SF-20","text":"quince juice preserved as a set pectin rich gel"},
+    {"query_id":"Q11","target_pair_id":"SF-21","text":"autumn peppers and vegetables roasted concentrated and stored as a preserve"}
+  ]
+}
+

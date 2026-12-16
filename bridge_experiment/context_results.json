@@ -1,0 +1,853 @@
+{
+  "experiment_id": "T5-T3-T4-CONTEXT-SEARCH-v1",
+  "status": "exploratory_rule_based_context_benchmark",
+  "scenario_set_id": "T5-T3-T4-CONTEXT-v1",
+  "invariants": [
+    "same scenarios",
+    "same observed variables",
+    "same candidate registry",
+    "only map-link policy differs"
+  ],
+  "results": [
+    {
+      "scenario_id": "C01",
+      "arm": "flat_baseline",
+      "predicted_sense": "frozen_water",
+      "predicted_action": "terrain_hazard",
+      "target_sense": "frozen_water",
+      "target_action": "terrain_hazard",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C01",
+      "arm": "isolated_maps",
+      "predicted_sense": "frozen_water",
+      "predicted_action": "terrain_hazard",
+      "target_sense": "frozen_water",
+      "target_action": "terrain_hazard",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C01",
+      "arm": "linked_maps",
+      "predicted_sense": "frozen_water",
+      "predicted_action": "terrain_hazard",
+      "target_sense": "frozen_water",
+      "target_action": "terrain_hazard",
+      "correct": true,
+      "candidates_evaluated": 5
+    },
+    {
+      "scenario_id": "C01",
+      "arm": "scrambled_links",
+      "predicted_sense": "preserved_food",
+      "predicted_action": "retrieve_p8_food",
+      "target_sense": "frozen_water",
+      "target_action": "terrain_hazard",
+      "correct": false,
+      "candidates_evaluated": 11
+    },
+    {
+      "scenario_id": "C02",
+      "arm": "flat_baseline",
+      "predicted_sense": "frozen_water",
+      "predicted_action": "terrain_hazard",
+      "target_sense": "frozen_water",
+      "target_action": "terrain_hazard",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C02",
+      "arm": "isolated_maps",
+      "predicted_sense": "frozen_water",
+      "predicted_action": "terrain_hazard",
+      "target_sense": "frozen_water",
+      "target_action": "terrain_hazard",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C02",
+      "arm": "linked_maps",
+      "predicted_sense": "frozen_water",
+      "predicted_action": "terrain_hazard",
+      "target_sense": "frozen_water",
+      "target_action": "terrain_hazard",
+      "correct": true,
+      "candidates_evaluated": 5
+    },
+    {
+      "scenario_id": "C02",
+      "arm": "scrambled_links",
+      "predicted_sense": "preserved_food",
+      "predicted_action": "retrieve_p8_food",
+      "target_sense": "frozen_water",
+      "target_action": "terrain_hazard",
+      "correct": false,
+      "candidates_evaluated": 11
+    },
+    {
+      "scenario_id": "C03",
+      "arm": "flat_baseline",
+      "predicted_sense": "frozen_water",
+      "predicted_action": "terrain_hazard",
+      "target_sense": "frozen_water",
+      "target_action": "terrain_hazard",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C03",
+      "arm": "isolated_maps",
+      "predicted_sense": "frozen_water",
+      "predicted_action": "terrain_hazard",
+      "target_sense": "frozen_water",
+      "target_action": "terrain_hazard",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C03",
+      "arm": "linked_maps",
+      "predicted_sense": "frozen_water",
+      "predicted_action": "terrain_hazard",
+      "target_sense": "frozen_water",
+      "target_action": "terrain_hazard",
+      "correct": true,
+      "candidates_evaluated": 5
+    },
+    {
+      "scenario_id": "C03",
+      "arm": "scrambled_links",
+      "predicted_sense": "preserved_food",
+      "predicted_action": "retrieve_p8_food",
+      "target_sense": "frozen_water",
+      "target_action": "terrain_hazard",
+      "correct": false,
+      "candidates_evaluated": 11
+    },
+    {
+      "scenario_id": "C04",
+      "arm": "flat_baseline",
+      "predicted_sense": "frozen_water",
+      "predicted_action": "terrain_hazard",
+      "target_sense": "frozen_water",
+      "target_action": "terrain_hazard",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C04",
+      "arm": "isolated_maps",
+      "predicted_sense": "frozen_water",
+      "predicted_action": "terrain_hazard",
+      "target_sense": "frozen_water",
+      "target_action": "terrain_hazard",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C04",
+      "arm": "linked_maps",
+      "predicted_sense": "frozen_water",
+      "predicted_action": "terrain_hazard",
+      "target_sense": "frozen_water",
+      "target_action": "terrain_hazard",
+      "correct": true,
+      "candidates_evaluated": 5
+    },
+    {
+      "scenario_id": "C04",
+      "arm": "scrambled_links",
+      "predicted_sense": "preserved_food",
+      "predicted_action": "retrieve_p8_food",
+      "target_sense": "frozen_water",
+      "target_action": "terrain_hazard",
+      "correct": false,
+      "candidates_evaluated": 11
+    },
+    {
+      "scenario_id": "C05",
+      "arm": "flat_baseline",
+      "predicted_sense": "frozen_water",
+      "predicted_action": "terrain_hazard",
+      "target_sense": "frozen_water",
+      "target_action": "terrain_hazard",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C05",
+      "arm": "isolated_maps",
+      "predicted_sense": "frozen_water",
+      "predicted_action": "terrain_hazard",
+      "target_sense": "frozen_water",
+      "target_action": "terrain_hazard",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C05",
+      "arm": "linked_maps",
+      "predicted_sense": "frozen_water",
+      "predicted_action": "terrain_hazard",
+      "target_sense": "frozen_water",
+      "target_action": "terrain_hazard",
+      "correct": true,
+      "candidates_evaluated": 5
+    },
+    {
+      "scenario_id": "C05",
+      "arm": "scrambled_links",
+      "predicted_sense": "preserved_food",
+      "predicted_action": "retrieve_p8_food",
+      "target_sense": "frozen_water",
+      "target_action": "terrain_hazard",
+      "correct": false,
+      "candidates_evaluated": 11
+    },
+    {
+      "scenario_id": "C06",
+      "arm": "flat_baseline",
+      "predicted_sense": "preserved_food",
+      "predicted_action": "retrieve_p8_food",
+      "target_sense": "preserved_food",
+      "target_action": "retrieve_p8_food",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C06",
+      "arm": "isolated_maps",
+      "predicted_sense": "preserved_food",
+      "predicted_action": "retrieve_p8_food",
+      "target_sense": "preserved_food",
+      "target_action": "retrieve_p8_food",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C06",
+      "arm": "linked_maps",
+      "predicted_sense": "preserved_food",
+      "predicted_action": "retrieve_p8_food",
+      "target_sense": "preserved_food",
+      "target_action": "retrieve_p8_food",
+      "correct": true,
+      "candidates_evaluated": 4
+    },
+    {
+      "scenario_id": "C06",
+      "arm": "scrambled_links",
+      "predicted_sense": "frozen_water",
+      "predicted_action": "terrain_hazard",
+      "target_sense": "preserved_food",
+      "target_action": "retrieve_p8_food",
+      "correct": false,
+      "candidates_evaluated": 11
+    },
+    {
+      "scenario_id": "C07",
+      "arm": "flat_baseline",
+      "predicted_sense": "preserved_food",
+      "predicted_action": "retrieve_p8_food",
+      "target_sense": "preserved_food",
+      "target_action": "retrieve_p8_food",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C07",
+      "arm": "isolated_maps",
+      "predicted_sense": "preserved_food",
+      "predicted_action": "retrieve_p8_food",
+      "target_sense": "preserved_food",
+      "target_action": "retrieve_p8_food",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C07",
+      "arm": "linked_maps",
+      "predicted_sense": "preserved_food",
+      "predicted_action": "retrieve_p8_food",
+      "target_sense": "preserved_food",
+      "target_action": "retrieve_p8_food",
+      "correct": true,
+      "candidates_evaluated": 4
+    },
+    {
+      "scenario_id": "C07",
+      "arm": "scrambled_links",
+      "predicted_sense": "frozen_water",
+      "predicted_action": "terrain_hazard",
+      "target_sense": "preserved_food",
+      "target_action": "retrieve_p8_food",
+      "correct": false,
+      "candidates_evaluated": 11
+    },
+    {
+      "scenario_id": "C08",
+      "arm": "flat_baseline",
+      "predicted_sense": "preserved_food",
+      "predicted_action": "retrieve_p8_food",
+      "target_sense": "preserved_food",
+      "target_action": "retrieve_p8_food",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C08",
+      "arm": "isolated_maps",
+      "predicted_sense": "preserved_food",
+      "predicted_action": "retrieve_p8_food",
+      "target_sense": "preserved_food",
+      "target_action": "retrieve_p8_food",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C08",
+      "arm": "linked_maps",
+      "predicted_sense": "preserved_food",
+      "predicted_action": "retrieve_p8_food",
+      "target_sense": "preserved_food",
+      "target_action": "retrieve_p8_food",
+      "correct": true,
+      "candidates_evaluated": 4
+    },
+    {
+      "scenario_id": "C08",
+      "arm": "scrambled_links",
+      "predicted_sense": "frozen_water",
+      "predicted_action": "terrain_hazard",
+      "target_sense": "preserved_food",
+      "target_action": "retrieve_p8_food",
+      "correct": false,
+      "candidates_evaluated": 11
+    },
+    {
+      "scenario_id": "C09",
+      "arm": "flat_baseline",
+      "predicted_sense": "preserved_food",
+      "predicted_action": "retrieve_p8_food",
+      "target_sense": "preserved_food",
+      "target_action": "retrieve_p8_food",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C09",
+      "arm": "isolated_maps",
+      "predicted_sense": "preserved_food",
+      "predicted_action": "retrieve_p8_food",
+      "target_sense": "preserved_food",
+      "target_action": "retrieve_p8_food",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C09",
+      "arm": "linked_maps",
+      "predicted_sense": "preserved_food",
+      "predicted_action": "retrieve_p8_food",
+      "target_sense": "preserved_food",
+      "target_action": "retrieve_p8_food",
+      "correct": true,
+      "candidates_evaluated": 17
+    },
+    {
+      "scenario_id": "C09",
+      "arm": "scrambled_links",
+      "predicted_sense": "frozen_water",
+      "predicted_action": "terrain_hazard",
+      "target_sense": "preserved_food",
+      "target_action": "retrieve_p8_food",
+      "correct": false,
+      "candidates_evaluated": 11
+    },
+    {
+      "scenario_id": "C10",
+      "arm": "flat_baseline",
+      "predicted_sense": "preserved_food",
+      "predicted_action": "retrieve_p8_food",
+      "target_sense": "preserved_food",
+      "target_action": "retrieve_p8_food",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C10",
+      "arm": "isolated_maps",
+      "predicted_sense": "preserved_food",
+      "predicted_action": "retrieve_p8_food",
+      "target_sense": "preserved_food",
+      "target_action": "retrieve_p8_food",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C10",
+      "arm": "linked_maps",
+      "predicted_sense": "preserved_food",
+      "predicted_action": "retrieve_p8_food",
+      "target_sense": "preserved_food",
+      "target_action": "retrieve_p8_food",
+      "correct": true,
+      "candidates_evaluated": 17
+    },
+    {
+      "scenario_id": "C10",
+      "arm": "scrambled_links",
+      "predicted_sense": "frozen_water",
+      "predicted_action": "terrain_hazard",
+      "target_sense": "preserved_food",
+      "target_action": "retrieve_p8_food",
+      "correct": false,
+      "candidates_evaluated": 11
+    },
+    {
+      "scenario_id": "C11",
+      "arm": "flat_baseline",
+      "predicted_sense": "ambiguous",
+      "predicted_action": "acquire_context",
+      "target_sense": "ambiguous",
+      "target_action": "acquire_context",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C11",
+      "arm": "isolated_maps",
+      "predicted_sense": "ambiguous",
+      "predicted_action": "acquire_context",
+      "target_sense": "ambiguous",
+      "target_action": "acquire_context",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C11",
+      "arm": "linked_maps",
+      "predicted_sense": "ambiguous",
+      "predicted_action": "acquire_context",
+      "target_sense": "ambiguous",
+      "target_action": "acquire_context",
+      "correct": true,
+      "candidates_evaluated": 28
+    },
+    {
+      "scenario_id": "C11",
+      "arm": "scrambled_links",
+      "predicted_sense": "ambiguous",
+      "predicted_action": "acquire_context",
+      "target_sense": "ambiguous",
+      "target_action": "acquire_context",
+      "correct": true,
+      "candidates_evaluated": 11
+    },
+    {
+      "scenario_id": "C12",
+      "arm": "flat_baseline",
+      "predicted_sense": "ambiguous",
+      "predicted_action": "acquire_context",
+      "target_sense": "ambiguous",
+      "target_action": "acquire_context",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C12",
+      "arm": "isolated_maps",
+      "predicted_sense": "ambiguous",
+      "predicted_action": "acquire_context",
+      "target_sense": "ambiguous",
+      "target_action": "acquire_context",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C12",
+      "arm": "linked_maps",
+      "predicted_sense": "ambiguous",
+      "predicted_action": "acquire_context",
+      "target_sense": "ambiguous",
+      "target_action": "acquire_context",
+      "correct": true,
+      "candidates_evaluated": 28
+    },
+    {
+      "scenario_id": "C12",
+      "arm": "scrambled_links",
+      "predicted_sense": "ambiguous",
+      "predicted_action": "acquire_context",
+      "target_sense": "ambiguous",
+      "target_action": "acquire_context",
+      "correct": true,
+      "candidates_evaluated": 11
+    },
+    {
+      "scenario_id": "C13",
+      "arm": "flat_baseline",
+      "predicted_sense": "ambiguous",
+      "predicted_action": "acquire_context",
+      "target_sense": "ambiguous",
+      "target_action": "acquire_context",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C13",
+      "arm": "isolated_maps",
+      "predicted_sense": "ambiguous",
+      "predicted_action": "acquire_context",
+      "target_sense": "ambiguous",
+      "target_action": "acquire_context",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C13",
+      "arm": "linked_maps",
+      "predicted_sense": "ambiguous",
+      "predicted_action": "acquire_context",
+      "target_sense": "ambiguous",
+      "target_action": "acquire_context",
+      "correct": true,
+      "candidates_evaluated": 28
+    },
+    {
+      "scenario_id": "C13",
+      "arm": "scrambled_links",
+      "predicted_sense": "ambiguous",
+      "predicted_action": "acquire_context",
+      "target_sense": "ambiguous",
+      "target_action": "acquire_context",
+      "correct": true,
+      "candidates_evaluated": 11
+    },
+    {
+      "scenario_id": "C14",
+      "arm": "flat_baseline",
+      "predicted_sense": "ambiguous",
+      "predicted_action": "acquire_context",
+      "target_sense": "ambiguous",
+      "target_action": "acquire_context",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C14",
+      "arm": "isolated_maps",
+      "predicted_sense": "ambiguous",
+      "predicted_action": "acquire_context",
+      "target_sense": "ambiguous",
+      "target_action": "acquire_context",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C14",
+      "arm": "linked_maps",
+      "predicted_sense": "ambiguous",
+      "predicted_action": "acquire_context",
+      "target_sense": "ambiguous",
+      "target_action": "acquire_context",
+      "correct": true,
+      "candidates_evaluated": 28
+    },
+    {
+      "scenario_id": "C14",
+      "arm": "scrambled_links",
+      "predicted_sense": "ambiguous",
+      "predicted_action": "acquire_context",
+      "target_sense": "ambiguous",
+      "target_action": "acquire_context",
+      "correct": true,
+      "candidates_evaluated": 11
+    },
+    {
+      "scenario_id": "C15",
+      "arm": "flat_baseline",
+      "predicted_sense": "ambiguous",
+      "predicted_action": "acquire_context",
+      "target_sense": "ambiguous",
+      "target_action": "acquire_context",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C15",
+      "arm": "isolated_maps",
+      "predicted_sense": "ambiguous",
+      "predicted_action": "acquire_context",
+      "target_sense": "ambiguous",
+      "target_action": "acquire_context",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C15",
+      "arm": "linked_maps",
+      "predicted_sense": "ambiguous",
+      "predicted_action": "acquire_context",
+      "target_sense": "ambiguous",
+      "target_action": "acquire_context",
+      "correct": true,
+      "candidates_evaluated": 28
+    },
+    {
+      "scenario_id": "C15",
+      "arm": "scrambled_links",
+      "predicted_sense": "ambiguous",
+      "predicted_action": "acquire_context",
+      "target_sense": "ambiguous",
+      "target_action": "acquire_context",
+      "correct": true,
+      "candidates_evaluated": 11
+    },
+    {
+      "scenario_id": "C16",
+      "arm": "flat_baseline",
+      "predicted_sense": "preserved_food",
+      "predicted_action": "retrieve_p8_food",
+      "target_sense": "preserved_food",
+      "target_action": "retrieve_p8_food",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C16",
+      "arm": "isolated_maps",
+      "predicted_sense": "preserved_food",
+      "predicted_action": "retrieve_p8_food",
+      "target_sense": "preserved_food",
+      "target_action": "retrieve_p8_food",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C16",
+      "arm": "linked_maps",
+      "predicted_sense": "preserved_food",
+      "predicted_action": "retrieve_p8_food",
+      "target_sense": "preserved_food",
+      "target_action": "retrieve_p8_food",
+      "correct": true,
+      "candidates_evaluated": 4
+    },
+    {
+      "scenario_id": "C16",
+      "arm": "scrambled_links",
+      "predicted_sense": "frozen_water",
+      "predicted_action": "terrain_hazard",
+      "target_sense": "preserved_food",
+      "target_action": "retrieve_p8_food",
+      "correct": false,
+      "candidates_evaluated": 11
+    },
+    {
+      "scenario_id": "C17",
+      "arm": "flat_baseline",
+      "predicted_sense": "frozen_water",
+      "predicted_action": "terrain_hazard",
+      "target_sense": "frozen_water",
+      "target_action": "terrain_hazard",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C17",
+      "arm": "isolated_maps",
+      "predicted_sense": "frozen_water",
+      "predicted_action": "terrain_hazard",
+      "target_sense": "frozen_water",
+      "target_action": "terrain_hazard",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C17",
+      "arm": "linked_maps",
+      "predicted_sense": "frozen_water",
+      "predicted_action": "terrain_hazard",
+      "target_sense": "frozen_water",
+      "target_action": "terrain_hazard",
+      "correct": true,
+      "candidates_evaluated": 5
+    },
+    {
+      "scenario_id": "C17",
+      "arm": "scrambled_links",
+      "predicted_sense": "preserved_food",
+      "predicted_action": "retrieve_p8_food",
+      "target_sense": "frozen_water",
+      "target_action": "terrain_hazard",
+      "correct": false,
+      "candidates_evaluated": 11
+    },
+    {
+      "scenario_id": "C18",
+      "arm": "flat_baseline",
+      "predicted_sense": "ambiguous",
+      "predicted_action": "acquire_context",
+      "target_sense": "ambiguous",
+      "target_action": "acquire_context",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C18",
+      "arm": "isolated_maps",
+      "predicted_sense": "ambiguous",
+      "predicted_action": "acquire_context",
+      "target_sense": "ambiguous",
+      "target_action": "acquire_context",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C18",
+      "arm": "linked_maps",
+      "predicted_sense": "ambiguous",
+      "predicted_action": "acquire_context",
+      "target_sense": "ambiguous",
+      "target_action": "acquire_context",
+      "correct": true,
+      "candidates_evaluated": 28
+    },
+    {
+      "scenario_id": "C18",
+      "arm": "scrambled_links",
+      "predicted_sense": "ambiguous",
+      "predicted_action": "acquire_context",
+      "target_sense": "ambiguous",
+      "target_action": "acquire_context",
+      "correct": true,
+      "candidates_evaluated": 11
+    },
+    {
+      "scenario_id": "C19",
+      "arm": "flat_baseline",
+      "predicted_sense": "preserved_food",
+      "predicted_action": "retrieve_p8_food",
+      "target_sense": "preserved_food",
+      "target_action": "retrieve_p8_food",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C19",
+      "arm": "isolated_maps",
+      "predicted_sense": "preserved_food",
+      "predicted_action": "retrieve_p8_food",
+      "target_sense": "preserved_food",
+      "target_action": "retrieve_p8_food",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C19",
+      "arm": "linked_maps",
+      "predicted_sense": "preserved_food",
+      "predicted_action": "retrieve_p8_food",
+      "target_sense": "preserved_food",
+      "target_action": "retrieve_p8_food",
+      "correct": true,
+      "candidates_evaluated": 4
+    },
+    {
+      "scenario_id": "C19",
+      "arm": "scrambled_links",
+      "predicted_sense": "frozen_water",
+      "predicted_action": "terrain_hazard",
+      "target_sense": "preserved_food",
+      "target_action": "retrieve_p8_food",
+      "correct": false,
+      "candidates_evaluated": 11
+    },
+    {
+      "scenario_id": "C20",
+      "arm": "flat_baseline",
+      "predicted_sense": "frozen_water",
+      "predicted_action": "terrain_hazard",
+      "target_sense": "frozen_water",
+      "target_action": "terrain_hazard",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C20",
+      "arm": "isolated_maps",
+      "predicted_sense": "frozen_water",
+      "predicted_action": "terrain_hazard",
+      "target_sense": "frozen_water",
+      "target_action": "terrain_hazard",
+      "correct": true,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C20",
+      "arm": "linked_maps",
+      "predicted_sense": "frozen_water",
+      "predicted_action": "terrain_hazard",
+      "target_sense": "frozen_water",
+      "target_action": "terrain_hazard",
+      "correct": true,
+      "candidates_evaluated": 5
+    },
+    {
+      "scenario_id": "C20",
+      "arm": "scrambled_links",
+      "predicted_sense": "preserved_food",
+      "predicted_action": "retrieve_p8_food",
+      "target_sense": "frozen_water",
+      "target_action": "terrain_hazard",
+      "correct": false,
+      "candidates_evaluated": 11
+    }
+  ],
+  "summary": [
+    {
+      "arm": "flat_baseline",
+      "scenarios": 20,
+      "task_accuracy": 1,
+      "abstention_accuracy": 1,
+      "mean_candidates_evaluated": 32,
+      "search_space_reduction_vs_flat": 0
+    },
+    {
+      "arm": "isolated_maps",
+      "scenarios": 20,
+      "task_accuracy": 1,
+      "abstention_accuracy": 1,
+      "mean_candidates_evaluated": 32,
+      "search_space_reduction_vs_flat": 0
+    },
+    {
+      "arm": "linked_maps",
+      "scenarios": 20,
+      "task_accuracy": 1,
+      "abstention_accuracy": 1,
+      "mean_candidates_evaluated": 12.85,
+      "search_space_reduction_vs_flat": 0.5984375
+    },
+    {
+      "arm": "scrambled_links",
+      "scenarios": 20,
+      "task_accuracy": 0.3,
+      "abstention_accuracy": 1,
+      "mean_candidates_evaluated": 11,
+      "search_space_reduction_vs_flat": 0.65625
+    }
+  ],
+  "limitations": [
+    "Decision and routing rules are authored, not learned.",
+    "Candidate counts are graph expansions, not GPU-energy measurements.",
+    "The scenario set is internally authored and not independently blinded.",
+    "The result validates the proposed benchmark mechanics, not human-like consciousness."
+  ]
+}

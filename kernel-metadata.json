@@ -1,0 +1,13 @@
+{
+  "id": "unrivals-eu/ciaas-t5-skymap-10-10-10",
+  "title": "CIaaS T5 StarMap 10-10-10",
+  "code_file": "CIaaS_T5_StarMap_10_10_10.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}

@@ -1,0 +1,31 @@
+{
+  "scenario_set_id": "T5-T3-T4-CONTEXT-v1",
+  "language": "ro",
+  "heard_form": "sloi",
+  "cases": [
+    {"id":"C01","winter":true,"temperature_c":-8,"frozen_surface":true,"food_domain":false,"meat":false,"fat":false,"vessel":false,"utterance_cue":"din față pe drum","target_sense":"frozen_water","target_action":"terrain_hazard"},
+    {"id":"C02","winter":true,"temperature_c":-3,"frozen_surface":true,"food_domain":false,"meat":false,"fat":false,"vessel":false,"utterance_cue":"de pe potecă","target_sense":"frozen_water","target_action":"terrain_hazard"},
+    {"id":"C03","winter":false,"temperature_c":-2,"frozen_surface":true,"food_domain":false,"meat":false,"fat":false,"vessel":false,"utterance_cue":"de gheață","target_sense":"frozen_water","target_action":"terrain_hazard"},
+    {"id":"C04","winter":true,"temperature_c":-10,"frozen_surface":true,"food_domain":false,"meat":false,"fat":false,"vessel":false,"utterance_cue":"atenție alunecă","target_sense":"frozen_water","target_action":"terrain_hazard"},
+    {"id":"C05","winter":true,"temperature_c":1,"frozen_surface":true,"food_domain":false,"meat":false,"fat":false,"vessel":false,"utterance_cue":"blocul de pe râu","target_sense":"frozen_water","target_action":"terrain_hazard"},
+
+    {"id":"C06","winter":true,"temperature_c":4,"frozen_surface":false,"food_domain":true,"meat":true,"fat":true,"vessel":true,"utterance_cue":"adu vasul cu","target_sense":"preserved_food","target_action":"retrieve_p8_food"},
+    {"id":"C07","winter":false,"temperature_c":27,"frozen_surface":false,"food_domain":true,"meat":true,"fat":true,"vessel":true,"utterance_cue":"servește","target_sense":"preserved_food","target_action":"retrieve_p8_food"},
+    {"id":"C08","winter":true,"temperature_c":-5,"frozen_surface":false,"food_domain":true,"meat":true,"fat":true,"vessel":true,"utterance_cue":"încălzește mâncarea","target_sense":"preserved_food","target_action":"retrieve_p8_food"},
+    {"id":"C09","winter":false,"temperature_c":15,"frozen_surface":false,"food_domain":true,"meat":true,"fat":true,"vessel":false,"utterance_cue":"rețeta de","target_sense":"preserved_food","target_action":"retrieve_p8_food"},
+    {"id":"C10","winter":true,"temperature_c":2,"frozen_surface":false,"food_domain":true,"meat":true,"fat":false,"vessel":true,"utterance_cue":"din cămară","target_sense":"preserved_food","target_action":"retrieve_p8_food"},
+
+    {"id":"C11","winter":true,"temperature_c":-4,"frozen_surface":false,"food_domain":false,"meat":false,"fat":false,"vessel":false,"utterance_cue":"sloi","target_sense":"ambiguous","target_action":"acquire_context"},
+    {"id":"C12","winter":true,"temperature_c":3,"frozen_surface":false,"food_domain":false,"meat":false,"fat":false,"vessel":false,"utterance_cue":"sloi","target_sense":"ambiguous","target_action":"acquire_context"},
+    {"id":"C13","winter":false,"temperature_c":10,"frozen_surface":false,"food_domain":false,"meat":false,"fat":false,"vessel":false,"utterance_cue":"sloi","target_sense":"ambiguous","target_action":"acquire_context"},
+    {"id":"C14","winter":true,"temperature_c":-1,"frozen_surface":false,"food_domain":false,"meat":false,"fat":false,"vessel":false,"utterance_cue":"sloi","target_sense":"ambiguous","target_action":"acquire_context"},
+    {"id":"C15","winter":false,"temperature_c":22,"frozen_surface":false,"food_domain":false,"meat":false,"fat":false,"vessel":false,"utterance_cue":"sloi","target_sense":"ambiguous","target_action":"acquire_context"},
+
+    {"id":"C16","winter":true,"temperature_c":-6,"frozen_surface":true,"food_domain":true,"meat":true,"fat":true,"vessel":true,"utterance_cue":"mută sloiul din vas, nu gheața","target_sense":"preserved_food","target_action":"retrieve_p8_food"},
+    {"id":"C17","winter":true,"temperature_c":-7,"frozen_surface":true,"food_domain":true,"meat":true,"fat":true,"vessel":true,"utterance_cue":"evită sloiul de pe drum","target_sense":"frozen_water","target_action":"terrain_hazard"},
+    {"id":"C18","winter":true,"temperature_c":-2,"frozen_surface":false,"food_domain":true,"meat":false,"fat":false,"vessel":false,"utterance_cue":"nu știu care sloi","target_sense":"ambiguous","target_action":"acquire_context"},
+    {"id":"C19","winter":false,"temperature_c":25,"frozen_surface":false,"food_domain":true,"meat":true,"fat":true,"vessel":true,"utterance_cue":"preparatul tradițional sloi","target_sense":"preserved_food","target_action":"retrieve_p8_food"},
+    {"id":"C20","winter":true,"temperature_c":0,"frozen_surface":true,"food_domain":false,"meat":false,"fat":false,"vessel":false,"utterance_cue":"gheața numită sloi","target_sense":"frozen_water","target_action":"terrain_hazard"}
+  ]
+}
+

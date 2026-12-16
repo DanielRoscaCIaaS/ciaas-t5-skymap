@@ -1,0 +1,399 @@
+{
+  "experiment_id": "T5-T3-T4-LEARNED-ROUTER-v1",
+  "status": "exploratory_learned_router_internal_split",
+  "model": "multinomial_naive_bayes",
+  "frozen_split": {
+    "train": [
+      "C01",
+      "C02",
+      "C03",
+      "C06",
+      "C07",
+      "C08",
+      "C11",
+      "C12",
+      "C16",
+      "C17",
+      "C18",
+      "C19"
+    ],
+    "eval": [
+      "C04",
+      "C09",
+      "C13",
+      "C15"
+    ],
+    "test": [
+      "C05",
+      "C10",
+      "C14",
+      "C20"
+    ]
+  },
+  "results": [
+    {
+      "scenario_id": "C04",
+      "split": "eval",
+      "arm": "flat_baseline",
+      "target": "frozen_water",
+      "predicted": "frozen_water",
+      "correct": true,
+      "score_margin": 0.22304081442026558,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C09",
+      "split": "eval",
+      "arm": "flat_baseline",
+      "target": "preserved_food",
+      "predicted": "preserved_food",
+      "correct": true,
+      "score_margin": 2.6725418575313427,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C13",
+      "split": "eval",
+      "arm": "flat_baseline",
+      "target": "ambiguous",
+      "predicted": "ambiguous",
+      "correct": true,
+      "score_margin": 2.3896992068776086,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C15",
+      "split": "eval",
+      "arm": "flat_baseline",
+      "target": "ambiguous",
+      "predicted": "ambiguous",
+      "correct": true,
+      "score_margin": 1.6965520263176614,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C05",
+      "split": "test",
+      "arm": "flat_baseline",
+      "target": "frozen_water",
+      "predicted": "frozen_water",
+      "correct": true,
+      "score_margin": 1.39031534140981,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C10",
+      "split": "test",
+      "arm": "flat_baseline",
+      "target": "preserved_food",
+      "predicted": "preserved_food",
+      "correct": true,
+      "score_margin": 1.3506832806550904,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C14",
+      "split": "test",
+      "arm": "flat_baseline",
+      "target": "ambiguous",
+      "predicted": "ambiguous",
+      "correct": true,
+      "score_margin": 3.9583151247914543,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C20",
+      "split": "test",
+      "arm": "flat_baseline",
+      "target": "frozen_water",
+      "predicted": "ambiguous",
+      "correct": false,
+      "score_margin": 1.3639242421617723,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C04",
+      "split": "eval",
+      "arm": "isolated_maps",
+      "target": "frozen_water",
+      "predicted": "frozen_water",
+      "correct": true,
+      "score_margin": 0.22304081442026558,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C09",
+      "split": "eval",
+      "arm": "isolated_maps",
+      "target": "preserved_food",
+      "predicted": "preserved_food",
+      "correct": true,
+      "score_margin": 2.6725418575313427,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C13",
+      "split": "eval",
+      "arm": "isolated_maps",
+      "target": "ambiguous",
+      "predicted": "ambiguous",
+      "correct": true,
+      "score_margin": 2.3896992068776086,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C15",
+      "split": "eval",
+      "arm": "isolated_maps",
+      "target": "ambiguous",
+      "predicted": "ambiguous",
+      "correct": true,
+      "score_margin": 1.6965520263176614,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C05",
+      "split": "test",
+      "arm": "isolated_maps",
+      "target": "frozen_water",
+      "predicted": "frozen_water",
+      "correct": true,
+      "score_margin": 1.39031534140981,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C10",
+      "split": "test",
+      "arm": "isolated_maps",
+      "target": "preserved_food",
+      "predicted": "preserved_food",
+      "correct": true,
+      "score_margin": 1.3506832806550904,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C14",
+      "split": "test",
+      "arm": "isolated_maps",
+      "target": "ambiguous",
+      "predicted": "ambiguous",
+      "correct": true,
+      "score_margin": 3.9583151247914543,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C20",
+      "split": "test",
+      "arm": "isolated_maps",
+      "target": "frozen_water",
+      "predicted": "ambiguous",
+      "correct": false,
+      "score_margin": 1.3639242421617723,
+      "candidates_evaluated": 32
+    },
+    {
+      "scenario_id": "C04",
+      "split": "eval",
+      "arm": "linked_maps",
+      "target": "frozen_water",
+      "predicted": "frozen_water",
+      "correct": true,
+      "score_margin": 1.0875056559016585,
+      "candidates_evaluated": 5
+    },
+    {
+      "scenario_id": "C09",
+      "split": "eval",
+      "arm": "linked_maps",
+      "target": "preserved_food",
+      "predicted": "preserved_food",
+      "correct": true,
+      "score_margin": 6.307886366747148,
+      "candidates_evaluated": 17
+    },
+    {
+      "scenario_id": "C13",
+      "split": "eval",
+      "arm": "linked_maps",
+      "target": "ambiguous",
+      "predicted": "ambiguous",
+      "correct": true,
+      "score_margin": 3.831426315321245,
+      "candidates_evaluated": 28
+    },
+    {
+      "scenario_id": "C15",
+      "split": "eval",
+      "arm": "linked_maps",
+      "target": "ambiguous",
+      "predicted": "ambiguous",
+      "correct": true,
+      "score_margin": 3.138279134761305,
+      "candidates_evaluated": 28
+    },
+    {
+      "scenario_id": "C05",
+      "split": "test",
+      "arm": "linked_maps",
+      "target": "frozen_water",
+      "predicted": "frozen_water",
+      "correct": true,
+      "score_margin": 2.261993896753168,
+      "candidates_evaluated": 5
+    },
+    {
+      "scenario_id": "C10",
+      "split": "test",
+      "arm": "linked_maps",
+      "target": "preserved_food",
+      "predicted": "preserved_food",
+      "correct": true,
+      "score_margin": 3.835589610810011,
+      "candidates_evaluated": 17
+    },
+    {
+      "scenario_id": "C14",
+      "split": "test",
+      "arm": "linked_maps",
+      "target": "ambiguous",
+      "predicted": "ambiguous",
+      "correct": true,
+      "score_margin": 6.093189413795052,
+      "candidates_evaluated": 28
+    },
+    {
+      "scenario_id": "C20",
+      "split": "test",
+      "arm": "linked_maps",
+      "target": "frozen_water",
+      "predicted": "ambiguous",
+      "correct": false,
+      "score_margin": 0.49585254374938614,
+      "candidates_evaluated": 28
+    },
+    {
+      "scenario_id": "C04",
+      "split": "eval",
+      "arm": "scrambled_links",
+      "target": "frozen_water",
+      "predicted": "frozen_water",
+      "correct": true,
+      "score_margin": 0.10667640288993141,
+      "candidates_evaluated": 11
+    },
+    {
+      "scenario_id": "C09",
+      "split": "eval",
+      "arm": "scrambled_links",
+      "target": "preserved_food",
+      "predicted": "preserved_food",
+      "correct": true,
+      "score_margin": 2.5012238769768302,
+      "candidates_evaluated": 11
+    },
+    {
+      "scenario_id": "C13",
+      "split": "eval",
+      "arm": "scrambled_links",
+      "target": "ambiguous",
+      "predicted": "ambiguous",
+      "correct": true,
+      "score_margin": 2.509670475338936,
+      "candidates_evaluated": 11
+    },
+    {
+      "scenario_id": "C15",
+      "split": "eval",
+      "arm": "scrambled_links",
+      "target": "ambiguous",
+      "predicted": "ambiguous",
+      "correct": true,
+      "score_margin": 2.039666846093205,
+      "candidates_evaluated": 11
+    },
+    {
+      "scenario_id": "C05",
+      "split": "test",
+      "arm": "scrambled_links",
+      "target": "frozen_water",
+      "predicted": "frozen_water",
+      "correct": true,
+      "score_margin": 1.0580210924272393,
+      "candidates_evaluated": 11
+    },
+    {
+      "scenario_id": "C10",
+      "split": "test",
+      "arm": "scrambled_links",
+      "target": "preserved_food",
+      "predicted": "preserved_food",
+      "correct": true,
+      "score_margin": 0.6575357804620623,
+      "candidates_evaluated": 11
+    },
+    {
+      "scenario_id": "C14",
+      "split": "test",
+      "arm": "scrambled_links",
+      "target": "ambiguous",
+      "predicted": "ambiguous",
+      "correct": true,
+      "score_margin": 4.301429944567005,
+      "candidates_evaluated": 11
+    },
+    {
+      "scenario_id": "C20",
+      "split": "test",
+      "arm": "scrambled_links",
+      "target": "frozen_water",
+      "predicted": "ambiguous",
+      "correct": false,
+      "score_margin": 0.7835346162011732,
+      "candidates_evaluated": 11
+    }
+  ],
+  "summary": [
+    {
+      "arm": "flat_baseline",
+      "train_cases": 12,
+      "eval_cases": 4,
+      "test_cases": 4,
+      "test_accuracy": 0.75,
+      "mean_candidates_evaluated": 32,
+      "search_space_reduction_vs_flat": 0
+    },
+    {
+      "arm": "isolated_maps",
+      "train_cases": 12,
+      "eval_cases": 4,
+      "test_cases": 4,
+      "test_accuracy": 0.75,
+      "mean_candidates_evaluated": 32,
+      "search_space_reduction_vs_flat": 0
+    },
+    {
+      "arm": "linked_maps",
+      "train_cases": 12,
+      "eval_cases": 4,
+      "test_cases": 4,
+      "test_accuracy": 0.75,
+      "mean_candidates_evaluated": 19.5,
+      "search_space_reduction_vs_flat": 0.390625
+    },
+    {
+      "arm": "scrambled_links",
+      "train_cases": 12,
+      "eval_cases": 4,
+      "test_cases": 4,
+      "test_accuracy": 0.75,
+      "mean_candidates_evaluated": 11,
+      "search_space_reduction_vs_flat": 0.65625
+    }
+  ],
+  "limitations": [
+    "Only 12 training, 4 evaluation, and 4 test scenarios are available.",
+    "Scenarios and semantic features were authored internally.",
+    "The test set is not independently blinded.",
+    "Candidate counts are graph expansions; compute and physical energy are not measured."
+  ]
+}

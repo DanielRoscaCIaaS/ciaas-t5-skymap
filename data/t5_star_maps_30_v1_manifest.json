@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-16T03:33:43.268Z",
+  "records": 30,
+  "cultures": {
+    "RO": 10,
+    "CN": 10,
+    "US": 10
+  },
+  "splits": {
+    "train": 21,
+    "eval": 6,
+    "test": 3
+  },
+  "rights_assumption": "T4-compatible internal provisional research use; no commercial training permission inferred",
+  "commercial_training_eligible": 0,
+  "cultural_equivalence_claimed": false
+}

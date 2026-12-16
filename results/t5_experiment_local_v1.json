@@ -1,0 +1,220 @@
+{
+  "experiment": "CIaaS_T5_10_10_10_v1",
+  "run_at": "2026-12-16T03:33:43.380Z",
+  "method": "local lexical nearest-neighbor smoke test",
+  "arms": [
+    {
+      "arm": "baseline",
+      "train_n": 21,
+      "test_n": 9,
+      "accuracy": 0,
+      "elapsed_ms": 10.7639,
+      "predictions": [
+        {
+          "id": "T5-008-RO",
+          "gold": "Cygnus cross",
+          "predicted": "Delphinus"
+        },
+        {
+          "id": "T5-008-CN",
+          "gold": "Cygnus cross",
+          "predicted": "Hyades"
+        },
+        {
+          "id": "T5-008-US",
+          "gold": "Cygnus cross",
+          "predicted": "Big Dipper"
+        },
+        {
+          "id": "T5-009-RO",
+          "gold": "Cancer / Beehive region",
+          "predicted": "Corona Borealis"
+        },
+        {
+          "id": "T5-009-CN",
+          "gold": "Cancer / Beehive region",
+          "predicted": "Hyades"
+        },
+        {
+          "id": "T5-009-US",
+          "gold": "Cancer / Beehive region",
+          "predicted": "Pleiades"
+        },
+        {
+          "id": "T5-010-RO",
+          "gold": "Auriga wagon/chariot region",
+          "predicted": "Corona Borealis"
+        },
+        {
+          "id": "T5-010-CN",
+          "gold": "Auriga wagon/chariot region",
+          "predicted": "Hyades"
+        },
+        {
+          "id": "T5-010-US",
+          "gold": "Auriga wagon/chariot region",
+          "predicted": "Pleiades"
+        }
+      ]
+    },
+    {
+      "arm": "ciaas",
+      "train_n": 21,
+      "test_n": 9,
+      "accuracy": 0,
+      "elapsed_ms": 5.130400000000002,
+      "predictions": [
+        {
+          "id": "T5-008-RO",
+          "gold": "Cygnus cross",
+          "predicted": "Delphinus"
+        },
+        {
+          "id": "T5-008-CN",
+          "gold": "Cygnus cross",
+          "predicted": "Hyades"
+        },
+        {
+          "id": "T5-008-US",
+          "gold": "Cygnus cross",
+          "predicted": "Big Dipper"
+        },
+        {
+          "id": "T5-009-RO",
+          "gold": "Cancer / Beehive region",
+          "predicted": "Corona Borealis"
+        },
+        {
+          "id": "T5-009-CN",
+          "gold": "Cancer / Beehive region",
+          "predicted": "Hyades"
+        },
+        {
+          "id": "T5-009-US",
+          "gold": "Cancer / Beehive region",
+          "predicted": "Delphinus"
+        },
+        {
+          "id": "T5-010-RO",
+          "gold": "Auriga wagon/chariot region",
+          "predicted": "Corona Borealis"
+        },
+        {
+          "id": "T5-010-CN",
+          "gold": "Auriga wagon/chariot region",
+          "predicted": "Hyades"
+        },
+        {
+          "id": "T5-010-US",
+          "gold": "Auriga wagon/chariot region",
+          "predicted": "Delphinus"
+        }
+      ]
+    },
+    {
+      "arm": "scrambled",
+      "train_n": 21,
+      "test_n": 9,
+      "accuracy": 0,
+      "elapsed_ms": 2.859099999999998,
+      "predictions": [
+        {
+          "id": "T5-008-RO",
+          "gold": "Cygnus cross",
+          "predicted": "Delphinus"
+        },
+        {
+          "id": "T5-008-CN",
+          "gold": "Cygnus cross",
+          "predicted": "Pleiades"
+        },
+        {
+          "id": "T5-008-US",
+          "gold": "Cygnus cross",
+          "predicted": "Delphinus"
+        },
+        {
+          "id": "T5-009-RO",
+          "gold": "Cancer / Beehive region",
+          "predicted": "Orion belt"
+        },
+        {
+          "id": "T5-009-CN",
+          "gold": "Cancer / Beehive region",
+          "predicted": "Pleiades"
+        },
+        {
+          "id": "T5-009-US",
+          "gold": "Cancer / Beehive region",
+          "predicted": "Delphinus"
+        },
+        {
+          "id": "T5-010-RO",
+          "gold": "Auriga wagon/chariot region",
+          "predicted": "Big Dipper"
+        },
+        {
+          "id": "T5-010-CN",
+          "gold": "Auriga wagon/chariot region",
+          "predicted": "Pleiades"
+        },
+        {
+          "id": "T5-010-US",
+          "gold": "Auriga wagon/chariot region",
+          "predicted": "Delphinus"
+        }
+      ]
+    }
+  ],
+  "test3": {
+    "name": "final_T5_T3_T4_connection",
+    "inputs": {
+      "t3_records": 22,
+      "t4_records": 22,
+      "t5_triads": 10
+    },
+    "baseline_candidate_space": 54,
+    "cases": [
+      {
+        "id": "T3-ICE",
+        "heard": "sloi",
+        "sensors": [
+          "frozen_surface_visual",
+          "temperature_at_or_below_freezing"
+        ],
+        "expected": "SLOI_FROZEN_WATER",
+        "predicted": "SLOI_FROZEN_WATER",
+        "candidates_after": 6
+      },
+      {
+        "id": "T3-FOOD",
+        "heard": "sloi",
+        "sensors": [
+          "food_or_kitchen_domain",
+          "meat_or_fat_object_evidence"
+        ],
+        "expected": "SLOI_PRESERVED_FOOD",
+        "predicted": "SLOI_PRESERVED_FOOD",
+        "candidates_after": 3
+      },
+      {
+        "id": "T3-AMB",
+        "heard": "sloi",
+        "sensors": [
+          "winter_context_only"
+        ],
+        "expected": "ABSTAIN",
+        "predicted": "ABSTAIN",
+        "candidates_after": 2
+      }
+    ],
+    "accuracy": 1,
+    "mean_candidates_after": 3.6666666666666665,
+    "note": "Deterministic routing sanity check; not a trained-model or energy result."
+  },
+  "limitations": [
+    "30 records are provisional research comparisons, not cleared training records",
+    "No GPU training or CodeCarbon measurement in this local smoke test",
+    "Sky scenarios are controlled stimuli"
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "dataset_id": "T5-P2-P8-BRIDGE-v0.3",
+  "status": "provisional_sources_verified_for_internal_experiment",
+  "rights_policy": {
+    "aligned_with_T4": true,
+    "internal_experiment": "allowed_on_minimal_factual_paraphrases_with_source_citations",
+    "source_expression_ingestion": false,
+    "commercial_release": false,
+    "community_clearance_complete": false
+  },
+  "selected_slow_food_triad": {
+    "triad_id": "SF-P8-TRIAD-001",
+    "functional_equivalence_group": "winter_meat_energy_preservation_with_fat",
+    "shared_primitive": "P8",
+    "shared_function": "extend availability of energy-dense animal food across a cold-season or scarcity interval",
+    "members": [
+      {
+        "arm": "RO",
+        "name": "Sloi",
+        "community_scope": "Romanian pastoral communities of Hunedoara and neighboring Carpathian regions",
+        "process": "mutton or lamb cooked with sheep fat, placed in a vessel, fully covered by fat and kept cool"
+      },
+      {
+        "arm": "CN",
+        "name": "Hanyuan Tánzi Ròu",
+        "community_scope": "Hanyuan, Sichuan",
+        "process": "pork processed and stored in a vessel beneath lard"
+      },
+      {
+        "arm": "US",
+        "name": "Blackfeet dried meat with fat/berry patties",
+        "community_scope": "Blackfeet Nation / Blackfeet Reservation context",
+        "process": "meat dried separately; fat mixed with berries and dried into patties, eaten alone or combined with dry meat in winter"
+      }
+    ],
+    "equivalence_level": "functional_P8_analogy",
+    "not_claimed": [
+      "identical recipe",
+      "identical preservation chemistry",
+      "common historical origin",
+      "direct cultural transmission",
+      "identical celestial trigger"
+    ],
+    "selection_status": "documented_research_triad_not_training_cleared"
+  },
+  "primitive_contract": {
+    "source": {
+      "map": "cosmic",
+      "primitive": "P2",
+      "definition": "waiting, resting, recurrence or cycle"
+    },
+    "target": {
+      "map": "slow_food",
+      "primitive": "P8",
+      "definition": "preservation, fermentation, reconstitution or renewal"
+    },
+    "edge": "seasonal_cycle_activates_preservation_search"
+  },
+  "records": [
+    {
+      "bridge_record_id": "BR-RO-001",
+      "culture_arm": "RO",
+      "named_community": "Romanian pastoral communities of Hunedoara; Momârlani application context",
+      "sky_calendar_evidence": {
+        "marker": "Pleiades (Cloșca cu pui) used as a night clock during winter months",
+        "source": "Ion Otescu, Credințele țăranului român despre cer și stele (1907), printed pp. 21-24; BCU scan OCR lines 488-504",
+        "url": "https://bcub.ro/lib2life/Credintele%20taranului%20roman%20despre%20cer%20si%20stele_Otescu%20Ion_Bucuresti_1907.pdf",
+        "verification_status": "source_verified",
+        "scope_note": "Romanian rural evidence; a Momârlani-specific celestial marker has not been established."
+      },
+      "survival_process": {
+        "name": "Sloi / preserved lamb meat",
+        "primitive": "P8",
+        "function": "cooked lamb or mutton stored beneath fat and kept cool",
+        "source": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/preserved-lamb-meat/",
+        "verification_status": "source_verified",
+        "season_note": "Slow Food states that sloi is typically prepared in autumn and is associated with pastoral transhumance and seasonality.",
+        "supporting_url": "https://tinutulmomarlanilor.ro/sloi-momarlanesc/"
+      },
+      "rights_status": "fact_only_cited_internal_experiment",
+      "release_rights_status": "pending_cultural_and_site_terms",
+      "review_status": "source_verified"
+    },
+    {
+      "bridge_record_id": "BR-CN-001",
+      "culture_arm": "CN",
+      "named_community": "Hanyuan, Sichuan",
+      "sky_calendar_evidence": {
+        "marker": "Dongzhi / winter solstice as the beginning point of the calendar cycle",
+        "source": "Book of the Later Han, vol. 13, Records 3, Laws and Calendars Lower",
+        "url": "https://ctext.org/wiki.pl?chapter=331489&if=en",
+        "verification_status": "source_verified",
+        "scope_note": "Historical Chinese calendrical evidence; not a Hanyuan-local food-calendar statement."
+      },
+      "survival_process": {
+        "name": "Hanyuan Tánzi Ròu",
+        "primitive": "P8",
+        "function": "pork processed and stored in a vessel beneath lard",
+        "source": "T4 audited Slow Food network; exact Chinese technical source must still be copied into the bridge provenance row",
+        "verification_status": "source_verified",
+        "scope_note": "Functional preservation analogue, not evidence that Dongzhi directly triggers preparation of this product."
+      },
+      "rights_status": "fact_only_cited_internal_experiment",
+      "release_rights_status": "pending_exact_source_terms",
+      "review_status": "source_verified"
+    },
+    {
+      "bridge_record_id": "BR-US-001",
+      "culture_arm": "US",
+      "named_community": "Blackfeet / Blackfeet Nation context",
+      "sky_calendar_evidence": {
+        "marker": "Pleiades / Bunched Stars visible in winter and used as a seasonal marker; educational source states that their appearance marks the beginning of winter",
+        "source": "Rothney Astrophysical Observatory, University of Calgary, Indigenous Skies seasonal constellations",
+        "url": "https://science.ucalgary.ca/rothney-observatory/community/indigenous-skies/rao-metis-website/metis-seasonal-constellations",
+        "verification_status": "source_verified",
+        "scope_note": "University educational synthesis; primary Blackfeet source and community clearance remain required."
+      },
+      "survival_process": {
+        "name": "Blackfeet dried meat and fat/berry patties (sometimes called pemmican)",
+        "primitive": "P8",
+        "function": "fat mixed with berries and dried into patties, eaten alone or with dry meat in winter; dried meat provides stored winter food",
+        "source": "Ahwahsiin: The Land Where We Get Our Food, p. 30",
+        "url": "https://nnigovernance.cals.arizona.edu/sites/nnigovernance.arizona.edu/files/2023-03/Ahwahsiin_The%20Land%20Where%20We%20Get%20Our%20Food.pdf#page=30",
+        "verification_status": "source_verified",
+        "scope_note": "Community-focused food documentation; do not generalize to all Indigenous peoples or equate the recipe with sloi."
+      },
+      "rights_status": "fact_only_cited_internal_experiment",
+      "release_rights_status": "pending_community_and_publication_permission",
+      "review_status": "source_verified"
+    }
+  ]
+}
+

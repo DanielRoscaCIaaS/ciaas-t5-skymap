@@ -1,0 +1,372 @@
+{
+  "index_id": "T4-SLOW-FOOD-22-BRIDGE-INDEX-v1",
+  "source": "ciaas-t4-benchmark/data/slow_food_pairs_22_ro_cn_us_v2.csv",
+  "source_record_count": 22,
+  "records": [
+    {
+      "pair_id": "SF-01",
+      "romanian_node": "Sloiu",
+      "comparison_node": "Hanyuan Tanzi Rou",
+      "comparison_country": "China",
+      "shared_problem": "Preserving cooked meat without refrigeration",
+      "shared_process": "Cook meat and isolate it beneath rendered fat in a vessel",
+      "critical_difference": "Mutton and sheep tallow versus pork and lard; different regional seasonings and vessels",
+      "claim_level": "close_technical_parallel",
+      "validation_status": "provisionally_validated",
+      "primitives": [
+        "P8"
+      ],
+      "retrieval_tags": [
+        "preservation",
+        "fat_layered_meat"
+      ],
+      "eligible_for_bridge_search": true
+    },
+    {
+      "pair_id": "SF-02",
+      "romanian_node": "Bujuneala",
+      "comparison_node": "La Rou",
+      "comparison_country": "China",
+      "shared_problem": "Preserving meat through winter",
+      "shared_process": "Salting followed by drying and optional smoking",
+      "critical_difference": "Sewn brined Romanian preparation versus a broad Chinese cured-meat category",
+      "claim_level": "cured_meat_functional_analogy",
+      "validation_status": "provisionally_validated",
+      "primitives": [
+        "P8"
+      ],
+      "retrieval_tags": [
+        "preservation"
+      ],
+      "eligible_for_bridge_search": true
+    },
+    {
+      "pair_id": "SF-03",
+      "romanian_node": "Muraturi in saramura",
+      "comparison_node": "Sichuan Paocai",
+      "comparison_country": "China",
+      "shared_problem": "Preserving seasonal vegetables",
+      "shared_process": "Submerge vegetables in salt brine for lactic fermentation",
+      "critical_difference": "Different vessels vegetables spices salinity and aged-brine practice",
+      "claim_level": "brined_vegetable_ferment_family",
+      "validation_status": "provisionally_validated",
+      "primitives": [
+        "P8"
+      ],
+      "retrieval_tags": [
+        "preservation"
+      ],
+      "eligible_for_bridge_search": true
+    },
+    {
+      "pair_id": "SF-04",
+      "romanian_node": "Varza murata",
+      "comparison_node": "Dongbei Suancai",
+      "comparison_country": "China",
+      "shared_problem": "Preserving cabbage for winter",
+      "shared_process": "Salt-selected spontaneous lactic fermentation of cabbage at cool temperatures",
+      "critical_difference": "Romanian white cabbage practice versus northeastern Chinese napa-cabbage practice; salt level compression and fermentation time differ",
+      "claim_level": "cabbage_lactoferment_family",
+      "validation_status": "provisionally_validated",
+      "primitives": [
+        "P8"
+      ],
+      "retrieval_tags": [
+        "preservation"
+      ],
+      "eligible_for_bridge_search": true
+    },
+    {
+      "pair_id": "SF-05",
+      "romanian_node": "Paine in tast",
+      "comparison_node": "Xinjiang Nang",
+      "comparison_country": "China",
+      "shared_problem": "Baking staple bread with stored heat",
+      "shared_process": "Fermented wheat dough baked through a high-temperature clay structure",
+      "critical_difference": "Movable Romanian clay dome over a hearth versus bread attached to the wall of a fixed Uyghur tonur",
+      "claim_level": "clay_oven_functional_analogy",
+      "validation_status": "provisionally_validated",
+      "primitives": [
+        "P8"
+      ],
+      "retrieval_tags": [
+        "preservation"
+      ],
+      "eligible_for_bridge_search": true
+    },
+    {
+      "pair_id": "SF-06",
+      "romanian_node": "Turta pe plita",
+      "comparison_node": "Jianbing",
+      "comparison_country": "China",
+      "shared_problem": "Rapid cereal cooking with little fuel",
+      "shared_process": "Batter or dough cooks rapidly on a heated flat surface",
+      "critical_difference": "Romanian dough cake varies by grain and leavening; jianbing is a thin Chinese batter pancake commonly folded around condiments or fillings",
+      "claim_level": "hot_plate_functional_analogy",
+      "validation_status": "provisionally_validated",
+      "primitives": [],
+      "retrieval_tags": [],
+      "eligible_for_bridge_search": true
+    },
+    {
+      "pair_id": "SF-07",
+      "romanian_node": "Coltunasi",
+      "comparison_node": "Jiaozi",
+      "comparison_country": "China",
+      "shared_problem": "Portioning fillings inside dough",
+      "shared_process": "A wheat-dough wrapper encloses a filling before boiling or another cooking method",
+      "critical_difference": "Dough composition fillings shapes cooking options and ritual meanings differ; no common origin is asserted",
+      "claim_level": "filled_dough_family",
+      "validation_status": "provisionally_validated",
+      "primitives": [],
+      "retrieval_tags": [],
+      "eligible_for_bridge_search": true
+    },
+    {
+      "pair_id": "SF-08",
+      "romanian_node": "Taitei de casa",
+      "comparison_node": "Lamian",
+      "comparison_country": "China",
+      "shared_problem": "Converting flour and water into cookable strands",
+      "shared_process": "Gluten dough is stretched or rolled and formed into noodles",
+      "critical_difference": "Romanian rolling and cutting versus repeated Chinese hand-pulling and folding",
+      "claim_level": "noodle_process_comparison",
+      "validation_status": "provisionally_validated",
+      "primitives": [],
+      "retrieval_tags": [],
+      "eligible_for_bridge_search": true
+    },
+    {
+      "pair_id": "SF-09",
+      "romanian_node": "Piftie",
+      "comparison_node": "Zhurou Pidong",
+      "comparison_country": "China",
+      "shared_problem": "Using collagen-rich animal parts",
+      "shared_process": "Long simmering converts collagen to gelatin which sets on cooling",
+      "critical_difference": "Romanian festive aspic commonly retains meat and garlic; Chinese pork-skin jelly emphasizes a filtered or minced skin-derived gel and different seasonings",
+      "claim_level": "natural_gelatin_family",
+      "validation_status": "provisionally_validated",
+      "primitives": [],
+      "retrieval_tags": [],
+      "eligible_for_bridge_search": true
+    },
+    {
+      "pair_id": "SF-10",
+      "romanian_node": "Sangerete",
+      "comparison_node": "Dongbei Xuechang",
+      "comparison_country": "China",
+      "shared_problem": "Using blood and other slaughter products",
+      "shared_process": "Fresh animal blood is seasoned enclosed in intestine and cooked",
+      "critical_difference": "Romanian Banat variants may include pork tissue onion rind or cereal; Dongbei versions belong to Manchu and northeastern pig-slaughter feast traditions and use different seasoning and service",
+      "claim_level": "blood_sausage_family",
+      "validation_status": "provisionally_validated",
+      "primitives": [],
+      "retrieval_tags": [],
+      "eligible_for_bridge_search": true
+    },
+    {
+      "pair_id": "SF-11",
+      "romanian_node": "Slanina afumata",
+      "comparison_node": "Hunan La Rou",
+      "comparison_country": "China",
+      "shared_problem": "Preserving fatty pork",
+      "shared_process": "Salt curing drying and smoking reduce water activity and create a winter-stable product",
+      "critical_difference": "Romanian back fat with rind versus Chinese pork belly or leg; cut thickness spices smoke duration and culinary use differ",
+      "claim_level": "smoked_cured_pork_family",
+      "validation_status": "provisionally_validated",
+      "primitives": [
+        "P8"
+      ],
+      "retrieval_tags": [
+        "preservation"
+      ],
+      "eligible_for_bridge_search": true
+    },
+    {
+      "pair_id": "SF-12",
+      "romanian_node": "Braga",
+      "comparison_node": "Jiuniang",
+      "comparison_country": "China",
+      "shared_problem": "Transforming grain through fermentation",
+      "shared_process": "Cooked cereal is converted by mixed microbial activity into a sweet mildly acidic and potentially low-alcohol food",
+      "critical_difference": "Millet or mixed-grain drink with lactic and yeast fermentation versus semi-solid glutinous rice inoculated with a mold-rich starter",
+      "claim_level": "fermented_grain_functional_analogy",
+      "validation_status": "provisionally_validated",
+      "primitives": [
+        "P8"
+      ],
+      "retrieval_tags": [
+        "preservation"
+      ],
+      "eligible_for_bridge_search": true
+    },
+    {
+      "pair_id": "SF-13",
+      "romanian_node": "Mamaliga",
+      "comparison_node": "Yumi Hu",
+      "comparison_country": "China",
+      "shared_problem": "Making an economical maize staple",
+      "shared_process": "Cornmeal is gradually stirred into boiling water and cooked into a porridge",
+      "critical_difference": "Romanian mamaliga is usually much denser and can be turned out and sliced; documented Chinese yumi hu is a softer cornmeal gruel and may incorporate vegetables",
+      "claim_level": "maize_porridge_functional_analogy",
+      "validation_status": "provisionally_validated",
+      "primitives": [],
+      "retrieval_tags": [],
+      "eligible_for_bridge_search": true
+    },
+    {
+      "pair_id": "SF-14",
+      "romanian_node": "Mucenici",
+      "comparison_node": "Tangyuan or Yuanxiao",
+      "comparison_country": "China",
+      "shared_problem": "Encoding the calendar family continuity and collective memory in food",
+      "shared_process": "A shaped cereal preparation is made and shared on a fixed annual feast day",
+      "critical_difference": "Romanian wheat-dough figure-eight or anthropomorphic offerings commemorate the Forty Martyrs on 9 March; Chinese glutinous-rice balls mark the Lantern Festival and symbolize reunion",
+      "claim_level": "calendar_ritual_food_analogy",
+      "validation_status": "provisionally_validated",
+      "primitives": [
+        "P8"
+      ],
+      "retrieval_tags": [
+        "preservation"
+      ],
+      "eligible_for_bridge_search": true
+    },
+    {
+      "pair_id": "SF-15",
+      "romanian_node": "Mamaliga",
+      "comparison_node": "Stone-ground Grits",
+      "comparison_country": "USA",
+      "shared_problem": "Making an economical maize staple",
+      "shared_process": "Ground maize is hydrated and cooked into a porridge",
+      "critical_difference": "Romanian mamaliga is commonly dense enough to turn out and slice; US grits are usually looser and may use different maize milling or alkali-treatment traditions",
+      "claim_level": "maize_porridge_family",
+      "validation_status": "provisionally_validated",
+      "primitives": [],
+      "retrieval_tags": [],
+      "eligible_for_bridge_search": true
+    },
+    {
+      "pair_id": "SF-16",
+      "romanian_node": "Magiun de prune",
+      "comparison_node": "Apple Butter",
+      "comparison_country": "USA",
+      "shared_problem": "Preserving orchard fruit",
+      "shared_process": "Long heating removes water and concentrates fruit into a dense spread",
+      "critical_difference": "Magiun de prune Topoloveni PGI uses plums without added sugar; tested US apple-butter recipes use apples cider sugar and spices",
+      "claim_level": "reduced_fruit_preserve_family",
+      "validation_status": "provisionally_validated",
+      "primitives": [
+        "P8"
+      ],
+      "retrieval_tags": [
+        "preservation"
+      ],
+      "eligible_for_bridge_search": true
+    },
+    {
+      "pair_id": "SF-17",
+      "romanian_node": "Pastrama",
+      "comparison_node": "Pastrami",
+      "comparison_country": "USA",
+      "shared_problem": "Preserving and flavoring whole-muscle meat",
+      "shared_process": "Curing seasoning and subsequent cooking or smoking",
+      "critical_difference": "Historically connected but contested migration history; Romanian products vary by species while American deli pastrami is commonly beef with its own brining spice crust smoking steaming and service",
+      "claim_level": "historically_connected_cured_meat_family",
+      "validation_status": "provisionally_validated",
+      "primitives": [
+        "P8"
+      ],
+      "retrieval_tags": [
+        "preservation"
+      ],
+      "eligible_for_bridge_search": true
+    },
+    {
+      "pair_id": "SF-18",
+      "romanian_node": "Carne uscata",
+      "comparison_node": "Jerky",
+      "comparison_country": "USA",
+      "shared_problem": "Making portable shelf-stable protein",
+      "shared_process": "Lean meat is sliced salted or marinated and dehydrated",
+      "critical_difference": "Romanian household variants versus standardized US safety heating and dehydration guidance",
+      "claim_level": "dried_meat_functional_analogy",
+      "validation_status": "provisionally_validated",
+      "primitives": [],
+      "retrieval_tags": [],
+      "eligible_for_bridge_search": true
+    },
+    {
+      "pair_id": "SF-19",
+      "romanian_node": "Muraturi de castraveti",
+      "comparison_node": "Fermented Dill Pickles",
+      "comparison_country": "USA",
+      "shared_problem": "Preserving cucumbers",
+      "shared_process": "Cucumbers are submerged in salt brine and cured through fermentation",
+      "critical_difference": "Romanian household spice and vessel traditions differ from the tested US formula which includes measured vinegar salt temperature time and optional heat processing",
+      "claim_level": "fermented_cucumber_family",
+      "validation_status": "provisionally_validated",
+      "primitives": [
+        "P8"
+      ],
+      "retrieval_tags": [
+        "preservation"
+      ],
+      "eligible_for_bridge_search": true
+    },
+    {
+      "pair_id": "SF-20",
+      "romanian_node": "Peltea de gutui",
+      "comparison_node": "Quince Jelly",
+      "comparison_country": "USA",
+      "shared_problem": "Preserving quince juice as a gel",
+      "shared_process": "Quince is simmered and strained; heat sugar acidity and natural pectin produce a shelf-stable gel",
+      "critical_difference": "Romanian household recipes vary and may use apples or fruit residues; the US node is a standardized tested canning formulation with measured acidity and processing time",
+      "claim_level": "quince_pectin_gel_family",
+      "validation_status": "provisionally_validated",
+      "primitives": [
+        "P8"
+      ],
+      "retrieval_tags": [
+        "preservation"
+      ],
+      "eligible_for_bridge_search": true
+    },
+    {
+      "pair_id": "SF-21",
+      "romanian_node": "Zacusca",
+      "comparison_node": "Extension-tested Roasted Red Pepper Spread",
+      "comparison_country": "USA",
+      "shared_problem": "Preserving the autumn vegetable harvest",
+      "shared_process": "Peppers and other vegetables are roasted peeled reduced acidified and heat-processed in jars",
+      "critical_difference": "Romanian zacusca is a named inherited food commonly combining eggplant peppers onion and tomato; the US node is a modern tested extension recipe and only a technical comparator",
+      "claim_level": "roasted_vegetable_preserve_technical_comparator",
+      "validation_status": "provisionally_validated",
+      "primitives": [
+        "P8"
+      ],
+      "retrieval_tags": [
+        "preservation"
+      ],
+      "eligible_for_bridge_search": true
+    },
+    {
+      "pair_id": "SF-22",
+      "romanian_node": "Fasole scazuta",
+      "comparison_node": "American Baked Beans",
+      "comparison_country": "USA",
+      "shared_problem": "Turning dried beans into a substantial stored or communal dish",
+      "shared_process": "Beans are soaked cooked with aromatics and reduced in a savory or sweetened sauce",
+      "critical_difference": "Romanian fasting and meat versions use regional tomato herb and smoked-pork profiles; US baked-bean formulas often use molasses brown sugar mustard or pork and modern canning requires pressure processing",
+      "claim_level": "slow_cooked_bean_analogy",
+      "validation_status": "provisionally_validated",
+      "primitives": [
+        "P8"
+      ],
+      "retrieval_tags": [
+        "preservation"
+      ],
+      "eligible_for_bridge_search": true
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# The local smoke test uses Node.js only. Colab GPU training dependencies are kept explicit.
+transformers==4.46.3
+datasets==3.1.0
+peft==0.13.2
+accelerate==1.1.1
+codecarbon==2.8.2

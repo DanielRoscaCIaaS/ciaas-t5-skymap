@@ -1,0 +1,10 @@
+{
+  "status": "deterministic_index_audit_not_experimental_result",
+  "baseline_candidates": 22,
+  "after_P2_to_P8_filter": 14,
+  "after_preservation_mode_filter": 1,
+  "candidate_ids": [
+    "SF-01"
+  ],
+  "warning": "Counts describe rule-based indexing of an existing registry. They do not measure model accuracy, compute energy, physical energy, or causal cultural relationships."
+}

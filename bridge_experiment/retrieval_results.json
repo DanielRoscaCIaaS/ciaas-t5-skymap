@@ -1,0 +1,444 @@
+{
+  "experiment_id": "T5-P2-P8-RETRIEVAL-v1",
+  "status": "exploratory_multi_query_retrieval",
+  "query_set_id": "T5-P2-P8-RETRIEVAL-QUERIES-v1",
+  "candidate_index_id": "T4-SLOW-FOOD-22-BRIDGE-INDEX-v1",
+  "representation": "TF-IDF cosine; identical query and candidate text across arms; only candidate gating differs",
+  "per_query": [
+    {
+      "query_id": "Q01",
+      "target_pair_id": "SF-01",
+      "arm": "flat_search",
+      "candidates_scored": 22,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q01",
+      "target_pair_id": "SF-01",
+      "arm": "isolated_maps",
+      "candidates_scored": 22,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q01",
+      "target_pair_id": "SF-01",
+      "arm": "linked_p2_p8",
+      "candidates_scored": 14,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q01",
+      "target_pair_id": "SF-01",
+      "arm": "scrambled_bridge",
+      "candidates_scored": 8,
+      "target_rank": null,
+      "top1_correct": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "query_id": "Q02",
+      "target_pair_id": "SF-02",
+      "arm": "flat_search",
+      "candidates_scored": 22,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q02",
+      "target_pair_id": "SF-02",
+      "arm": "isolated_maps",
+      "candidates_scored": 22,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q02",
+      "target_pair_id": "SF-02",
+      "arm": "linked_p2_p8",
+      "candidates_scored": 14,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q02",
+      "target_pair_id": "SF-02",
+      "arm": "scrambled_bridge",
+      "candidates_scored": 8,
+      "target_rank": null,
+      "top1_correct": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "query_id": "Q03",
+      "target_pair_id": "SF-03",
+      "arm": "flat_search",
+      "candidates_scored": 22,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q03",
+      "target_pair_id": "SF-03",
+      "arm": "isolated_maps",
+      "candidates_scored": 22,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q03",
+      "target_pair_id": "SF-03",
+      "arm": "linked_p2_p8",
+      "candidates_scored": 14,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q03",
+      "target_pair_id": "SF-03",
+      "arm": "scrambled_bridge",
+      "candidates_scored": 8,
+      "target_rank": null,
+      "top1_correct": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "query_id": "Q04",
+      "target_pair_id": "SF-04",
+      "arm": "flat_search",
+      "candidates_scored": 22,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q04",
+      "target_pair_id": "SF-04",
+      "arm": "isolated_maps",
+      "candidates_scored": 22,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q04",
+      "target_pair_id": "SF-04",
+      "arm": "linked_p2_p8",
+      "candidates_scored": 14,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q04",
+      "target_pair_id": "SF-04",
+      "arm": "scrambled_bridge",
+      "candidates_scored": 8,
+      "target_rank": null,
+      "top1_correct": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "query_id": "Q05",
+      "target_pair_id": "SF-11",
+      "arm": "flat_search",
+      "candidates_scored": 22,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q05",
+      "target_pair_id": "SF-11",
+      "arm": "isolated_maps",
+      "candidates_scored": 22,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q05",
+      "target_pair_id": "SF-11",
+      "arm": "linked_p2_p8",
+      "candidates_scored": 14,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q05",
+      "target_pair_id": "SF-11",
+      "arm": "scrambled_bridge",
+      "candidates_scored": 8,
+      "target_rank": null,
+      "top1_correct": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "query_id": "Q06",
+      "target_pair_id": "SF-12",
+      "arm": "flat_search",
+      "candidates_scored": 22,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q06",
+      "target_pair_id": "SF-12",
+      "arm": "isolated_maps",
+      "candidates_scored": 22,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q06",
+      "target_pair_id": "SF-12",
+      "arm": "linked_p2_p8",
+      "candidates_scored": 14,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q06",
+      "target_pair_id": "SF-12",
+      "arm": "scrambled_bridge",
+      "candidates_scored": 8,
+      "target_rank": null,
+      "top1_correct": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "query_id": "Q07",
+      "target_pair_id": "SF-16",
+      "arm": "flat_search",
+      "candidates_scored": 22,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q07",
+      "target_pair_id": "SF-16",
+      "arm": "isolated_maps",
+      "candidates_scored": 22,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q07",
+      "target_pair_id": "SF-16",
+      "arm": "linked_p2_p8",
+      "candidates_scored": 14,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q07",
+      "target_pair_id": "SF-16",
+      "arm": "scrambled_bridge",
+      "candidates_scored": 8,
+      "target_rank": null,
+      "top1_correct": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "query_id": "Q08",
+      "target_pair_id": "SF-17",
+      "arm": "flat_search",
+      "candidates_scored": 22,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q08",
+      "target_pair_id": "SF-17",
+      "arm": "isolated_maps",
+      "candidates_scored": 22,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q08",
+      "target_pair_id": "SF-17",
+      "arm": "linked_p2_p8",
+      "candidates_scored": 14,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q08",
+      "target_pair_id": "SF-17",
+      "arm": "scrambled_bridge",
+      "candidates_scored": 8,
+      "target_rank": null,
+      "top1_correct": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "query_id": "Q09",
+      "target_pair_id": "SF-19",
+      "arm": "flat_search",
+      "candidates_scored": 22,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q09",
+      "target_pair_id": "SF-19",
+      "arm": "isolated_maps",
+      "candidates_scored": 22,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q09",
+      "target_pair_id": "SF-19",
+      "arm": "linked_p2_p8",
+      "candidates_scored": 14,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q09",
+      "target_pair_id": "SF-19",
+      "arm": "scrambled_bridge",
+      "candidates_scored": 8,
+      "target_rank": null,
+      "top1_correct": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "query_id": "Q10",
+      "target_pair_id": "SF-20",
+      "arm": "flat_search",
+      "candidates_scored": 22,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q10",
+      "target_pair_id": "SF-20",
+      "arm": "isolated_maps",
+      "candidates_scored": 22,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q10",
+      "target_pair_id": "SF-20",
+      "arm": "linked_p2_p8",
+      "candidates_scored": 14,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q10",
+      "target_pair_id": "SF-20",
+      "arm": "scrambled_bridge",
+      "candidates_scored": 8,
+      "target_rank": null,
+      "top1_correct": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "query_id": "Q11",
+      "target_pair_id": "SF-21",
+      "arm": "flat_search",
+      "candidates_scored": 22,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q11",
+      "target_pair_id": "SF-21",
+      "arm": "isolated_maps",
+      "candidates_scored": 22,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q11",
+      "target_pair_id": "SF-21",
+      "arm": "linked_p2_p8",
+      "candidates_scored": 14,
+      "target_rank": 1,
+      "top1_correct": true,
+      "reciprocal_rank": 1
+    },
+    {
+      "query_id": "Q11",
+      "target_pair_id": "SF-21",
+      "arm": "scrambled_bridge",
+      "candidates_scored": 8,
+      "target_rank": null,
+      "top1_correct": false,
+      "reciprocal_rank": 0
+    }
+  ],
+  "summary": [
+    {
+      "arm": "flat_search",
+      "query_count": 11,
+      "mean_candidates_scored": 22,
+      "top1_accuracy": 1,
+      "mean_reciprocal_rank": 1,
+      "search_space_reduction_vs_flat": 0
+    },
+    {
+      "arm": "isolated_maps",
+      "query_count": 11,
+      "mean_candidates_scored": 22,
+      "top1_accuracy": 1,
+      "mean_reciprocal_rank": 1,
+      "search_space_reduction_vs_flat": 0
+    },
+    {
+      "arm": "linked_p2_p8",
+      "query_count": 11,
+      "mean_candidates_scored": 14,
+      "top1_accuracy": 1,
+      "mean_reciprocal_rank": 1,
+      "search_space_reduction_vs_flat": 0.36363636363636365
+    },
+    {
+      "arm": "scrambled_bridge",
+      "query_count": 11,
+      "mean_candidates_scored": 8,
+      "top1_accuracy": 0,
+      "mean_reciprocal_rank": 0,
+      "search_space_reduction_vs_flat": 0.6363636363636364
+    }
+  ],
+  "limitations": [
+    "Queries were manually paraphrased from the same bounded registry used to construct candidate descriptions.",
+    "This evaluates retrieval and pruning, not model training or energy consumption.",
+    "A confirmatory test requires independently authored blinded queries and frozen splits."
+  ]
+}

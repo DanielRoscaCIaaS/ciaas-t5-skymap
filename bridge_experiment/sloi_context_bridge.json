@@ -1,0 +1,47 @@
+{
+  "bridge_id": "T5-T3-T4-SLOI-001",
+  "heard_form": "sloi",
+  "language": "ro",
+  "source_test": "T3 Linguistic Map",
+  "procedure_test": "T4 Slow Food Map",
+  "context_test": "T5 Sky/Calendar Map",
+  "candidate_senses": [
+    {
+      "sense_id": "SLOI_FROZEN_WATER",
+      "gloss": "mass or slab of ice / frozen water",
+      "t3_anchor": {
+        "triad_id": "LG-06",
+        "concept": "water",
+        "ro": "apă",
+        "cn": "水",
+        "navajo": "tó",
+        "relationship": "independent_semantic_alignment"
+      },
+      "required_context": ["frozen_surface_visual", "temperature_at_or_below_freezing"],
+      "t5_effects": ["terrain_hazard", "traction_constraint", "battery_derating", "route_replanning"],
+      "t4_route": null
+    },
+    {
+      "sense_id": "SLOI_PRESERVED_FOOD",
+      "gloss": "Romanian pastoral meat preserved beneath fat",
+      "t3_anchor": {
+        "triad_id": "LG-15",
+        "concept": "sheep",
+        "ro": "oaie",
+        "cn": "羊",
+        "navajo": "dibé",
+        "relationship": "independent_semantic_alignment"
+      },
+      "required_context": ["food_or_kitchen_domain", "meat_or_fat_object_evidence"],
+      "t5_effects": ["winter_survival_process_relevant"],
+      "t4_route": {
+        "primitive": "P8",
+        "triad_id": "SF-P8-TRIAD-001",
+        "target_pair": "SF-01"
+      }
+    }
+  ],
+  "abstention_rule": "If winter is the only evidence, retain both senses and acquire sensor or task-domain evidence.",
+  "claim_status": "provisional_cross_test_routing_design"
+}
+

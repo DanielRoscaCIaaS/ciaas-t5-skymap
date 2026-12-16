@@ -1,0 +1,152 @@
+{
+  "experiment_id": "T5-P2-P8-SEARCH-PILOT-v1",
+  "status": "exploratory_deterministic_bridge_pilot",
+  "dataset_id": "T5-P2-P8-BRIDGE-v0.3",
+  "source_candidate_count": 22,
+  "task_count": 3,
+  "runs": [
+    {
+      "arm": "flat_search",
+      "culture_arm": "RO",
+      "candidates_evaluated": 22,
+      "target_retrieved": true
+    },
+    {
+      "arm": "flat_search",
+      "culture_arm": "CN",
+      "candidates_evaluated": 22,
+      "target_retrieved": true
+    },
+    {
+      "arm": "flat_search",
+      "culture_arm": "US",
+      "candidates_evaluated": 22,
+      "target_retrieved": true
+    },
+    {
+      "arm": "isolated_maps",
+      "culture_arm": "RO",
+      "candidates_evaluated": 22,
+      "target_retrieved": true
+    },
+    {
+      "arm": "isolated_maps",
+      "culture_arm": "CN",
+      "candidates_evaluated": 22,
+      "target_retrieved": true
+    },
+    {
+      "arm": "isolated_maps",
+      "culture_arm": "US",
+      "candidates_evaluated": 22,
+      "target_retrieved": true
+    },
+    {
+      "arm": "linked_p2_p8",
+      "culture_arm": "RO",
+      "candidates_evaluated": 14,
+      "target_retrieved": true
+    },
+    {
+      "arm": "linked_p2_p8",
+      "culture_arm": "CN",
+      "candidates_evaluated": 14,
+      "target_retrieved": true
+    },
+    {
+      "arm": "linked_p2_p8",
+      "culture_arm": "US",
+      "candidates_evaluated": 14,
+      "target_retrieved": true
+    },
+    {
+      "arm": "linked_p2_p8_process",
+      "culture_arm": "RO",
+      "candidates_evaluated": 1,
+      "target_retrieved": true
+    },
+    {
+      "arm": "linked_p2_p8_process",
+      "culture_arm": "CN",
+      "candidates_evaluated": 1,
+      "target_retrieved": true
+    },
+    {
+      "arm": "linked_p2_p8_process",
+      "culture_arm": "US",
+      "candidates_evaluated": 1,
+      "target_retrieved": true
+    },
+    {
+      "arm": "scrambled_bridge",
+      "culture_arm": "RO",
+      "candidates_evaluated": 8,
+      "target_retrieved": false
+    },
+    {
+      "arm": "scrambled_bridge",
+      "culture_arm": "CN",
+      "candidates_evaluated": 8,
+      "target_retrieved": false
+    },
+    {
+      "arm": "scrambled_bridge",
+      "culture_arm": "US",
+      "candidates_evaluated": 8,
+      "target_retrieved": false
+    }
+  ],
+  "summary": [
+    {
+      "arm": "flat_search",
+      "tasks": 3,
+      "total_candidates_evaluated": 66,
+      "successful_tasks": 3,
+      "mean_candidates_evaluated": 22,
+      "task_accuracy": 1,
+      "search_space_reduction_vs_flat": 0
+    },
+    {
+      "arm": "isolated_maps",
+      "tasks": 3,
+      "total_candidates_evaluated": 66,
+      "successful_tasks": 3,
+      "mean_candidates_evaluated": 22,
+      "task_accuracy": 1,
+      "search_space_reduction_vs_flat": 0
+    },
+    {
+      "arm": "linked_p2_p8",
+      "tasks": 3,
+      "total_candidates_evaluated": 42,
+      "successful_tasks": 3,
+      "mean_candidates_evaluated": 14,
+      "task_accuracy": 1,
+      "search_space_reduction_vs_flat": 0.36363636363636365
+    },
+    {
+      "arm": "linked_p2_p8_process",
+      "tasks": 3,
+      "total_candidates_evaluated": 3,
+      "successful_tasks": 3,
+      "mean_candidates_evaluated": 1,
+      "task_accuracy": 1,
+      "search_space_reduction_vs_flat": 0.9545454545454546
+    },
+    {
+      "arm": "scrambled_bridge",
+      "tasks": 3,
+      "total_candidates_evaluated": 24,
+      "successful_tasks": 0,
+      "mean_candidates_evaluated": 8,
+      "task_accuracy": 0,
+      "search_space_reduction_vs_flat": 0.6363636363636364
+    }
+  ],
+  "interpretation_limits": [
+    "Demonstrates deterministic graph/index pruning, not learned transfer.",
+    "Does not measure GPU or physical robot energy.",
+    "Does not authorize commercial release or source-expression ingestion.",
+    "The US member is a functional P8 analogue and not identical preservation chemistry."
+  ]
+}

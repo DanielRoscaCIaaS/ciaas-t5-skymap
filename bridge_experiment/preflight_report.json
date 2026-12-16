@@ -1,0 +1,26 @@
+{
+  "preflight_id": "T5-PREFLIGHT-v1",
+  "ready_for_exploratory_local_run": true,
+  "ready_for_confirmatory_claim": false,
+  "ready_for_commercial_release": false,
+  "errors": [],
+  "warnings": [
+    "Sky values are controlled stimuli, not location-specific ephemeris calculations.",
+    "Holdout scenarios are internal, not independently authored or blinded.",
+    "No compute-energy or robot-energy measurement is present."
+  ],
+  "counts": {
+    "bridge_arms": 3,
+    "context_cases": 20,
+    "t4_candidates": 22
+  },
+  "sha256": {
+    "bridge_dataset.json": "f3b929e3a80772bbe2b260de42c3ce386444a62f38478f2f98ed856d070ee2f6",
+    "bridge_provenance.csv": "6a1e28aeb94a73e3b39fc7168c1d63dbbcf04d3d2a60920450c4f4215f978b94",
+    "candidate_index.json": "140369d5f14f4a06d9133348f533e20949dd40158ca311b0601ecf0328074b67",
+    "context_scenarios.json": "d4501f177963ea33dd021eae6ae8d4e743b36bf38426308743161275c4016638",
+    "context_scenarios_sky.json": "102be4c587b225b25a0abcd223ae17a702df653deaaafd93a5f3d79ac53a1eda",
+    "retrieval_queries.json": "35c3a8eb2c70b0aff68352ff6192629bfce80bccfb9a7793ada41e78fdf8e539",
+    "sloi_context_bridge.json": "9e0d6e8813f407acf79960b543a3f90737f71ab6ae9e8433518f32ce4d2873a8"
+  }
+}
