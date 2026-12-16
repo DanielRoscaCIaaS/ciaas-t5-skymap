@@ -52,3 +52,7 @@ intervals and per-case top distractors.
 The [V5 diagnostic](bridge_experiment/v5/README.md) replaces the neural ranker with explicit task-specific rules; it is not an improvement to the same neural model. See [exploratory metadata](results/T5_TEST4F_CONSTRAINT_ROUTING_EXPLORATORY.json) and [cross-task transfer](results/T5_V5_CROSS_TASK_TRANSFER_DIAGNOSTIC.json). The latter exposes C16/C17, a pair with identical binary inputs and conflicting action labels. Ten astronomical triads (30 comparative records) are a different target schema and none is marked training-eligible; they cannot be silently repurposed as an independent Test 4E evaluation set.
 
 License: [Public Research Evaluation License](PUBLIC_RESEARCH_EVALUATION_LICENSE.md).
+
+### V6 — StarMap and linguistic context (exploratory)
+
+[Reproduction and prospective evaluation plan](bridge_experiment/v6/README.md) | [Sky ablation](results/T5_STARMAP_SKY_ABLATION_V6_SUMMARY.json) | [Language probe](results/T5_LINGUISTIC_CONTEXT_PROBE_V6.json). The original four-case test remains at 75% with or without sky; season-aware leave-one-out gives 85% with sky vs 80% without, while coarse action gives 80% vs 90%. The post-hoc language probe resolves C16/C17 and 20/20 known synthetic coarse action cases; it is not independent validation. No V6 energy measurement or 54-candidate retrieval result. V4/V4.1 and T4 are unchanged.
