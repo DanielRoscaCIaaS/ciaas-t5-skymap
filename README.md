@@ -22,6 +22,10 @@ Files:
 - `run_t5_experiment.mjs`: local smoke test plus final T5–T3–T4 routing test.
 - `CIaaS_T5_StarMap_10_10_10.ipynb`: Colab/Kaggle entry notebook.
 - `results/t5_experiment_local_v1.json`: machine-readable local result.
+- `bridge_experiment/T5_TEST4_PROTOCOL.md`: Test 4 human-survival sequence and ablation boundary.
+- `bridge_experiment/human_sequence_results.json`: eight-case deterministic Test 4 result.
+- `results/t5_gpu_pilot_3seeds.csv`: private three-seed Tesla T4 pilot.
+- `results/T5_GPU_PILOT_REPORT.md`: negative-result analysis and next representation threshold.
 
 Current honest count:
 

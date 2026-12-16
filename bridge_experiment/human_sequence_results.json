@@ -1,0 +1,282 @@
+{
+  "test_id": "T5-TEST4-HUMAN-SEQUENCE-v1",
+  "status": "deterministic_sequence_ablation",
+  "cases": [
+    {
+      "id": "H01",
+      "sky": true,
+      "winter": true,
+      "ice": true,
+      "heard_sloi": true,
+      "vessel": true,
+      "meat": true,
+      "fat": true,
+      "expected": "winter_fat_sealing",
+      "prediction": "winter_fat_sealing",
+      "stages": [
+        {
+          "constraint": "open_search",
+          "candidates": 54
+        },
+        {
+          "constraint": "T5_sky_cycle",
+          "candidates": 34
+        },
+        {
+          "constraint": "T5_winter_environment",
+          "candidates": 20
+        },
+        {
+          "constraint": "T3_lexical_senses",
+          "candidates": 8
+        },
+        {
+          "constraint": "T4_process_route",
+          "candidates": 1
+        }
+      ],
+      "reduction": 0.9814814814814815
+    },
+    {
+      "id": "H02",
+      "sky": true,
+      "winter": true,
+      "ice": false,
+      "heard_sloi": true,
+      "vessel": true,
+      "meat": true,
+      "fat": true,
+      "expected": "winter_fat_sealing",
+      "prediction": "winter_fat_sealing",
+      "stages": [
+        {
+          "constraint": "open_search",
+          "candidates": 54
+        },
+        {
+          "constraint": "T5_sky_cycle",
+          "candidates": 34
+        },
+        {
+          "constraint": "T5_winter_environment",
+          "candidates": 20
+        },
+        {
+          "constraint": "T3_lexical_senses",
+          "candidates": 8
+        },
+        {
+          "constraint": "T4_process_route",
+          "candidates": 1
+        }
+      ],
+      "reduction": 0.9814814814814815
+    },
+    {
+      "id": "H03",
+      "sky": false,
+      "winter": true,
+      "ice": true,
+      "heard_sloi": true,
+      "vessel": true,
+      "meat": true,
+      "fat": true,
+      "expected": "winter_fat_sealing",
+      "prediction": "winter_fat_sealing",
+      "stages": [
+        {
+          "constraint": "open_search",
+          "candidates": 54
+        },
+        {
+          "constraint": "T5_winter_environment",
+          "candidates": 20
+        },
+        {
+          "constraint": "T3_lexical_senses",
+          "candidates": 8
+        },
+        {
+          "constraint": "T4_process_route",
+          "candidates": 1
+        }
+      ],
+      "reduction": 0.9814814814814815
+    },
+    {
+      "id": "H04",
+      "sky": true,
+      "winter": true,
+      "ice": true,
+      "heard_sloi": true,
+      "vessel": true,
+      "meat": true,
+      "fat": false,
+      "expected": "preservation_family",
+      "prediction": "preservation_family",
+      "stages": [
+        {
+          "constraint": "open_search",
+          "candidates": 54
+        },
+        {
+          "constraint": "T5_sky_cycle",
+          "candidates": 34
+        },
+        {
+          "constraint": "T5_winter_environment",
+          "candidates": 20
+        },
+        {
+          "constraint": "T3_lexical_senses",
+          "candidates": 8
+        },
+        {
+          "constraint": "T4_process_route",
+          "candidates": 8
+        }
+      ],
+      "reduction": 0.8518518518518519
+    },
+    {
+      "id": "H05",
+      "sky": true,
+      "winter": true,
+      "ice": true,
+      "heard_sloi": true,
+      "vessel": false,
+      "meat": false,
+      "fat": false,
+      "expected": "ambiguous",
+      "prediction": "ambiguous",
+      "stages": [
+        {
+          "constraint": "open_search",
+          "candidates": 54
+        },
+        {
+          "constraint": "T5_sky_cycle",
+          "candidates": 34
+        },
+        {
+          "constraint": "T5_winter_environment",
+          "candidates": 20
+        },
+        {
+          "constraint": "T3_lexical_senses",
+          "candidates": 8
+        },
+        {
+          "constraint": "T4_process_route",
+          "candidates": 28
+        }
+      ],
+      "reduction": 0.4814814814814815
+    },
+    {
+      "id": "H06",
+      "sky": false,
+      "winter": false,
+      "ice": false,
+      "heard_sloi": true,
+      "vessel": true,
+      "meat": true,
+      "fat": true,
+      "expected": "fat_sealing_nonseasonal",
+      "prediction": "fat_sealing_nonseasonal",
+      "stages": [
+        {
+          "constraint": "open_search",
+          "candidates": 54
+        },
+        {
+          "constraint": "T3_lexical_senses",
+          "candidates": 8
+        },
+        {
+          "constraint": "T4_process_route",
+          "candidates": 1
+        }
+      ],
+      "reduction": 0.9814814814814815
+    },
+    {
+      "id": "H07",
+      "sky": true,
+      "winter": true,
+      "ice": true,
+      "heard_sloi": false,
+      "vessel": true,
+      "meat": true,
+      "fat": true,
+      "expected": "preservation_family",
+      "prediction": "preservation_family",
+      "stages": [
+        {
+          "constraint": "open_search",
+          "candidates": 54
+        },
+        {
+          "constraint": "T5_sky_cycle",
+          "candidates": 34
+        },
+        {
+          "constraint": "T5_winter_environment",
+          "candidates": 20
+        },
+        {
+          "constraint": "T4_process_route",
+          "candidates": 8
+        }
+      ],
+      "reduction": 0.8518518518518519
+    },
+    {
+      "id": "H08",
+      "sky": true,
+      "winter": true,
+      "ice": true,
+      "heard_sloi": true,
+      "vessel": false,
+      "meat": true,
+      "fat": true,
+      "expected": "preservation_family",
+      "prediction": "preservation_family",
+      "stages": [
+        {
+          "constraint": "open_search",
+          "candidates": 54
+        },
+        {
+          "constraint": "T5_sky_cycle",
+          "candidates": 34
+        },
+        {
+          "constraint": "T5_winter_environment",
+          "candidates": 20
+        },
+        {
+          "constraint": "T3_lexical_senses",
+          "candidates": 8
+        },
+        {
+          "constraint": "T4_process_route",
+          "candidates": 8
+        }
+      ],
+      "reduction": 0.8518518518518519
+    }
+  ],
+  "accuracy": 1,
+  "full_sequence_stability": 1,
+  "t5_context_delta": {
+    "with_environment": "winter_fat_sealing",
+    "without_environment": "fat_sealing_nonseasonal"
+  },
+  "mean_reduction": 0.8703703703703706,
+  "limitations": [
+    "Rules encode the proposed human sequence; this test validates consistency, not learned causality.",
+    "Candidate counts are graph-search proxies, not physical energy.",
+    "Independent field scenarios are still required."
+  ]
+}

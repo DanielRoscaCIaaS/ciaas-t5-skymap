@@ -1,0 +1,14 @@
+# T5 — Test 4: Human Survival Sequence / Cascaded Context
+
+Test 4 reconstructs an everyday human sequence as ordered machine context:
+
+`solstice sky → winter/cold → ice and access → heard “sloi” → vessel/meat/fat → fat-sealing preservation → winter storage and robot constraints`
+
+T5 supplies the environmental and seasonal prior. T3 preserves the lexical ambiguity of `sloi`. T4 supplies the food-process graph. The full cascade narrows an open 54-node search through successive constraints rather than asking one model to consider every hypothesis at once.
+
+The decisive ablation distinguishes two valid outcomes:
+
+- vessel + meat + fat without T5 environment: the procedure can be identified as non-seasonal fat sealing;
+- the same evidence with T5 sky/winter/ice context: the procedure is routed as winter-survival fat sealing and activates terrain, access and battery constraints.
+
+This prevents a false claim that T5 alone discovers the recipe. T5 contributes the temporal-environmental meaning and the action context. Stability is tested by removing one link at a time and checking whether the system degrades to a broader family or abstains instead of inventing certainty.

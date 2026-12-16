@@ -1,0 +1,21 @@
+{
+  "test_id": "T5-TEST4-HUMAN-SEQUENCE-v1",
+  "claim": "Human experience is represented as an ordered constraint cascade, not as proof of causality or cultural identity.",
+  "sequence": [
+    {"step": 1, "map": "T5", "event": "winter-solstice sky window", "primitive": "P2", "effect": "activate winter prior"},
+    {"step": 2, "map": "T5", "event": "cold, ice and difficult access", "primitive": "P4", "effect": "constrain terrain and battery planning"},
+    {"step": 3, "map": "T3", "event": "robot hears Romanian form sloi", "primitive": "linguistic ambiguity", "effect": "retain ice and preserved-food senses"},
+    {"step": 4, "map": "T4", "event": "vessel, meat and rendered-fat cues", "primitive": "P8", "effect": "select fat-sealing preservation procedures"},
+    {"step": 5, "map": "T5-T3-T4", "event": "preparation and winter storage", "primitive": "P6", "effect": "route action while preserving provenance and abstention"}
+  ],
+  "paraphrase_cases": [
+    {"id":"H01","sky":true,"winter":true,"ice":true,"heard_sloi":true,"vessel":true,"meat":true,"fat":true,"expected":"winter_fat_sealing"},
+    {"id":"H02","sky":true,"winter":true,"ice":false,"heard_sloi":true,"vessel":true,"meat":true,"fat":true,"expected":"winter_fat_sealing"},
+    {"id":"H03","sky":false,"winter":true,"ice":true,"heard_sloi":true,"vessel":true,"meat":true,"fat":true,"expected":"winter_fat_sealing"},
+    {"id":"H04","sky":true,"winter":true,"ice":true,"heard_sloi":true,"vessel":true,"meat":true,"fat":false,"expected":"preservation_family"},
+    {"id":"H05","sky":true,"winter":true,"ice":true,"heard_sloi":true,"vessel":false,"meat":false,"fat":false,"expected":"ambiguous"},
+    {"id":"H06","sky":false,"winter":false,"ice":false,"heard_sloi":true,"vessel":true,"meat":true,"fat":true,"expected":"fat_sealing_nonseasonal"},
+    {"id":"H07","sky":true,"winter":true,"ice":true,"heard_sloi":false,"vessel":true,"meat":true,"fat":true,"expected":"preservation_family"},
+    {"id":"H08","sky":true,"winter":true,"ice":true,"heard_sloi":true,"vessel":false,"meat":true,"fat":true,"expected":"preservation_family"}
+  ]
+}

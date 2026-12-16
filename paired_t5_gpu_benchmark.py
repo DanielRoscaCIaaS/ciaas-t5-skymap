@@ -8,7 +8,7 @@ import torch, yaml
 from codecarbon import EmissionsTracker
 from datasets import Dataset
 from peft import LoraConfig, get_peft_model
-from transformers import (AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig,
+from transformers import (AutoModelForCausalLM, AutoTokenizer,
     DataCollatorForLanguageModeling, Trainer, TrainerCallback, TrainingArguments)
 
 ROOT = Path(__file__).resolve().parent
@@ -50,8 +50,10 @@ def ds(rows, split):
     return Dataset.from_list([{"input_ids":r["input_ids"],"attention_mask":[1]*len(r["input_ids"])} for r in rows if r["split"]==split])
 
 def model_for(cfg):
-    q=BitsAndBytesConfig(load_in_4bit=True,bnb_4bit_quant_type="nf4",bnb_4bit_compute_dtype=torch.float16,bnb_4bit_use_double_quant=True)
-    m=AutoModelForCausalLM.from_pretrained(cfg["model_name"],quantization_config=q,device_map="auto")
+    # Colab's current Python 3.13/CUDA 13 image has no compatible 4-bit
+    # bitsandbytes binary. OPT-125M fits on a T4 in FP16, so all arms use the
+    # same full-precision base checkpoint plus identical LoRA adapters.
+    m=AutoModelForCausalLM.from_pretrained(cfg["model_name"],torch_dtype=torch.float16,device_map="auto")
     return get_peft_model(m,LoraConfig(task_type="CAUSAL_LM",r=cfg["lora_r"],lora_alpha=cfg["lora_alpha"],lora_dropout=cfg["lora_dropout"],target_modules=["q_proj","v_proj"]))
 
 class Curve(TrainerCallback):
