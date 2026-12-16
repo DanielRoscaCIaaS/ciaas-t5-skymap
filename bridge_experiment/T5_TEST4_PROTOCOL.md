@@ -30,3 +30,16 @@ arm order. The primary endpoint is paired measured Wh reduction with a 95%
 bootstrap confidence interval strictly above zero. Wall time and hypotheses
 scored are secondary endpoints. Search-space reduction, retention quality and
 GPU energy are reported as separate KPIs. The measurement platform is NVIDIA Tesla T4.
+
+## V4 controlled decision rule
+
+V4 adds `random_matched`, which samples exactly the same number of candidates
+as the CIaaS cascade for each case and seed. The decision gate requires all of:
+
+- mean CIaaS top-1 accuracy ≥ 0.75;
+- CIaaS top-1 and MRR greater than the size-matched random control;
+- the lower bound of the paired bootstrap 95% CI for energy reduction versus
+  flat search greater than zero.
+
+MRR, Recall@3, Recall@5, log-loss, Brier score and gold-logit margin are
+reported with per-case top-three diagnostics.
