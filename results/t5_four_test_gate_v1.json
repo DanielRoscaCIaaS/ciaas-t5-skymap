@@ -1,0 +1,62 @@
+{
+  "experiment": "CIaaS T5 FOUR-TEST GATE v1",
+  "run_at": "2026-12-16T04:58:47.951Z",
+  "tests": [
+    {
+      "id": "T5-TEST1",
+      "name": "Star Map 10-10-10 integrity",
+      "pass": true,
+      "metrics": {
+        "records": 30,
+        "cultures": {
+          "RO": 10,
+          "CN": 10,
+          "US": 10
+        },
+        "splits": {
+          "train": 21,
+          "eval": 6,
+          "test": 3
+        }
+      }
+    },
+    {
+      "id": "T5-TEST2",
+      "name": "GPU semantic efficiency",
+      "pass": false,
+      "metrics": {
+        "seeds": 3,
+        "ciaas_mean_test_loss": 5.578368333333334,
+        "scrambled_mean_test_loss": 3.868893,
+        "ciaas_mean_wh": 0.006304,
+        "scrambled_mean_wh": 0.005894
+      },
+      "stop_rule": "Do not run 10 seeds while joint quality-energy criterion fails."
+    },
+    {
+      "id": "T5-TEST3",
+      "name": "T5 to T3 to T4 contextual routing",
+      "pass": true,
+      "metrics": {
+        "accuracy": 1,
+        "candidates_before": 54,
+        "mean_candidates_after": 3.6666666666666665
+      }
+    },
+    {
+      "id": "T5-TEST4",
+      "name": "Human Survival Sequence and sky-to-life triad",
+      "pass": true,
+      "metrics": {
+        "ablation_accuracy": 1,
+        "full_sequence_stability": 1,
+        "mean_search_reduction": 0.8703703703703706,
+        "triad": "Sky form transferred into human structure"
+      }
+    }
+  ],
+  "passed": 3,
+  "failed": 1,
+  "overall_pass": false,
+  "next_action": "Redesign Test 2 representations with matched syntax and prediction target; freeze Tests 1, 3 and 4."
+}

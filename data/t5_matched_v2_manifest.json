@@ -1,0 +1,229 @@
+{
+  "version": "matched_v2",
+  "records": 30,
+  "cultures": {
+    "RO": 10,
+    "CN": 10,
+    "US": 10
+  },
+  "frozen_parent": "t5_star_maps_30_v1",
+  "changed_fields": [
+    "representation",
+    "text",
+    "representation_version"
+  ],
+  "unchanged_evidence": true,
+  "all_records_identical_token_multiset": true,
+  "audit": [
+    {
+      "record_id": "T5-001-RO",
+      "baseline_whitespace_tokens": 33,
+      "ciaas_whitespace_tokens": 33,
+      "scrambled_whitespace_tokens": 33,
+      "identical_token_multiset": true
+    },
+    {
+      "record_id": "T5-001-CN",
+      "baseline_whitespace_tokens": 38,
+      "ciaas_whitespace_tokens": 38,
+      "scrambled_whitespace_tokens": 38,
+      "identical_token_multiset": true
+    },
+    {
+      "record_id": "T5-001-US",
+      "baseline_whitespace_tokens": 34,
+      "ciaas_whitespace_tokens": 34,
+      "scrambled_whitespace_tokens": 34,
+      "identical_token_multiset": true
+    },
+    {
+      "record_id": "T5-002-RO",
+      "baseline_whitespace_tokens": 38,
+      "ciaas_whitespace_tokens": 38,
+      "scrambled_whitespace_tokens": 38,
+      "identical_token_multiset": true
+    },
+    {
+      "record_id": "T5-002-CN",
+      "baseline_whitespace_tokens": 32,
+      "ciaas_whitespace_tokens": 32,
+      "scrambled_whitespace_tokens": 32,
+      "identical_token_multiset": true
+    },
+    {
+      "record_id": "T5-002-US",
+      "baseline_whitespace_tokens": 32,
+      "ciaas_whitespace_tokens": 32,
+      "scrambled_whitespace_tokens": 32,
+      "identical_token_multiset": true
+    },
+    {
+      "record_id": "T5-003-RO",
+      "baseline_whitespace_tokens": 34,
+      "ciaas_whitespace_tokens": 34,
+      "scrambled_whitespace_tokens": 34,
+      "identical_token_multiset": true
+    },
+    {
+      "record_id": "T5-003-CN",
+      "baseline_whitespace_tokens": 33,
+      "ciaas_whitespace_tokens": 33,
+      "scrambled_whitespace_tokens": 33,
+      "identical_token_multiset": true
+    },
+    {
+      "record_id": "T5-003-US",
+      "baseline_whitespace_tokens": 33,
+      "ciaas_whitespace_tokens": 33,
+      "scrambled_whitespace_tokens": 33,
+      "identical_token_multiset": true
+    },
+    {
+      "record_id": "T5-004-RO",
+      "baseline_whitespace_tokens": 33,
+      "ciaas_whitespace_tokens": 33,
+      "scrambled_whitespace_tokens": 33,
+      "identical_token_multiset": true
+    },
+    {
+      "record_id": "T5-004-CN",
+      "baseline_whitespace_tokens": 34,
+      "ciaas_whitespace_tokens": 34,
+      "scrambled_whitespace_tokens": 34,
+      "identical_token_multiset": true
+    },
+    {
+      "record_id": "T5-004-US",
+      "baseline_whitespace_tokens": 33,
+      "ciaas_whitespace_tokens": 33,
+      "scrambled_whitespace_tokens": 33,
+      "identical_token_multiset": true
+    },
+    {
+      "record_id": "T5-005-RO",
+      "baseline_whitespace_tokens": 38,
+      "ciaas_whitespace_tokens": 38,
+      "scrambled_whitespace_tokens": 38,
+      "identical_token_multiset": true
+    },
+    {
+      "record_id": "T5-005-CN",
+      "baseline_whitespace_tokens": 32,
+      "ciaas_whitespace_tokens": 32,
+      "scrambled_whitespace_tokens": 32,
+      "identical_token_multiset": true
+    },
+    {
+      "record_id": "T5-005-US",
+      "baseline_whitespace_tokens": 35,
+      "ciaas_whitespace_tokens": 35,
+      "scrambled_whitespace_tokens": 35,
+      "identical_token_multiset": true
+    },
+    {
+      "record_id": "T5-006-RO",
+      "baseline_whitespace_tokens": 33,
+      "ciaas_whitespace_tokens": 33,
+      "scrambled_whitespace_tokens": 33,
+      "identical_token_multiset": true
+    },
+    {
+      "record_id": "T5-006-CN",
+      "baseline_whitespace_tokens": 33,
+      "ciaas_whitespace_tokens": 33,
+      "scrambled_whitespace_tokens": 33,
+      "identical_token_multiset": true
+    },
+    {
+      "record_id": "T5-006-US",
+      "baseline_whitespace_tokens": 31,
+      "ciaas_whitespace_tokens": 31,
+      "scrambled_whitespace_tokens": 31,
+      "identical_token_multiset": true
+    },
+    {
+      "record_id": "T5-007-RO",
+      "baseline_whitespace_tokens": 35,
+      "ciaas_whitespace_tokens": 35,
+      "scrambled_whitespace_tokens": 35,
+      "identical_token_multiset": true
+    },
+    {
+      "record_id": "T5-007-CN",
+      "baseline_whitespace_tokens": 39,
+      "ciaas_whitespace_tokens": 39,
+      "scrambled_whitespace_tokens": 39,
+      "identical_token_multiset": true
+    },
+    {
+      "record_id": "T5-007-US",
+      "baseline_whitespace_tokens": 34,
+      "ciaas_whitespace_tokens": 34,
+      "scrambled_whitespace_tokens": 34,
+      "identical_token_multiset": true
+    },
+    {
+      "record_id": "T5-008-RO",
+      "baseline_whitespace_tokens": 34,
+      "ciaas_whitespace_tokens": 34,
+      "scrambled_whitespace_tokens": 34,
+      "identical_token_multiset": true
+    },
+    {
+      "record_id": "T5-008-CN",
+      "baseline_whitespace_tokens": 34,
+      "ciaas_whitespace_tokens": 34,
+      "scrambled_whitespace_tokens": 34,
+      "identical_token_multiset": true
+    },
+    {
+      "record_id": "T5-008-US",
+      "baseline_whitespace_tokens": 32,
+      "ciaas_whitespace_tokens": 32,
+      "scrambled_whitespace_tokens": 32,
+      "identical_token_multiset": true
+    },
+    {
+      "record_id": "T5-009-RO",
+      "baseline_whitespace_tokens": 35,
+      "ciaas_whitespace_tokens": 35,
+      "scrambled_whitespace_tokens": 35,
+      "identical_token_multiset": true
+    },
+    {
+      "record_id": "T5-009-CN",
+      "baseline_whitespace_tokens": 35,
+      "ciaas_whitespace_tokens": 35,
+      "scrambled_whitespace_tokens": 35,
+      "identical_token_multiset": true
+    },
+    {
+      "record_id": "T5-009-US",
+      "baseline_whitespace_tokens": 36,
+      "ciaas_whitespace_tokens": 36,
+      "scrambled_whitespace_tokens": 36,
+      "identical_token_multiset": true
+    },
+    {
+      "record_id": "T5-010-RO",
+      "baseline_whitespace_tokens": 38,
+      "ciaas_whitespace_tokens": 38,
+      "scrambled_whitespace_tokens": 38,
+      "identical_token_multiset": true
+    },
+    {
+      "record_id": "T5-010-CN",
+      "baseline_whitespace_tokens": 35,
+      "ciaas_whitespace_tokens": 35,
+      "scrambled_whitespace_tokens": 35,
+      "identical_token_multiset": true
+    },
+    {
+      "record_id": "T5-010-US",
+      "baseline_whitespace_tokens": 37,
+      "ciaas_whitespace_tokens": 37,
+      "scrambled_whitespace_tokens": 37,
+      "identical_token_multiset": true
+    }
+  ]
+}

@@ -13,7 +13,6 @@ from transformers import (AutoModelForCausalLM, AutoTokenizer,
 
 ROOT = Path(__file__).resolve().parent
 ARMS = ("baseline", "ciaas", "scrambled")
-FILES = {a: ROOT / "data" / f"t5_star_maps_{a}_30_v1.jsonl" for a in ARMS}
 SEEDS = (42, 137, 314, 2025, 8675309, 73, 2718, 4096, 65537, 104729)
 
 def load(path):
@@ -71,11 +70,12 @@ def run_arm(arm, rows, tok, cfg, out, seed):
     del trainer,model; torch.cuda.empty_cache(); return result
 
 def main():
-    p=argparse.ArgumentParser(); p.add_argument("--seed",type=int,default=42); p.add_argument("--repeats",type=int,choices=(1,3,10),default=1); args=p.parse_args()
-    cfg=yaml.safe_load((ROOT/"config.yaml").read_text(encoding="utf-8")); groups={a:load(FILES[a]) for a in ARMS}; validate(groups)
+    p=argparse.ArgumentParser(); p.add_argument("--seed",type=int,default=42); p.add_argument("--repeats",type=int,choices=(1,3,10),default=1); p.add_argument("--dataset-version",choices=("v1","v2"),default="v1"); args=p.parse_args()
+    files={a:ROOT/"data"/f"t5_star_maps_{a}_30_{args.dataset_version}.jsonl" for a in ARMS}
+    cfg=yaml.safe_load((ROOT/"config.yaml").read_text(encoding="utf-8")); groups={a:load(files[a]) for a in ARMS}; validate(groups)
     if not torch.cuda.is_available() or "T4" not in torch.cuda.get_device_name(0): raise RuntimeError("Controlled benchmark requires NVIDIA T4")
     tok=AutoTokenizer.from_pretrained(cfg["model_name"]); tok.pad_token=tok.eos_token; paired,audit=equalize(groups,tok,cfg["max_length"])
-    out=ROOT/"outputs"/"t5_gpu_v1"; out.mkdir(parents=True,exist_ok=True); audit.to_csv(out/"token_equalization_audit.csv",index=False)
+    out=ROOT/"outputs"/f"t5_gpu_{args.dataset_version}"; out.mkdir(parents=True,exist_ok=True); audit.to_csv(out/"token_equalization_audit.csv",index=False)
     seeds=(args.seed,) if args.repeats == 1 else SEEDS[:args.repeats]; results=[]
     for seed in seeds:
         order=list(ARMS); random.Random(seed).shuffle(order)
