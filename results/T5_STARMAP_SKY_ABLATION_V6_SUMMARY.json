@@ -1,0 +1,228 @@
+{
+  "test_id": "T5-STARMAP-SKY-ABLATION-EXPLORATORY-v6",
+  "status": "EXPLORATORY_INTERNAL_SYNTHETIC_NO_GPU",
+  "source": "T5-T3-T4-SKY-CONTEXT-v2",
+  "original_split": {
+    "train": [
+      "C01",
+      "C02",
+      "C03",
+      "C06",
+      "C07",
+      "C08",
+      "C11",
+      "C12",
+      "C16",
+      "C17",
+      "C18",
+      "C19"
+    ],
+    "eval": [
+      "C04",
+      "C09",
+      "C13",
+      "C15"
+    ],
+    "test": [
+      "C05",
+      "C10",
+      "C14",
+      "C20"
+    ]
+  },
+  "model": "multinomial naive Bayes, Laplace smoothing",
+  "winter_label_used_as_feature": false,
+  "independent_evaluation": false,
+  "gpu_energy_wh": null,
+  "limitations": [
+    "20 internally authored synthetic scenarios, not real ephemerides.",
+    "The seasonal retrieval target is derived from existing action and season labels.",
+    "No direct use of cultural triad records in this ablation; tests astronomical context features only.",
+    "Class scores are not 54-candidate search or energy measurements.",
+    "Repeated random draws are not independent cases."
+  ],
+  "summary": {
+    "original_action/eval": {
+      "no_sky": {
+        "distinct_cases": 4,
+        "runs": 1,
+        "top1": 1,
+        "mrr": 1.0,
+        "recall3": 1
+      },
+      "raw_sky": {
+        "distinct_cases": 4,
+        "runs": 1,
+        "top1": 1,
+        "mrr": 1.0,
+        "recall3": 1
+      },
+      "semantic_sky": {
+        "distinct_cases": 4,
+        "runs": 1,
+        "top1": 1,
+        "mrr": 1.0,
+        "recall3": 1
+      },
+      "scrambled_sky": {
+        "distinct_cases": 4,
+        "runs": 10,
+        "top1": 0.85,
+        "mrr": 0.9208333333333333,
+        "recall3": 1
+      }
+    },
+    "original_action/test": {
+      "no_sky": {
+        "distinct_cases": 4,
+        "runs": 1,
+        "top1": 0.75,
+        "mrr": 0.875,
+        "recall3": 1
+      },
+      "raw_sky": {
+        "distinct_cases": 4,
+        "runs": 1,
+        "top1": 0.75,
+        "mrr": 0.875,
+        "recall3": 1
+      },
+      "semantic_sky": {
+        "distinct_cases": 4,
+        "runs": 1,
+        "top1": 0.75,
+        "mrr": 0.875,
+        "recall3": 1
+      },
+      "scrambled_sky": {
+        "distinct_cases": 4,
+        "runs": 10,
+        "top1": 0.925,
+        "mrr": 0.9625,
+        "recall3": 1
+      }
+    },
+    "original_action/leave_one_out": {
+      "no_sky": {
+        "distinct_cases": 20,
+        "runs": 1,
+        "top1": 0.9,
+        "mrr": 0.95,
+        "recall3": 1
+      },
+      "raw_sky": {
+        "distinct_cases": 20,
+        "runs": 1,
+        "top1": 0.85,
+        "mrr": 0.925,
+        "recall3": 1
+      },
+      "semantic_sky": {
+        "distinct_cases": 20,
+        "runs": 1,
+        "top1": 0.8,
+        "mrr": 0.9,
+        "recall3": 1
+      },
+      "scrambled_sky": {
+        "distinct_cases": 20,
+        "runs": 10,
+        "top1": 0.81,
+        "mrr": 0.9016666666666666,
+        "recall3": 1
+      }
+    },
+    "season_aware_action/eval": {
+      "no_sky": {
+        "distinct_cases": 4,
+        "runs": 1,
+        "top1": 1,
+        "mrr": 1.0,
+        "recall3": 1
+      },
+      "raw_sky": {
+        "distinct_cases": 4,
+        "runs": 1,
+        "top1": 1,
+        "mrr": 1.0,
+        "recall3": 1
+      },
+      "semantic_sky": {
+        "distinct_cases": 4,
+        "runs": 1,
+        "top1": 0.5,
+        "mrr": 0.75,
+        "recall3": 1
+      },
+      "scrambled_sky": {
+        "distinct_cases": 4,
+        "runs": 10,
+        "top1": 0.7,
+        "mrr": 0.8395833333333333,
+        "recall3": 0.975
+      }
+    },
+    "season_aware_action/test": {
+      "no_sky": {
+        "distinct_cases": 4,
+        "runs": 1,
+        "top1": 0.75,
+        "mrr": 0.875,
+        "recall3": 1
+      },
+      "raw_sky": {
+        "distinct_cases": 4,
+        "runs": 1,
+        "top1": 0.75,
+        "mrr": 0.875,
+        "recall3": 1
+      },
+      "semantic_sky": {
+        "distinct_cases": 4,
+        "runs": 1,
+        "top1": 0.75,
+        "mrr": 0.875,
+        "recall3": 1
+      },
+      "scrambled_sky": {
+        "distinct_cases": 4,
+        "runs": 10,
+        "top1": 0.85,
+        "mrr": 0.925,
+        "recall3": 1
+      }
+    },
+    "season_aware_action/leave_one_out": {
+      "no_sky": {
+        "distinct_cases": 20,
+        "runs": 1,
+        "top1": 0.8,
+        "mrr": 0.8916666666666667,
+        "recall3": 1
+      },
+      "raw_sky": {
+        "distinct_cases": 20,
+        "runs": 1,
+        "top1": 0.85,
+        "mrr": 0.925,
+        "recall3": 1
+      },
+      "semantic_sky": {
+        "distinct_cases": 20,
+        "runs": 1,
+        "top1": 0.85,
+        "mrr": 0.925,
+        "recall3": 1
+      },
+      "scrambled_sky": {
+        "distinct_cases": 20,
+        "runs": 10,
+        "top1": 0.645,
+        "mrr": 0.8058333333333333,
+        "recall3": 0.99
+      }
+    }
+  },
+  "row_count": 728,
+  "reproduction": "Run bridge_experiment/v6/starmap_ablation.py --out output.json to generate all case-level rows."
+}
