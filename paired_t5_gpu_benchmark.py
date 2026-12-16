@@ -10,6 +10,7 @@ from datasets import Dataset
 from peft import LoraConfig, get_peft_model
 from transformers import (AutoModelForCausalLM, AutoTokenizer,
     DataCollatorForLanguageModeling, Trainer, TrainerCallback, TrainingArguments)
+from transformers.trainer_utils import get_last_checkpoint
 
 ROOT = Path(__file__).resolve().parent
 ARMS = ("baseline", "ciaas", "scrambled")
@@ -60,26 +61,40 @@ class Curve(TrainerCallback):
     def on_log(self,args,state,control,logs=None,**kwargs):
         if logs and "loss" in logs: self.rows.append({"step":int(state.global_step),"train_loss":float(logs["loss"])})
 
-def run_arm(arm, rows, tok, cfg, out, seed, dataset_version):
+def run_arm(arm, rows, tok, cfg, out, seed, dataset_version, result_label):
     seed_all(seed); model=model_for(cfg); run=out/arm/f"seed_{seed}"; run.mkdir(parents=True,exist_ok=True); curve=Curve()
-    trainer=Trainer(model=model,args=TrainingArguments(output_dir=str(run/"checkpoints"),num_train_epochs=cfg["train_epochs"],per_device_train_batch_size=cfg["batch_size"],per_device_eval_batch_size=cfg["batch_size"],gradient_accumulation_steps=cfg["gradient_accumulation_steps"],learning_rate=cfg["learning_rate"],logging_strategy="steps",logging_steps=1,save_strategy="no",report_to="none",fp16=True,seed=seed,data_seed=seed),train_dataset=ds(rows,"train"),eval_dataset=ds(rows,"eval"),data_collator=DataCollatorForLanguageModeling(tokenizer=tok,mlm=False),callbacks=[curve])
+    checkpoint_dir=run/"checkpoints"
+    trainer=Trainer(model=model,args=TrainingArguments(output_dir=str(checkpoint_dir),num_train_epochs=cfg["train_epochs"],per_device_train_batch_size=cfg["batch_size"],per_device_eval_batch_size=cfg["batch_size"],gradient_accumulation_steps=cfg["gradient_accumulation_steps"],learning_rate=cfg["learning_rate"],logging_strategy="steps",logging_steps=1,save_strategy="steps",save_steps=1,save_total_limit=1,report_to="none",fp16=True,seed=seed,data_seed=seed),train_dataset=ds(rows,"train"),eval_dataset=ds(rows,"eval"),data_collator=DataCollatorForLanguageModeling(tokenizer=tok,mlm=False),callbacks=[curve])
     tracker=EmissionsTracker(project_name=f"CIaaS-T5-30-{arm}-{seed}",output_dir=str(run),output_file="emissions.csv",measure_power_secs=1,log_level="error")
-    tracker.start(); started=time.perf_counter(); train=trainer.train(); val=trainer.evaluate(); kwh=float(tracker.stop() or 0); test=trainer.evaluate(ds(rows,"test"),metric_key_prefix="test")
+    resume=get_last_checkpoint(str(checkpoint_dir)) if checkpoint_dir.exists() else None
+    tracker.start(); started=time.perf_counter(); train=trainer.train(resume_from_checkpoint=resume); val=trainer.evaluate(); kwh=float(tracker.stop() or 0); test=trainer.evaluate(ds(rows,"test"),metric_key_prefix="test")
     pd.DataFrame(curve.rows).to_csv(run/"steps_to_target_curve.csv",index=False)
-    result={"layer":f"t5_star_maps_10_10_10_{dataset_version}","arm":arm,"gpu":torch.cuda.get_device_name(0),"seed":seed,"train_steps":train.global_step,"elapsed_seconds":time.perf_counter()-started,"energy_kwh_total":kwh,"energy_wh_total":kwh*1000,"validation_loss":val["eval_loss"],"test_loss":test["test_loss"],"test_perplexity":math.exp(min(test["test_loss"],20))}
+    result={"result_label":result_label,"publication_eligible":False,"layer":f"t5_star_maps_10_10_10_{dataset_version}","arm":arm,"gpu":torch.cuda.get_device_name(0),"seed":seed,"train_steps":train.global_step,"elapsed_seconds":time.perf_counter()-started,"energy_kwh_total":kwh,"energy_wh_total":kwh*1000,"validation_loss":val["eval_loss"],"test_loss":test["test_loss"],"test_perplexity":math.exp(min(test["test_loss"],20))}
     del trainer,model; torch.cuda.empty_cache(); return result
 
 def main():
-    p=argparse.ArgumentParser(); p.add_argument("--seed",type=int,default=42); p.add_argument("--repeats",type=int,choices=(1,3,10),default=1); p.add_argument("--dataset-version",choices=("v1","v2"),default="v1"); args=p.parse_args()
+    p=argparse.ArgumentParser(); p.add_argument("--seed",type=int,default=42); p.add_argument("--repeats",type=int,choices=(1,3,10),default=1); p.add_argument("--dataset-version",choices=("v1","v2"),default="v1"); p.add_argument("--output-dir",default=None); p.add_argument("--result-label",default="PROVISIONAL_RESEARCH_ONLY"); args=p.parse_args()
     files={a:ROOT/"data"/f"t5_star_maps_{a}_30_{args.dataset_version}.jsonl" for a in ARMS}
     cfg=yaml.safe_load((ROOT/"config.yaml").read_text(encoding="utf-8")); groups={a:load(files[a]) for a in ARMS}; validate(groups)
     if not torch.cuda.is_available() or "T4" not in torch.cuda.get_device_name(0): raise RuntimeError("Controlled benchmark requires NVIDIA T4")
     tok=AutoTokenizer.from_pretrained(cfg["model_name"]); tok.pad_token=tok.eos_token; paired,audit=equalize(groups,tok,cfg["max_length"])
-    out=ROOT/"outputs"/f"t5_gpu_{args.dataset_version}"; out.mkdir(parents=True,exist_ok=True); audit.to_csv(out/"token_equalization_audit.csv",index=False)
-    seeds=(args.seed,) if args.repeats == 1 else SEEDS[:args.repeats]; results=[]
+    out=(ROOT/args.output_dir).resolve() if args.output_dir else ROOT/"outputs"/f"t5_gpu_{args.dataset_version}"
+    if ROOT not in out.parents: raise ValueError("Output directory must remain inside the T5 project")
+    out.mkdir(parents=True,exist_ok=True); audit.to_csv(out/"token_equalization_audit.csv",index=False)
+    results_file=out/"gpu_results.csv"
+    results=pd.read_csv(results_file).to_dict("records") if results_file.exists() else []
+    completed={(str(r["arm"]),int(r["seed"])) for r in results}
+    seeds=(args.seed,) if args.repeats == 1 else SEEDS[:args.repeats]
     for seed in seeds:
         order=list(ARMS); random.Random(seed).shuffle(order)
-        for arm in order: results.append(run_arm(arm,paired[arm],tok,cfg,out,seed,args.dataset_version))
-    pd.DataFrame(results).to_csv(out/"gpu_results.csv",index=False); print(pd.DataFrame(results).to_string(index=False))
+        for arm in order:
+            if (arm,seed) in completed:
+                print(f"SKIP completed checkpoint: {arm} seed={seed}",flush=True); continue
+            results.append(run_arm(arm,paired[arm],tok,cfg,out,seed,args.dataset_version,args.result_label))
+            tmp=out/"gpu_results.csv.tmp"
+            pd.DataFrame(results).to_csv(tmp,index=False); tmp.replace(results_file)
+            (out/"resume_state.json").write_text(json.dumps({"result_label":args.result_label,"completed_runs":len(results),"total_runs":len(seeds)*len(ARMS),"last_completed":{"arm":arm,"seed":seed}},indent=2),encoding="utf-8")
+            print(f"CHECKPOINT {len(results)}/{len(seeds)*len(ARMS)}: {arm} seed={seed}",flush=True)
+    print(pd.DataFrame(results).to_string(index=False))
 
 if __name__ == "__main__": main()

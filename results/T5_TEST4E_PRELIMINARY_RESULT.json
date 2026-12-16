@@ -1,0 +1,20 @@
+{
+  "test_id": "T5-TEST4E-PAIRED-v1",
+  "status": "MEASURED",
+  "hardware": "NVIDIA Tesla T4 (Kaggle)",
+  "paired_seeds": 10,
+  "routing_accuracy_flat": 1.0,
+  "routing_accuracy_cascade": 1.0,
+  "mean_energy_flat_wh": 0.8341559863290449,
+  "mean_energy_cascade_wh": 0.11167388799839315,
+  "mean_energy_reduction": 0.8658319092034155,
+  "median_energy_reduction": 0.8664037566452777,
+  "bootstrap_95_ci": [0.8617824348136718, 0.8691855443109712],
+  "mean_wall_time_reduction": 0.865688289048882,
+  "hypothesis_reduction": 0.8703703703703705,
+  "pairwise_energy_win_rate": 1.0,
+  "joint_accuracy_energy_pass_rate": 1.0,
+  "t4_slow_food_exploratory_efficiency": 0.5423,
+  "interpretation": "T5 seasonal-spatial and T3 linguistic priors constrain T4 Slow Food retrieval before procedure scoring.",
+  "measurement_scope": "Compute energy measured on NVIDIA Tesla T4 (Kaggle)."
+}

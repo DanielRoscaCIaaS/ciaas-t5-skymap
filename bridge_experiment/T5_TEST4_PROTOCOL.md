@@ -15,4 +15,14 @@ The decisive ablation distinguishes two valid outcomes:
 - vessel + meat + fat without T5 environment: the procedure can be identified as non-seasonal fat sealing;
 - the same evidence with T5 sky/winter/ice context: the procedure is routed as winter-survival fat sealing and activates terrain, access and battery constraints.
 
-This prevents a false claim that T5 alone discovers the recipe. T5 contributes the temporal-environmental meaning and the action context. Stability is tested by removing one link at a time and checking whether the system degrades to a broader family or abstains instead of inventing certainty.
+T5 contributes the temporal-environmental meaning and the action context. Stability is tested by removing one link at a time and checking whether the system degrades to a broader family or abstains.
+
+## Test 4E — measured compute-energy validation
+
+Energy is validated separately with `run_test4_energy_validation.py`. The flat
+arm scores all 54 hypotheses; the cascade arm scores only the hypotheses
+retained by the frozen T5→T3→T4 constraints. Both arms use the same GPU model,
+cases, prompts, batching and accuracy requirement. Ten paired seeds alternate
+arm order. The primary endpoint is paired measured Wh reduction with a 95%
+bootstrap confidence interval strictly above zero. Wall time and hypotheses
+scored are secondary endpoints. The measurement platform is NVIDIA Tesla T4.
