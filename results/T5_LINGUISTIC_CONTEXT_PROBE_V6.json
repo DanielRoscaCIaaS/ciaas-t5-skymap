@@ -1,0 +1,347 @@
+{
+  "test_id": "T5-LINGUISTIC-CONTEXT-PROBE-v6",
+  "status": "POST_HOC_SYNTHETIC_DIAGNOSTIC",
+  "independent_evaluation": false,
+  "gpu_energy_wh": null,
+  "distinct_cases": 20,
+  "summary": {
+    "False": {
+      "top1": 0.65,
+      "coarse_top1": 1
+    },
+    "True": {
+      "top1": 1,
+      "coarse_top1": 1
+    }
+  },
+  "unit_checks": 8,
+  "rows": [
+    {
+      "case": "C01",
+      "sky_enabled": false,
+      "expected": "terrain_hazard",
+      "predicted": "terrain_hazard",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C01",
+      "sky_enabled": true,
+      "expected": "terrain_hazard",
+      "predicted": "terrain_hazard",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C02",
+      "sky_enabled": false,
+      "expected": "terrain_hazard",
+      "predicted": "terrain_hazard",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C02",
+      "sky_enabled": true,
+      "expected": "terrain_hazard",
+      "predicted": "terrain_hazard",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C03",
+      "sky_enabled": false,
+      "expected": "terrain_hazard",
+      "predicted": "terrain_hazard",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C03",
+      "sky_enabled": true,
+      "expected": "terrain_hazard",
+      "predicted": "terrain_hazard",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C04",
+      "sky_enabled": false,
+      "expected": "terrain_hazard",
+      "predicted": "terrain_hazard",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C04",
+      "sky_enabled": true,
+      "expected": "terrain_hazard",
+      "predicted": "terrain_hazard",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C05",
+      "sky_enabled": false,
+      "expected": "terrain_hazard",
+      "predicted": "terrain_hazard",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C05",
+      "sky_enabled": true,
+      "expected": "terrain_hazard",
+      "predicted": "terrain_hazard",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C06",
+      "sky_enabled": false,
+      "expected": "retrieve_p8_food_winter",
+      "predicted": "retrieve_p8_food_unknown",
+      "top1": 0,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C06",
+      "sky_enabled": true,
+      "expected": "retrieve_p8_food_winter",
+      "predicted": "retrieve_p8_food_winter",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C07",
+      "sky_enabled": false,
+      "expected": "retrieve_p8_food_other",
+      "predicted": "retrieve_p8_food_unknown",
+      "top1": 0,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C07",
+      "sky_enabled": true,
+      "expected": "retrieve_p8_food_other",
+      "predicted": "retrieve_p8_food_other",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C08",
+      "sky_enabled": false,
+      "expected": "retrieve_p8_food_winter",
+      "predicted": "retrieve_p8_food_unknown",
+      "top1": 0,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C08",
+      "sky_enabled": true,
+      "expected": "retrieve_p8_food_winter",
+      "predicted": "retrieve_p8_food_winter",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C09",
+      "sky_enabled": false,
+      "expected": "retrieve_p8_food_other",
+      "predicted": "retrieve_p8_food_unknown",
+      "top1": 0,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C09",
+      "sky_enabled": true,
+      "expected": "retrieve_p8_food_other",
+      "predicted": "retrieve_p8_food_other",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C10",
+      "sky_enabled": false,
+      "expected": "retrieve_p8_food_winter",
+      "predicted": "retrieve_p8_food_unknown",
+      "top1": 0,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C10",
+      "sky_enabled": true,
+      "expected": "retrieve_p8_food_winter",
+      "predicted": "retrieve_p8_food_winter",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C11",
+      "sky_enabled": false,
+      "expected": "acquire_context",
+      "predicted": "acquire_context",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C11",
+      "sky_enabled": true,
+      "expected": "acquire_context",
+      "predicted": "acquire_context",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C12",
+      "sky_enabled": false,
+      "expected": "acquire_context",
+      "predicted": "acquire_context",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C12",
+      "sky_enabled": true,
+      "expected": "acquire_context",
+      "predicted": "acquire_context",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C13",
+      "sky_enabled": false,
+      "expected": "acquire_context",
+      "predicted": "acquire_context",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C13",
+      "sky_enabled": true,
+      "expected": "acquire_context",
+      "predicted": "acquire_context",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C14",
+      "sky_enabled": false,
+      "expected": "acquire_context",
+      "predicted": "acquire_context",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C14",
+      "sky_enabled": true,
+      "expected": "acquire_context",
+      "predicted": "acquire_context",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C15",
+      "sky_enabled": false,
+      "expected": "acquire_context",
+      "predicted": "acquire_context",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C15",
+      "sky_enabled": true,
+      "expected": "acquire_context",
+      "predicted": "acquire_context",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C16",
+      "sky_enabled": false,
+      "expected": "retrieve_p8_food_winter",
+      "predicted": "retrieve_p8_food_unknown",
+      "top1": 0,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C16",
+      "sky_enabled": true,
+      "expected": "retrieve_p8_food_winter",
+      "predicted": "retrieve_p8_food_winter",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C17",
+      "sky_enabled": false,
+      "expected": "terrain_hazard",
+      "predicted": "terrain_hazard",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C17",
+      "sky_enabled": true,
+      "expected": "terrain_hazard",
+      "predicted": "terrain_hazard",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C18",
+      "sky_enabled": false,
+      "expected": "acquire_context",
+      "predicted": "acquire_context",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C18",
+      "sky_enabled": true,
+      "expected": "acquire_context",
+      "predicted": "acquire_context",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C19",
+      "sky_enabled": false,
+      "expected": "retrieve_p8_food_other",
+      "predicted": "retrieve_p8_food_unknown",
+      "top1": 0,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C19",
+      "sky_enabled": true,
+      "expected": "retrieve_p8_food_other",
+      "predicted": "retrieve_p8_food_other",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C20",
+      "sky_enabled": false,
+      "expected": "terrain_hazard",
+      "predicted": "terrain_hazard",
+      "top1": 1,
+      "coarse_top1": 1
+    },
+    {
+      "case": "C20",
+      "sky_enabled": true,
+      "expected": "terrain_hazard",
+      "predicted": "terrain_hazard",
+      "top1": 1,
+      "coarse_top1": 1
+    }
+  ],
+  "limitations": [
+    "Known cases used to design lexicon and rules.",
+    "No-sky baseline abstains on season subtype by design; contrast is a functional check, not evidence of incremental performance.",
+    "Solstice-window proxy is not a general winter classifier.",
+    "No 54-candidate ranking, size-matched control or measured energy.",
+    "Cultural StarMap triads are not directly evaluated."
+  ]
+}
