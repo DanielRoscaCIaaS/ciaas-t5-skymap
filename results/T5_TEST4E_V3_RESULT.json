@@ -1,0 +1,20 @@
+{
+  "test_id": "T5-TEST4E-LOGITS-v3",
+  "status": "COMPLETED_FAIL_ABSOLUTE_ACCURACY",
+  "gpu": "Tesla T4",
+  "paired_seeds": 10,
+  "catalogue_size": 54,
+  "model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "flat_gold_retention_accuracy": 1.0,
+  "cascade_gold_retention_accuracy": 1.0,
+  "flat_top1_routing_accuracy": 0.0,
+  "cascade_top1_routing_accuracy": 0.375,
+  "mean_search_space_reduction": 0.7060185185,
+  "mean_energy_reduction": 0.7062831876,
+  "bootstrap_95_ci": [0.7043725340, 0.7080158878],
+  "mean_wall_time_reduction": 0.7060169570,
+  "pairwise_energy_win_rate": 1.0,
+  "absolute_top1_threshold": 0.75,
+  "passes_joint_gate": false,
+  "failure_reason": "Cascade top-1 accuracy was 37.5%, below the preregistered 75% absolute threshold. V3 also lacked a size-matched random control; v4 replaces the decision protocol."
+}
