@@ -2,6 +2,7 @@
   "test_id": "T5-TEST4-HUMAN-SEQUENCE-v1",
   "claim": "Human experience is represented as an ordered constraint cascade, not as proof of causality or cultural identity.",
   "sequence": [
+    {"step": 0, "map": "T5", "event": "cultural sky memory: Șoimuș Cassiopeia M/W vessel and Azure Dragon seasonal quadrant", "primitive": "P5+P6", "effect": "activate a bounded sky-season-vessel transformation prior without claiming common origin"},
     {"step": 1, "map": "T5", "event": "winter-solstice sky window", "primitive": "P2", "effect": "activate winter prior"},
     {"step": 2, "map": "T5", "event": "cold, ice and difficult access", "primitive": "P4", "effect": "constrain terrain and battery planning"},
     {"step": 3, "map": "T3", "event": "robot hears Romanian form sloi", "primitive": "linguistic ambiguity", "effect": "retain ice and preserved-food senses"},

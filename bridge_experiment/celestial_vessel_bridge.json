@@ -1,0 +1,34 @@
+{
+  "bridge_id": "T5-TEST4-CER-VESSEL-001",
+  "status": "comparative_functional_hypothesis",
+  "shared_primitives": ["P2_CYCLE", "P5_FIGURATIVE_ABSTRACTION", "P6_TRANSITION", "P8_VESSEL_RESOURCE"],
+  "romanian_node": {
+    "place": "Șoimuș, Hunedoara",
+    "object": "prehistoric cult ceramic vessel with doubled M/W-like sign",
+    "museum_interpretation": [
+      "upper decorated register as celestial world",
+      "doubled M-like sign interpreted as Cassiopeia",
+      "M becomes W when liquid is poured",
+      "night-to-day and winter-to-summer transition",
+      "death-and-rebirth interpretation",
+      "vessel associated with sacred liquids"
+    ],
+    "source": "https://mcdr.ro/index.php/ro/arhiva-2019/exponatul-lunii-august-2019-vas-ceramic-de-cult-avand-un-dublu-semn-asemanator-literei-m"
+  },
+  "chinese_node": {
+    "name": "Azure Dragon / Qinglong",
+    "original_name": "青龍",
+    "documented_astronomical_scope": "eastern celestial palace containing seven lunar mansions",
+    "documented_correspondences": ["east", "spring", "dragon figure", "seasonal celestial organization"],
+    "conditional_correspondences": ["wood in later correlative systems", "water/rain/renewal in broader dragon traditions"],
+    "source": "https://press.uchicago.edu/books/hoc/HOC_V2_B2/HOC_VOLUME2_Book2_chapter13.pdf"
+  },
+  "shared_function": "material culture encodes a seasonal sky transformation that organizes water, renewal and human action",
+  "non_identity_rules": [
+    "Cassiopeia is not an Azure Dragon lunar mansion",
+    "no historical transmission between the two traditions is claimed",
+    "water is not treated as the primary canonical phase of the Azure Dragon without a source-specific qualification",
+    "visual resemblance is not evidence of common origin"
+  ],
+  "test4_effect": "adds a cultural-memory prior connecting seasonal sky observation to vessel-mediated human practice; it does not select the sloi recipe without T3 lexical and T4 food-process evidence"
+}

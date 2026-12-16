@@ -4,6 +4,8 @@ Test 4 reconstructs an everyday human sequence as ordered machine context:
 
 `solstice sky → winter/cold → ice and access → heard “sloi” → vessel/meat/fat → fat-sealing preservation → winter storage and robot constraints`
 
+A cultural-memory pre-layer may precede the operational sequence: the Șoimuș Cassiopeia M/W vessel and the Chinese Azure Dragon encode distinct traditions in which sky form, seasonal transition, renewal and material practice are connected. This is tested as a bounded functional prior, never as identical stellar geometry or historical transmission.
+
 T5 supplies the environmental and seasonal prior. T3 preserves the lexical ambiguity of `sloi`. T4 supplies the food-process graph. The full cascade narrows an open 54-node search through successive constraints rather than asking one model to consider every hypothesis at once.
 
 The decisive ablation distinguishes two valid outcomes:
