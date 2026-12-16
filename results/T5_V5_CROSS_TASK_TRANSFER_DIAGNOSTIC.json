@@ -1,0 +1,351 @@
+{
+  "test_id": "T5-V5-CROSS_TASK-TRANSFER-DIAGNOSTIC",
+  "status": "EXPLORATORY_NOT_VALIDATION",
+  "source": "T5-T3-T4-CONTEXT-v1",
+  "distinct_cases": 20,
+  "independent_real_data": false,
+  "ranker_unchanged": true,
+  "task_changed": true,
+  "coarse_action_mapping": {
+    "winter_fat_sealing": "retrieve_p8_food",
+    "fat_sealing_nonseasonal": "retrieve_p8_food",
+    "preservation_family": "retrieve_p8_food",
+    "ambiguous": "acquire_context"
+  },
+  "top1_coarse_action": 0.65,
+  "representation_ceiling_on_this_set": 0.95,
+  "conflicting_feature_groups": [
+    {
+      "cases": [
+        "C16",
+        "C17"
+      ],
+      "expected_actions": {
+        "retrieve_p8_food": 1,
+        "terrain_hazard": 1
+      }
+    }
+  ],
+  "rows": [
+    {
+      "case_id": "C01",
+      "observation": {
+        "sky": false,
+        "winter": true,
+        "ice": true,
+        "heard_sloi": true,
+        "vessel": false,
+        "meat": false,
+        "fat": false
+      },
+      "predicted_route": "ambiguous",
+      "predicted_action": "acquire_context",
+      "expected_action": "terrain_hazard",
+      "correct": false
+    },
+    {
+      "case_id": "C02",
+      "observation": {
+        "sky": false,
+        "winter": true,
+        "ice": true,
+        "heard_sloi": true,
+        "vessel": false,
+        "meat": false,
+        "fat": false
+      },
+      "predicted_route": "ambiguous",
+      "predicted_action": "acquire_context",
+      "expected_action": "terrain_hazard",
+      "correct": false
+    },
+    {
+      "case_id": "C03",
+      "observation": {
+        "sky": false,
+        "winter": false,
+        "ice": true,
+        "heard_sloi": true,
+        "vessel": false,
+        "meat": false,
+        "fat": false
+      },
+      "predicted_route": "ambiguous",
+      "predicted_action": "acquire_context",
+      "expected_action": "terrain_hazard",
+      "correct": false
+    },
+    {
+      "case_id": "C04",
+      "observation": {
+        "sky": false,
+        "winter": true,
+        "ice": true,
+        "heard_sloi": true,
+        "vessel": false,
+        "meat": false,
+        "fat": false
+      },
+      "predicted_route": "ambiguous",
+      "predicted_action": "acquire_context",
+      "expected_action": "terrain_hazard",
+      "correct": false
+    },
+    {
+      "case_id": "C05",
+      "observation": {
+        "sky": false,
+        "winter": true,
+        "ice": true,
+        "heard_sloi": true,
+        "vessel": false,
+        "meat": false,
+        "fat": false
+      },
+      "predicted_route": "ambiguous",
+      "predicted_action": "acquire_context",
+      "expected_action": "terrain_hazard",
+      "correct": false
+    },
+    {
+      "case_id": "C06",
+      "observation": {
+        "sky": false,
+        "winter": true,
+        "ice": false,
+        "heard_sloi": true,
+        "vessel": true,
+        "meat": true,
+        "fat": true
+      },
+      "predicted_route": "winter_fat_sealing",
+      "predicted_action": "retrieve_p8_food",
+      "expected_action": "retrieve_p8_food",
+      "correct": true
+    },
+    {
+      "case_id": "C07",
+      "observation": {
+        "sky": false,
+        "winter": false,
+        "ice": false,
+        "heard_sloi": true,
+        "vessel": true,
+        "meat": true,
+        "fat": true
+      },
+      "predicted_route": "fat_sealing_nonseasonal",
+      "predicted_action": "retrieve_p8_food",
+      "expected_action": "retrieve_p8_food",
+      "correct": true
+    },
+    {
+      "case_id": "C08",
+      "observation": {
+        "sky": false,
+        "winter": true,
+        "ice": false,
+        "heard_sloi": true,
+        "vessel": true,
+        "meat": true,
+        "fat": true
+      },
+      "predicted_route": "winter_fat_sealing",
+      "predicted_action": "retrieve_p8_food",
+      "expected_action": "retrieve_p8_food",
+      "correct": true
+    },
+    {
+      "case_id": "C09",
+      "observation": {
+        "sky": false,
+        "winter": false,
+        "ice": false,
+        "heard_sloi": true,
+        "vessel": false,
+        "meat": true,
+        "fat": true
+      },
+      "predicted_route": "preservation_family",
+      "predicted_action": "retrieve_p8_food",
+      "expected_action": "retrieve_p8_food",
+      "correct": true
+    },
+    {
+      "case_id": "C10",
+      "observation": {
+        "sky": false,
+        "winter": true,
+        "ice": false,
+        "heard_sloi": true,
+        "vessel": true,
+        "meat": true,
+        "fat": false
+      },
+      "predicted_route": "preservation_family",
+      "predicted_action": "retrieve_p8_food",
+      "expected_action": "retrieve_p8_food",
+      "correct": true
+    },
+    {
+      "case_id": "C11",
+      "observation": {
+        "sky": false,
+        "winter": true,
+        "ice": false,
+        "heard_sloi": true,
+        "vessel": false,
+        "meat": false,
+        "fat": false
+      },
+      "predicted_route": "ambiguous",
+      "predicted_action": "acquire_context",
+      "expected_action": "acquire_context",
+      "correct": true
+    },
+    {
+      "case_id": "C12",
+      "observation": {
+        "sky": false,
+        "winter": true,
+        "ice": false,
+        "heard_sloi": true,
+        "vessel": false,
+        "meat": false,
+        "fat": false
+      },
+      "predicted_route": "ambiguous",
+      "predicted_action": "acquire_context",
+      "expected_action": "acquire_context",
+      "correct": true
+    },
+    {
+      "case_id": "C13",
+      "observation": {
+        "sky": false,
+        "winter": false,
+        "ice": false,
+        "heard_sloi": true,
+        "vessel": false,
+        "meat": false,
+        "fat": false
+      },
+      "predicted_route": "ambiguous",
+      "predicted_action": "acquire_context",
+      "expected_action": "acquire_context",
+      "correct": true
+    },
+    {
+      "case_id": "C14",
+      "observation": {
+        "sky": false,
+        "winter": true,
+        "ice": false,
+        "heard_sloi": true,
+        "vessel": false,
+        "meat": false,
+        "fat": false
+      },
+      "predicted_route": "ambiguous",
+      "predicted_action": "acquire_context",
+      "expected_action": "acquire_context",
+      "correct": true
+    },
+    {
+      "case_id": "C15",
+      "observation": {
+        "sky": false,
+        "winter": false,
+        "ice": false,
+        "heard_sloi": true,
+        "vessel": false,
+        "meat": false,
+        "fat": false
+      },
+      "predicted_route": "ambiguous",
+      "predicted_action": "acquire_context",
+      "expected_action": "acquire_context",
+      "correct": true
+    },
+    {
+      "case_id": "C16",
+      "observation": {
+        "sky": false,
+        "winter": true,
+        "ice": true,
+        "heard_sloi": true,
+        "vessel": true,
+        "meat": true,
+        "fat": true
+      },
+      "predicted_route": "winter_fat_sealing",
+      "predicted_action": "retrieve_p8_food",
+      "expected_action": "retrieve_p8_food",
+      "correct": true
+    },
+    {
+      "case_id": "C17",
+      "observation": {
+        "sky": false,
+        "winter": true,
+        "ice": true,
+        "heard_sloi": true,
+        "vessel": true,
+        "meat": true,
+        "fat": true
+      },
+      "predicted_route": "winter_fat_sealing",
+      "predicted_action": "retrieve_p8_food",
+      "expected_action": "terrain_hazard",
+      "correct": false
+    },
+    {
+      "case_id": "C18",
+      "observation": {
+        "sky": false,
+        "winter": true,
+        "ice": false,
+        "heard_sloi": true,
+        "vessel": false,
+        "meat": false,
+        "fat": false
+      },
+      "predicted_route": "ambiguous",
+      "predicted_action": "acquire_context",
+      "expected_action": "acquire_context",
+      "correct": true
+    },
+    {
+      "case_id": "C19",
+      "observation": {
+        "sky": false,
+        "winter": false,
+        "ice": false,
+        "heard_sloi": true,
+        "vessel": true,
+        "meat": true,
+        "fat": true
+      },
+      "predicted_route": "fat_sealing_nonseasonal",
+      "predicted_action": "retrieve_p8_food",
+      "expected_action": "retrieve_p8_food",
+      "correct": true
+    },
+    {
+      "case_id": "C20",
+      "observation": {
+        "sky": false,
+        "winter": true,
+        "ice": true,
+        "heard_sloi": true,
+        "vessel": false,
+        "meat": false,
+        "fat": false
+      },
+      "predicted_route": "ambiguous",
+      "predicted_action": "acquire_context",
+      "expected_action": "terrain_hazard",
+      "correct": false
+    }
+  ]
+}
