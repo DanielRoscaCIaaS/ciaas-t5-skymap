@@ -1,0 +1,10 @@
+model_name: facebook/opt-125m
+seed: 42
+max_length: 128
+train_epochs: 3
+learning_rate: 0.0002
+batch_size: 2
+gradient_accumulation_steps: 2
+lora_r: 8
+lora_alpha: 16
+lora_dropout: 0.05
