@@ -1,40 +1,43 @@
-# CIaaS T5 SkyMap — local research dataset
+# CIaaS T5 SkyMap — Experimental Research Protocol
 
-License: [Public Research Evaluation License](PUBLIC_RESEARCH_EVALUATION_LICENSE.md) — non-commercial; no model-training or dataset-redistribution rights. Commercial licensing is available only under a separate written agreement.
+CIaaS T5 tests whether spatial and seasonal context can reduce the number of candidate procedures evaluated by a robot while retaining the correct route. It connects T5 SkyMap (sky, season, cold, ice, terrain and battery), T3 Linguistic (contextual disambiguation of `sloi`) and T4 Slow Food (vessel, meat and rendered-fat preservation knowledge).
 
-Status date: 2026-12-16 (Europe/Bucharest)
+`sky/solstice → winter/ice → terrain constraints → heard “sloi” → vessel/meat/fat cues → preservation route`
 
-This directory is an exploratory research workspace. The 10–10–10 package is prepared for reproducible execution in GitHub, Colab and Kaggle. No email or community contact has been made.
+## Current experiment
 
-The dataset currently contains ten RO–CN–US comparison records. They are **research equivalents**, not ten training-eligible records. A record becomes eligible only after documentary, geometric, legal, cultural-clearance, and independent-review gates all pass. None currently passes all five gates. This distinction prevents a geometric resemblance from being misrepresented as cultural equivalence or permission to train.
+Corrected Test 4E compares two task-equivalent inference arms on the same GPU model:
 
-Files:
+1. **flat search** scores all 54 distinct candidate procedures;
+2. **T5→T3→T4 cascade** applies frozen contextual constraints and scores only the retained distinct candidates.
 
-- `triads.json`: ten comparison records and their gate status.
-- `provenance.csv`: one row per tradition/source lead.
-- `METHODOLOGY.md`: fixed acceptance protocol and J3 rule.
-- `RESEARCH_LOG.md`: evidence added and unresolved conflicts.
-- `RIGHTS_AND_CLEARANCE.md`: copyright and cultural-clearance register.
-- `EXPERIMENT_PROTOCOL.md`: frozen post-qualification design; no experiment has been run.
-- `WEBSITE_CHAPTER_DRAFT.md`: unpublished English narrative.
-- `data/t5_star_maps_*_30_v1.jsonl`: matched baseline, semantic and scrambled-control arms (10 RO, 10 CN, 10 US).
-- `build_t5_dataset.mjs`: deterministic dataset builder.
-- `run_t5_experiment.mjs`: local smoke test plus final T5–T3–T4 routing test.
-- `CIaaS_T5_StarMap_10_10_10.ipynb`: Colab/Kaggle entry notebook.
-- `results/t5_experiment_local_v1.json`: machine-readable local result.
-- `bridge_experiment/T5_TEST4_PROTOCOL.md`: Test 4 human-survival sequence and ablation boundary.
-- `bridge_experiment/human_sequence_results.json`: eight-case deterministic Test 4 result.
-- `results/t5_gpu_pilot_3seeds.csv`: private three-seed Tesla T4 pilot.
-- `results/T5_GPU_PILOT_REPORT.md`: negative-result analysis and next representation threshold.
+Both arms use the same cases, catalogue, model, tokenizer, batch size, hardware and repetitions. The primary quality endpoint is **gold-route retention**: whether the correct route remains available after pruning. Energy, elapsed time and candidate count are measured separately.
 
-Current honest count:
+The corrected benchmark is [`bridge_experiment/run_test4_energy_validation.py`](bridge_experiment/run_test4_energy_validation.py). It replaces the initial workload calibration, which repeated an identical prompt instead of scoring 54 distinct candidate hypotheses. The earlier 86.58% figure is archived as a calibration result. A replacement percentage will be reported after the corrected paired run completes.
 
-- 10/10 local comparison records assembled.
-- 1/10 has a conditional exact three-star geometry (Orion belt), pending source-level identity confirmation.
-- 0/10 is eligible for commercial AI training.
-- 0/10 has independent review.
+## Experiment separation
 
-## First local run
+The OPT-125M files test whether semantic text serialization improves language-model loss and training energy. That representation did not pass its joint quality–energy gate. It is a different experiment from the Test 4E inference cascade.
 
-The standalone lexical nearest-neighbour control scored 0% on three entirely held-out configurations in every arm. This is a useful negative result: text templates alone did not transfer unseen geometry. The final deterministic routing sanity check linked the Romanian form `sloi` through T3 and T4 and reduced 54 global candidates to a mean of 3.67 for the three controlled cases, with 3/3 expected routes. This is not yet a learned-model or energy result.
+| Experiment | Question | Status |
+|---|---|---|
+| OPT-125M representation | Does semantic serialization improve LM loss and training energy? | Joint gate failed |
+| Test 4 deterministic cascade | Do frozen T5→T3→T4 constraints retain the expected route while pruning candidates? | Mechanics test completed |
+| Corrected Test 4E | Does distinct-candidate pruning reduce GPU inference energy while retaining the gold route? | Protocol corrected; paired rerun required |
 
+## Dataset and files
+
+The repository contains ten Romanian, ten Chinese and ten US comparative records, provenance and rights fields, matched experimental arms, deterministic ablations and the cross-map bridge dataset.
+
+- `triads.json` — ten RO–CN–US comparison records and gate status;
+- `provenance.csv` — source and provenance register;
+- `data/t5_star_maps_*_30_v1.jsonl` — matched baseline, semantic and scrambled arms;
+- `bridge_experiment/human_survival_sequence.json` — frozen Test 4 cases;
+- `bridge_experiment/run_test4_energy_validation.py` — corrected paired GPU benchmark;
+- `results/` — versioned results from distinct experimental stages.
+
+## Reporting rule
+
+Search-space reduction, task quality and measured GPU energy are independent KPIs. Candidate-count reduction is reported as energy reduction only after paired GPU measurement on the corrected benchmark.
+
+License: [Public Research Evaluation License](PUBLIC_RESEARCH_EVALUATION_LICENSE.md).

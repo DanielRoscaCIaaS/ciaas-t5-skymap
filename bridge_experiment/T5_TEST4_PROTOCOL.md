@@ -20,9 +20,12 @@ T5 contributes the temporal-environmental meaning and the action context. Stabil
 ## Test 4E — measured compute-energy validation
 
 Energy is validated separately with `run_test4_energy_validation.py`. The flat
-arm scores all 54 hypotheses; the cascade arm scores only the hypotheses
+arm encodes all 54 distinct candidates; the cascade arm encodes only the distinct candidates
 retained by the frozen T5→T3→T4 constraints. Both arms use the same GPU model,
-cases, prompts, batching and accuracy requirement. Ten paired seeds alternate
+cases, query–candidate encoding, batching and gold-retention requirement. The
+cascade derives its retained set only from input features; it does not read the
+expected label. Ten paired seeds alternate
 arm order. The primary endpoint is paired measured Wh reduction with a 95%
 bootstrap confidence interval strictly above zero. Wall time and hypotheses
-scored are secondary endpoints. The measurement platform is NVIDIA Tesla T4.
+scored are secondary endpoints. Search-space reduction, retention quality and
+GPU energy are reported as separate KPIs. The measurement platform is NVIDIA Tesla T4.

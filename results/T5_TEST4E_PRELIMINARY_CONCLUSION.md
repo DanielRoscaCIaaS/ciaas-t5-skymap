@@ -1,4 +1,6 @@
-# T5 Test 4E — measured result
+# T5 Test 4E v1 — superseded workload calibration
+
+This result used repeated identical prompts rather than 54 distinct candidate hypotheses. It is retained for audit history and is replaced by the Test 4E v2 distinct-candidate benchmark.
 
 Across ten paired seeds on an NVIDIA Tesla T4, the T5→T3→T4 cascade retained
 100% routing accuracy while reducing measured compute energy by **86.58%**

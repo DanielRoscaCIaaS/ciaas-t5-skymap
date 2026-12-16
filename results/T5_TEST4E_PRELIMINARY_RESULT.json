@@ -1,6 +1,7 @@
 {
-  "test_id": "T5-TEST4E-PAIRED-v1",
-  "status": "MEASURED",
+  "test_id": "T5-TEST4E-PAIRED-v1-SUPERSEDED",
+  "status": "SUPERSEDED_WORKLOAD_CALIBRATION",
+  "superseded_reason": "Repeated identical prompts instead of scoring 54 distinct candidates; replaced by Test 4E v2.",
   "hardware": "NVIDIA Tesla T4 (Kaggle)",
   "paired_seeds": 10,
   "routing_accuracy_flat": 1.0,
