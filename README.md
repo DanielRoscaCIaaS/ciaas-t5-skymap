@@ -56,3 +56,7 @@ License: [Public Research Evaluation License](PUBLIC_RESEARCH_EVALUATION_LICENSE
 ### V6 — StarMap and linguistic context (exploratory)
 
 [Reproduction and prospective evaluation plan](bridge_experiment/v6/README.md) | [Sky ablation](results/T5_STARMAP_SKY_ABLATION_V6_SUMMARY.json) | [Language probe](results/T5_LINGUISTIC_CONTEXT_PROBE_V6.json). The original four-case test remains at 75% with or without sky; season-aware leave-one-out gives 85% with sky vs 80% without, while coarse action gives 80% vs 90%. The post-hoc language probe resolves C16/C17 and 20/20 known synthetic coarse action cases; it is not independent validation. No V6 energy measurement or 54-candidate retrieval result. V4/V4.1 and T4 are unchanged.
+
+### V7 — frozen 100-case synthetic operational stress test
+
+[Evaluation harness, freeze and limitations](bridge_experiment/v7/README.md) | [Results](results/T5_STARMAP_V7_SYNTHETIC_100.json). 80/80 runs: flat and CIaaS top-1 97%, random size-matched 22.9%, mean CIaaS candidates 12.95/54 (76.02% fewer), gold retention 97%. No-T5 57%; scrambled T5 68.2%. Synthetic, newly authored operational task and solar-season proxy, not independent evidence for cultural StarMap priors or GPU energy. No conjunctive validation. V4/V4.1/T4 and V6 remain intact.
