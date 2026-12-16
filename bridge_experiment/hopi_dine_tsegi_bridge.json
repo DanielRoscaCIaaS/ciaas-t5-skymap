@@ -1,0 +1,42 @@
+{
+  "bridge_id": "T5-TEST4-US-TSEGI-001",
+  "status": "mixed_evidence_with_contested_orion_hypothesis",
+  "geography": "Tsegi Canyon / Navajo National Monument, northern Arizona",
+  "documented_layers": [
+    {
+      "claim": "Betatakin, Keet Seel and Inscription House were constructed by Ancestral Puebloan people.",
+      "status": "documented_NPS",
+      "source": "https://www.nps.gov/articles/navajo.htm"
+    },
+    {
+      "claim": "Hopi, Diné/Navajo, Zuni and San Juan Southern Paiute communities trace ancestral relationships to Navajo National Monument.",
+      "status": "documented_NPS",
+      "source": "https://www.nps.gov/articles/navajo.htm"
+    },
+    {
+      "claim": "Ancestral Pueblo peoples tracked solar, lunar and stellar cycles, including solstices and equinoxes, in material records.",
+      "status": "documented_NPS_general_southwest",
+      "source": "https://www.nps.gov/articles/000/archeoastronomy-in-stone.htm"
+    },
+    {
+      "claim": "Diné sky knowledge is embedded in a holistic ordered universe in which relationships and processes are interconnected.",
+      "status": "documented_public_educational_statement",
+      "source": "https://www.youtube.com/watch?v=RHfKlwJox7g"
+    }
+  ],
+  "hypothesis_layer": {
+    "claim": "Hopi mesas and selected ancestral sites form a terrestrial correspondence with Orion, with the Tsegi Canyon region assigned to Rigel.",
+    "status": "contested_secondary_hypothesis_not_training_label",
+    "supporting_source_supplied_by_user": "https://europegenesys.com/tsegi-canyon-ruins/",
+    "countercheck": "https://www.jasoncolavito.com/blog/an-orion-correlation-on-the-hopi-reservation",
+    "required_test": "pre-registered coordinate and site-selection analysis against rotated, scaled, reflected and randomly selected settlement controls"
+  },
+  "t5_primitives": ["P2_CYCLE", "P4_SPATIAL_CONSTRAINT", "P5_FIGURATIVE_ABSTRACTION", "P6_TRANSITION"],
+  "test4_role": "US Indigenous comparative node for sky-calendar-landscape-human-action memory; Orion geometry remains a hypothesis feature and never the gold label.",
+  "cultural_safety": [
+    "Do not call Ancestral Puebloan sites Navajo-built solely because they lie within Navajo Nation.",
+    "Do not merge Hopi and Diné cosmologies.",
+    "Do not publish restricted ceremonial knowledge.",
+    "Future cultural interpretation requires consultation through the relevant tribal preservation authorities."
+  ]
+}

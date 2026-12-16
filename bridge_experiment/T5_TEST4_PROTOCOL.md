@@ -6,6 +6,8 @@ Test 4 reconstructs an everyday human sequence as ordered machine context:
 
 A cultural-memory pre-layer may precede the operational sequence: the Șoimuș Cassiopeia M/W vessel and the Chinese Azure Dragon encode distinct traditions in which sky form, seasonal transition, renewal and material practice are connected. This is tested as a bounded functional prior, never as identical stellar geometry or historical transmission.
 
+The US Indigenous branch adds Hopi, Diné and Tsegi Canyon as a carefully separated comparison. Ancestral Pueblo construction, living cultural affiliations and documented sky-cycle knowledge form the evidence layer. The proposed regional Orion correspondence is stored only as a contested spatial hypothesis and must be tested against geometric null controls before it can affect routing.
+
 T5 supplies the environmental and seasonal prior. T3 preserves the lexical ambiguity of `sloi`. T4 supplies the food-process graph. The full cascade narrows an open 54-node search through successive constraints rather than asking one model to consider every hypothesis at once.
 
 The decisive ablation distinguishes two valid outcomes:
