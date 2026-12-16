@@ -1,0 +1,576 @@
+{
+  "test_id": "T5-STANDALONE-SKY-ONLY-v1",
+  "status": "DIAGNOSTIC_NOT_VALIDATION",
+  "input_sha256": {
+    "triads": "b869a9562707fa57542ec0eb614d3e9ac82bc52647ba64733617e8ea02701c4e",
+    "V6": "102be4c587b225b25a0abcd223ae17a702df653deaaafd93a5f3d79ac53a1eda",
+    "V7": "99b4ce189052f92b9d0c3acbebba2d029ad817fdc7bd4eb2dae02c152587b1f1"
+  },
+  "cultural_registry": {
+    "record_count": 30,
+    "triad_count": 10,
+    "records_with_explicit_hip": 2,
+    "triads_with_verified_J3": 0,
+    "training_eligible": 0,
+    "directed_queries": 60,
+    "queries_with_comparable_candidate": 0,
+    "abstentions": 60,
+    "verified_top1": null,
+    "verified_energy_wh": null,
+    "rows": [
+      {
+        "query": "T5-001-ro",
+        "target_culture": "cn",
+        "reference_provisional_id": "T5-001",
+        "query_hip_count": 3,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-001-ro",
+        "target_culture": "us",
+        "reference_provisional_id": "T5-001",
+        "query_hip_count": 3,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-001-cn",
+        "target_culture": "ro",
+        "reference_provisional_id": "T5-001",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-001-cn",
+        "target_culture": "us",
+        "reference_provisional_id": "T5-001",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-001-us",
+        "target_culture": "ro",
+        "reference_provisional_id": "T5-001",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-001-us",
+        "target_culture": "cn",
+        "reference_provisional_id": "T5-001",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-002-ro",
+        "target_culture": "cn",
+        "reference_provisional_id": "T5-002",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-002-ro",
+        "target_culture": "us",
+        "reference_provisional_id": "T5-002",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-002-cn",
+        "target_culture": "ro",
+        "reference_provisional_id": "T5-002",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-002-cn",
+        "target_culture": "us",
+        "reference_provisional_id": "T5-002",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-002-us",
+        "target_culture": "ro",
+        "reference_provisional_id": "T5-002",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-002-us",
+        "target_culture": "cn",
+        "reference_provisional_id": "T5-002",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-003-ro",
+        "target_culture": "cn",
+        "reference_provisional_id": "T5-003",
+        "query_hip_count": 7,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-003-ro",
+        "target_culture": "us",
+        "reference_provisional_id": "T5-003",
+        "query_hip_count": 7,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-003-cn",
+        "target_culture": "ro",
+        "reference_provisional_id": "T5-003",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-003-cn",
+        "target_culture": "us",
+        "reference_provisional_id": "T5-003",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-003-us",
+        "target_culture": "ro",
+        "reference_provisional_id": "T5-003",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-003-us",
+        "target_culture": "cn",
+        "reference_provisional_id": "T5-003",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-004-ro",
+        "target_culture": "cn",
+        "reference_provisional_id": "T5-004",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-004-ro",
+        "target_culture": "us",
+        "reference_provisional_id": "T5-004",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-004-cn",
+        "target_culture": "ro",
+        "reference_provisional_id": "T5-004",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-004-cn",
+        "target_culture": "us",
+        "reference_provisional_id": "T5-004",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-004-us",
+        "target_culture": "ro",
+        "reference_provisional_id": "T5-004",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-004-us",
+        "target_culture": "cn",
+        "reference_provisional_id": "T5-004",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-005-ro",
+        "target_culture": "cn",
+        "reference_provisional_id": "T5-005",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-005-ro",
+        "target_culture": "us",
+        "reference_provisional_id": "T5-005",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-005-cn",
+        "target_culture": "ro",
+        "reference_provisional_id": "T5-005",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-005-cn",
+        "target_culture": "us",
+        "reference_provisional_id": "T5-005",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-005-us",
+        "target_culture": "ro",
+        "reference_provisional_id": "T5-005",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-005-us",
+        "target_culture": "cn",
+        "reference_provisional_id": "T5-005",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-006-ro",
+        "target_culture": "cn",
+        "reference_provisional_id": "T5-006",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-006-ro",
+        "target_culture": "us",
+        "reference_provisional_id": "T5-006",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-006-cn",
+        "target_culture": "ro",
+        "reference_provisional_id": "T5-006",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-006-cn",
+        "target_culture": "us",
+        "reference_provisional_id": "T5-006",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-006-us",
+        "target_culture": "ro",
+        "reference_provisional_id": "T5-006",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-006-us",
+        "target_culture": "cn",
+        "reference_provisional_id": "T5-006",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-007-ro",
+        "target_culture": "cn",
+        "reference_provisional_id": "T5-007",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-007-ro",
+        "target_culture": "us",
+        "reference_provisional_id": "T5-007",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-007-cn",
+        "target_culture": "ro",
+        "reference_provisional_id": "T5-007",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-007-cn",
+        "target_culture": "us",
+        "reference_provisional_id": "T5-007",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-007-us",
+        "target_culture": "ro",
+        "reference_provisional_id": "T5-007",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-007-us",
+        "target_culture": "cn",
+        "reference_provisional_id": "T5-007",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-008-ro",
+        "target_culture": "cn",
+        "reference_provisional_id": "T5-008",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-008-ro",
+        "target_culture": "us",
+        "reference_provisional_id": "T5-008",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-008-cn",
+        "target_culture": "ro",
+        "reference_provisional_id": "T5-008",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-008-cn",
+        "target_culture": "us",
+        "reference_provisional_id": "T5-008",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-008-us",
+        "target_culture": "ro",
+        "reference_provisional_id": "T5-008",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-008-us",
+        "target_culture": "cn",
+        "reference_provisional_id": "T5-008",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-009-ro",
+        "target_culture": "cn",
+        "reference_provisional_id": "T5-009",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-009-ro",
+        "target_culture": "us",
+        "reference_provisional_id": "T5-009",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-009-cn",
+        "target_culture": "ro",
+        "reference_provisional_id": "T5-009",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-009-cn",
+        "target_culture": "us",
+        "reference_provisional_id": "T5-009",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-009-us",
+        "target_culture": "ro",
+        "reference_provisional_id": "T5-009",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-009-us",
+        "target_culture": "cn",
+        "reference_provisional_id": "T5-009",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-010-ro",
+        "target_culture": "cn",
+        "reference_provisional_id": "T5-010",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-010-ro",
+        "target_culture": "us",
+        "reference_provisional_id": "T5-010",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-010-cn",
+        "target_culture": "ro",
+        "reference_provisional_id": "T5-010",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-010-cn",
+        "target_culture": "us",
+        "reference_provisional_id": "T5-010",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-010-us",
+        "target_culture": "ro",
+        "reference_provisional_id": "T5-010",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      },
+      {
+        "query": "T5-010-us",
+        "target_culture": "cn",
+        "reference_provisional_id": "T5-010",
+        "query_hip_count": 0,
+        "comparable_candidates": 0,
+        "prediction": null
+      }
+    ],
+    "boundary": "No ground-truth geometry certified; no use of cultural names or configuration labels at inference; no model training."
+  },
+  "synthetic_astronomical_season": {
+    "summary": {
+      "V6_proxy": {
+        "flat": {
+          "distinct_cases": 20,
+          "top1": 1,
+          "mrr": 1.0,
+          "candidates": 3,
+          "retention": 1
+        },
+        "sky_prior": {
+          "distinct_cases": 20,
+          "top1": 1,
+          "mrr": 1.0,
+          "candidates": 1,
+          "retention": 1
+        },
+        "random_matched": {
+          "distinct_cases": 20,
+          "top1": 0.32,
+          "mrr": 0.32,
+          "candidates": 1,
+          "retention": 0.32
+        },
+        "no_sky": {
+          "distinct_cases": 20,
+          "top1": 0,
+          "mrr": 0.3833333333333333,
+          "candidates": 3,
+          "retention": 1
+        }
+      },
+      "V7_season": {
+        "flat": {
+          "distinct_cases": 50,
+          "top1": 1,
+          "mrr": 1.0,
+          "candidates": 3,
+          "retention": 1
+        },
+        "sky_prior": {
+          "distinct_cases": 50,
+          "top1": 1,
+          "mrr": 1.0,
+          "candidates": 1,
+          "retention": 1
+        },
+        "random_matched": {
+          "distinct_cases": 50,
+          "top1": 0.294,
+          "mrr": 0.294,
+          "candidates": 1,
+          "retention": 0.294
+        },
+        "no_sky": {
+          "distinct_cases": 50,
+          "top1": 0.2,
+          "mrr": 0.5333333333333333,
+          "candidates": 3,
+          "retention": 1
+        }
+      }
+    },
+    "gpu_energy_wh": null,
+    "boundary": "Synthetic deterministic season classification only. Gold generated by original scenario design from matching season convention; 3-to-1 candidate selection applies only to season labels, not 10 cultural configurations or 54 operational routes. No sky priors based on cultural mappings.",
+    "ranking_count": 2800
+  },
+  "T3_used": false,
+  "T4_used": false,
+  "training_eligible_records_used_for_training": 0,
+  "scientific_validation": false,
+  "reproduction": "Run bridge_experiment/standalone/run_standalone.py --out standalone.json"
+}
