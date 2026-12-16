@@ -1,0 +1,9 @@
+# Test 4E — instrumentation erratum (V3/V4)
+
+The archived V3 and frozen V4 scripts assign `float(tracker.stop() or 0)` to a variable labelled kWh and multiply it by 1000 to produce a field labelled Wh. CodeCarbon's documented `stop()` returns estimated emissions in kg CO2-equivalent, not energy. Its separate `gpu_energy` and `energy_consumed` fields are kWh. See [CodeCarbon Quickstart](https://docs.codecarbon.io/latest/tutorials/first-tracking/) and [Output Fields](https://docs.codecarbon.io/3.3/reference/output/).
+
+The original V3 JSON and report are retained as historical artifacts, not overwritten. The reported 70.63% ratio and confidence interval are not independently verified GPU energy results. Even a constant carbon intensity, which can preserve a relative ratio for total consumption, cannot establish GPU-specific energy from the emissions return alone. The raw per-run CodeCarbon logs were not found in the recovered RAR archive. The V3 candidate-count reduction and recorded top-1 failure are separate metrics; the energy claim remains unverified.
+
+V4 has no published final GPU results. V4.1 corrects the instrumentation and the missing-gold Brier accounting; it preserves the catalogue, cases, ranker, seed schedule and 75% / random superiority / positive energy-CI decision rule. The original V4 code remains available unmodified. V4.1 explicitly records GPU kWh converted to Wh, total estimated energy and kg CO2eq separately, rejects nonpositive GPU energy and is not yet a measured result. The instrumentation helper passed mock-data tests only; real hardware validation is pending.
+
+See the [corrected runner](../bridge_experiment/run_test4_energy_validation_v4_1.py) and [pinned GPU notebook](../CIaaS_T5_Test4E_GPU_V4_1.ipynb). This erratum applies to T5 Test 4E, not an audit or revision of the separate T4 experiment.
