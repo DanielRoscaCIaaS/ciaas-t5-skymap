@@ -1,0 +1,292 @@
+{
+  "status": "EXPLORATORY_SYNTHETIC",
+  "distinct_cases": 100,
+  "clusters": 10,
+  "arms": {
+    "flat": {
+      "top1": 0.97,
+      "mrr": 0.9712454212454212,
+      "recall3": 0.97,
+      "recall5": 0.97,
+      "retained": 1,
+      "candidate_count": 54,
+      "uncalibrated_log_loss": 0.33777180638317034,
+      "wilson95_descriptive": [
+        0.9154806357094745,
+        0.9897454759759607
+      ]
+    },
+    "ciaas": {
+      "top1": 0.97,
+      "mrr": 0.97,
+      "recall3": 0.97,
+      "recall5": 0.97,
+      "retained": 0.97,
+      "candidate_count": 12.95,
+      "uncalibrated_log_loss": 0.8949458564774876,
+      "wilson95_descriptive": [
+        0.9154806357094745,
+        0.9897454759759607
+      ]
+    },
+    "random_matched": {
+      "top1": 0.229,
+      "mrr": 0.23016666666666666,
+      "recall3": 0.231,
+      "recall5": 0.231,
+      "retained": 0.232,
+      "candidate_count": 12.95,
+      "uncalibrated_log_loss": 21.24564077280675
+    },
+    "bm25": {
+      "top1": 0.39,
+      "mrr": 0.5567892913759787,
+      "recall3": 0.74,
+      "recall5": 0.8,
+      "retained": 1,
+      "candidate_count": 54,
+      "uncalibrated_log_loss": 3.566541322674316,
+      "wilson95_descriptive": [
+        0.30016874006394645,
+        0.48796982954158996
+      ]
+    },
+    "no_t5": {
+      "top1": 0.57,
+      "mrr": 0.7366666666666667,
+      "recall3": 0.97,
+      "recall5": 0.97,
+      "retained": 0.97,
+      "candidate_count": 12.95,
+      "uncalibrated_log_loss": 2.5122492140022916,
+      "wilson95_descriptive": [
+        0.4721538954921258,
+        0.6626670147588966
+      ]
+    },
+    "scrambled_t5": {
+      "top1": 0.682,
+      "mrr": 0.7006666666666667,
+      "recall3": 0.725,
+      "recall5": 0.725,
+      "retained": 0.725,
+      "candidate_count": 12.95,
+      "uncalibrated_log_loss": 7.829825309028222
+    },
+    "no_t3": {
+      "top1": 0.5,
+      "mrr": 0.6583333333333333,
+      "recall3": 0.81,
+      "recall5": 0.85,
+      "retained": 0.85,
+      "candidate_count": 16,
+      "uncalibrated_log_loss": 5.502610623674461,
+      "wilson95_descriptive": [
+        0.40383153036599817,
+        0.5961684696340018
+      ]
+    },
+    "no_t4": {
+      "top1": 0.87,
+      "mrr": 0.889375,
+      "recall3": 0.9,
+      "recall5": 0.9,
+      "retained": 0.97,
+      "candidate_count": 12.95,
+      "uncalibrated_log_loss": 1.532494579884685,
+      "wilson95_descriptive": [
+        0.7901964855992383,
+        0.9224283257275938
+      ]
+    }
+  },
+  "contrasts": {
+    "ciaas_vs_flat_top1": {
+      "mean": 0,
+      "cluster_bootstrap95": [
+        0,
+        0
+      ],
+      "clusters": 10
+    },
+    "ciaas_vs_flat_mrr": {
+      "mean": -0.0012454212454212454,
+      "cluster_bootstrap95": [
+        -0.0029670329670329672,
+        0.0
+      ],
+      "clusters": 10
+    },
+    "ciaas_vs_random_matched_top1": {
+      "mean": 0.741,
+      "cluster_bootstrap95": [
+        0.701,
+        0.781
+      ],
+      "clusters": 10
+    },
+    "ciaas_vs_random_matched_mrr": {
+      "mean": 0.7398333333333333,
+      "cluster_bootstrap95": [
+        0.7,
+        0.7788333333333334
+      ],
+      "clusters": 10
+    },
+    "ciaas_vs_bm25_top1": {
+      "mean": 0.58,
+      "cluster_bootstrap95": [
+        0.4,
+        0.75
+      ],
+      "clusters": 10
+    },
+    "ciaas_vs_bm25_mrr": {
+      "mean": 0.4132107086240213,
+      "cluster_bootstrap95": [
+        0.2760783159049413,
+        0.5380371903638158
+      ],
+      "clusters": 10
+    },
+    "ciaas_vs_no_t5_top1": {
+      "mean": 1,
+      "cluster_bootstrap95": [
+        1,
+        1
+      ],
+      "clusters": 4
+    },
+    "ciaas_vs_no_t5_mrr": {
+      "mean": 0.5833333333333334,
+      "cluster_bootstrap95": [
+        0.5833333333333334,
+        0.5833333333333334
+      ],
+      "clusters": 4
+    },
+    "ciaas_vs_scrambled_t5_top1": {
+      "mean": 0.4975,
+      "cluster_bootstrap95": [
+        0.19999999999999998,
+        0.795
+      ],
+      "clusters": 4
+    },
+    "ciaas_vs_scrambled_t5_mrr": {
+      "mean": 0.4508333333333333,
+      "cluster_bootstrap95": [
+        0.16583333333333333,
+        0.7358333333333333
+      ],
+      "clusters": 4
+    }
+  },
+  "candidate_reduction": 0.7601851851851852,
+  "energy_measured": false,
+  "energy": [],
+  "accuracy_point_gate": true,
+  "validation_gate": null,
+  "energy_gate": null,
+  "freeze": {
+    "status": "synthetic_prospective_fixture_not_independent",
+    "sha256": {
+      "data": "99b4ce189052f92b9d0c3acbebba2d029ad817fdc7bd4eb2dae02c152587b1f1",
+      "catalogue": "bbd93c1c857da5071aab4731e10dc2b0cec0752dd7e33a9b0c7429e6d1ab9571",
+      "runner": "77e83103801aaff136813615f0da1e434e2365545292537d6f729f412b35a7ec"
+    },
+    "weights": {
+      "symbolic_family": 2,
+      "symbolic_intent": 3,
+      "symbolic_season": 2,
+      "bm25_bounded": 1,
+      "optional_cross_encoder_sigmoid": 1
+    },
+    "gpu_protocol": null,
+    "absolute_top1": 0.75,
+    "flat_noninferiority_margin": 0.05,
+    "energy_primary": "total_estimated_wh",
+    "seed_count": 10
+  },
+  "limitations": [
+    "No calibrated probabilities: log-loss is descriptive.",
+    "Repeated seeds do not create independent cases. Synthetic cluster bootstrap is descriptive.",
+    "Sky feature is an astronomical-season proxy, not verified cultural triad use.",
+    "No independent provenance is certified by this program."
+  ],
+  "adjudication": {
+    "numerical_checks": {
+      "top1_at_least_75": true,
+      "flat_noninferiority_margin_5pp": true,
+      "random_superiority_top1": true,
+      "random_superiority_mrr": true,
+      "t5_season_specific_top1": true,
+      "t5_scrambled_top1": true,
+      "end_to_end_energy_positive": false
+    },
+    "all_numerical_pass": false,
+    "validated": false,
+    "status": "INDEPENDENT_PROVENANCE_AND_CULTURAL_PRIOR_REVIEW_REQUIRED",
+    "synthetic": true,
+    "note": "Numerical checks do not certify independent labels or cultural prior provenance."
+  },
+  "run_count": 80,
+  "case_level_ranking_count": 8000,
+  "failure_cases": [
+    {
+      "case": "terrain-03",
+      "family": "terrain",
+      "season_relevant": false,
+      "arm": "ciaas",
+      "seed": 42,
+      "predicted": "clarify",
+      "gold": "terrain_avoid",
+      "rank": null,
+      "candidate_count": 6,
+      "top1": 0,
+      "mrr": 0,
+      "recall3": 0,
+      "recall5": 0,
+      "retained": 0,
+      "uncalibrated_log_loss": 27.631021115928547,
+      "margin": null
+    },
+    {
+      "case": "contradiction-01",
+      "family": "contradiction",
+      "season_relevant": false,
+      "arm": "ciaas",
+      "seed": 42,
+      "predicted": "terrain_avoid",
+      "gold": "clarify",
+      "rank": null,
+      "candidate_count": 11,
+      "top1": 0,
+      "mrr": 0,
+      "recall3": 0,
+      "recall5": 0,
+      "retained": 0,
+      "uncalibrated_log_loss": 27.631021115928547,
+      "margin": null
+    },
+    {
+      "case": "negated_food-08",
+      "family": "negated_food",
+      "season_relevant": false,
+      "arm": "ciaas",
+      "seed": 42,
+      "predicted": "clarify",
+      "gold": "terrain_avoid",
+      "rank": null,
+      "candidate_count": 6,
+      "top1": 0,
+      "mrr": 0,
+      "recall3": 0,
+      "recall5": 0,
+      "retained": 0,
+      "uncalibrated_log_loss": 27.631021115928547,
+      "margin": null
+    }
+  ],
+  "frozen_repository_commit": "109e45fc2821a8b51fea9d5ab3dfc95f1dce77e7"
+}
