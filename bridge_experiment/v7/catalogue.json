@@ -1,0 +1,380 @@
+[
+  {
+    "id": "food_winter",
+    "family": "food",
+    "intent": "preserve",
+    "season": "winter",
+    "text": "Conservare carne sub grăsime, în vas, procedură sezon rece"
+  },
+  {
+    "id": "food_other",
+    "family": "food",
+    "intent": "preserve",
+    "season": "other",
+    "text": "Conservare carne sub grăsime, în vas, în afara sezonului rece"
+  },
+  {
+    "id": "food_unspecified",
+    "family": "food",
+    "intent": "preserve",
+    "season": "unknown",
+    "text": "Conservare carne sub grăsime, în vas, sezon neconfirmat"
+  },
+  {
+    "id": "food_serve",
+    "family": "food",
+    "intent": "serve",
+    "season": null,
+    "text": "Servire mâncare gata preparată din vas"
+  },
+  {
+    "id": "terrain_avoid",
+    "family": "terrain",
+    "intent": "avoid",
+    "season": null,
+    "text": "Evitare obstacol gheață pe drum, ocolire alunecare"
+  },
+  {
+    "id": "clarify",
+    "family": "clarify",
+    "intent": "clarify",
+    "season": null,
+    "text": "Solicitare clarificare obiect, context sau sens ambiguu"
+  },
+  {
+    "id": "food_dry",
+    "family": "food",
+    "intent": "dry",
+    "season": null,
+    "text": "Uscare plante, fructe"
+  },
+  {
+    "id": "food_smoke",
+    "family": "food",
+    "intent": "smoke",
+    "season": null,
+    "text": "Afumare carne"
+  },
+  {
+    "id": "food_salt",
+    "family": "food",
+    "intent": "salt",
+    "season": null,
+    "text": "Sărare pește"
+  },
+  {
+    "id": "food_ferment",
+    "family": "food",
+    "intent": "ferment",
+    "season": null,
+    "text": "Fermentare varză"
+  },
+  {
+    "id": "food_freeze",
+    "family": "food",
+    "intent": "freeze",
+    "season": null,
+    "text": "Congelare alimente"
+  },
+  {
+    "id": "food_cool",
+    "family": "food",
+    "intent": "cool",
+    "season": null,
+    "text": "Răcire rapidă"
+  },
+  {
+    "id": "food_heat",
+    "family": "food",
+    "intent": "heat",
+    "season": null,
+    "text": "Încălzire mâncare"
+  },
+  {
+    "id": "food_boil",
+    "family": "food",
+    "intent": "boil",
+    "season": null,
+    "text": "Fierbere supă"
+  },
+  {
+    "id": "food_bake",
+    "family": "food",
+    "intent": "bake",
+    "season": null,
+    "text": "Coacere pâine"
+  },
+  {
+    "id": "food_mill",
+    "family": "food",
+    "intent": "mill",
+    "season": null,
+    "text": "Măcinare cereale"
+  },
+  {
+    "id": "food_oil",
+    "family": "food",
+    "intent": "oil",
+    "season": null,
+    "text": "Conservare în ulei vegetal"
+  },
+  {
+    "id": "food_pickle",
+    "family": "food",
+    "intent": "pickle",
+    "season": null,
+    "text": "Murare legume"
+  },
+  {
+    "id": "food_can",
+    "family": "food",
+    "intent": "can",
+    "season": null,
+    "text": "Sterilizare conserve"
+  },
+  {
+    "id": "food_inspect",
+    "family": "food",
+    "intent": "inspect",
+    "season": null,
+    "text": "Inspecție integritate vas"
+  },
+  {
+    "id": "food_transport",
+    "family": "food",
+    "intent": "transport",
+    "season": null,
+    "text": "Transport hrană"
+  },
+  {
+    "id": "food_portion",
+    "family": "food",
+    "intent": "portion",
+    "season": null,
+    "text": "Porționare carne"
+  },
+  {
+    "id": "terrain_survey",
+    "family": "terrain",
+    "intent": "survey",
+    "season": null,
+    "text": "Cartografiere traseu"
+  },
+  {
+    "id": "terrain_cross",
+    "family": "terrain",
+    "intent": "cross",
+    "season": null,
+    "text": "Traversare râu"
+  },
+  {
+    "id": "terrain_clear",
+    "family": "terrain",
+    "intent": "clear",
+    "season": null,
+    "text": "Degajare drum"
+  },
+  {
+    "id": "terrain_climb",
+    "family": "terrain",
+    "intent": "climb",
+    "season": null,
+    "text": "Urcare pantă"
+  },
+  {
+    "id": "terrain_measure",
+    "family": "terrain",
+    "intent": "measure",
+    "season": null,
+    "text": "Măsurare adâncime apă"
+  },
+  {
+    "id": "terrain_locate",
+    "family": "terrain",
+    "intent": "locate",
+    "season": null,
+    "text": "Localizare rută"
+  },
+  {
+    "id": "terrain_mark",
+    "family": "terrain",
+    "intent": "mark",
+    "season": null,
+    "text": "Marcare traseu"
+  },
+  {
+    "id": "terrain_shelter",
+    "family": "terrain",
+    "intent": "shelter",
+    "season": null,
+    "text": "Identificare adăpost"
+  },
+  {
+    "id": "terrain_repair",
+    "family": "terrain",
+    "intent": "repair",
+    "season": null,
+    "text": "Reparație potecă"
+  },
+  {
+    "id": "terrain_wait",
+    "family": "terrain",
+    "intent": "wait",
+    "season": null,
+    "text": "Așteptare vizibilitate"
+  },
+  {
+    "id": "sky_orient",
+    "family": "sky",
+    "intent": "orient",
+    "season": null,
+    "text": "Orientare după stele"
+  },
+  {
+    "id": "sky_daylight",
+    "family": "sky",
+    "intent": "daylight",
+    "season": null,
+    "text": "Estimare durată lumină"
+  },
+  {
+    "id": "sky_sunrise",
+    "family": "sky",
+    "intent": "sunrise",
+    "season": null,
+    "text": "Observare răsărit"
+  },
+  {
+    "id": "sky_moon",
+    "family": "sky",
+    "intent": "moon",
+    "season": null,
+    "text": "Estimare fază lunară"
+  },
+  {
+    "id": "sky_position",
+    "family": "sky",
+    "intent": "position",
+    "season": null,
+    "text": "Poziție solară"
+  },
+  {
+    "id": "sky_align",
+    "family": "sky",
+    "intent": "align",
+    "season": null,
+    "text": "Aliniere instrument"
+  },
+  {
+    "id": "sky_cloud",
+    "family": "sky",
+    "intent": "cloud",
+    "season": null,
+    "text": "Estimare nebulozitate"
+  },
+  {
+    "id": "sky_catalogue",
+    "family": "sky",
+    "intent": "catalogue",
+    "season": null,
+    "text": "Identificare constelație"
+  },
+  {
+    "id": "sky_record",
+    "family": "sky",
+    "intent": "record",
+    "season": null,
+    "text": "Înregistrare observație"
+  },
+  {
+    "id": "sky_calendar",
+    "family": "sky",
+    "intent": "calendar",
+    "season": null,
+    "text": "Estimare calendar"
+  },
+  {
+    "id": "language_translate",
+    "family": "language",
+    "intent": "translate",
+    "season": null,
+    "text": "Traducere termen"
+  },
+  {
+    "id": "language_define",
+    "family": "language",
+    "intent": "define",
+    "season": null,
+    "text": "Definiție lexicală"
+  },
+  {
+    "id": "language_synonym",
+    "family": "language",
+    "intent": "synonym",
+    "season": null,
+    "text": "Sinonim"
+  },
+  {
+    "id": "language_transcribe",
+    "family": "language",
+    "intent": "transcribe",
+    "season": null,
+    "text": "Transcriere"
+  },
+  {
+    "id": "language_compare",
+    "family": "language",
+    "intent": "compare",
+    "season": null,
+    "text": "Comparație dialectală"
+  },
+  {
+    "id": "language_pronounce",
+    "family": "language",
+    "intent": "pronounce",
+    "season": null,
+    "text": "Pronunție"
+  },
+  {
+    "id": "other_battery",
+    "family": "other",
+    "intent": "battery",
+    "season": null,
+    "text": "Încărcare baterie"
+  },
+  {
+    "id": "other_water",
+    "family": "other",
+    "intent": "water",
+    "season": null,
+    "text": "Colectare apă"
+  },
+  {
+    "id": "other_fuel",
+    "family": "other",
+    "intent": "fuel",
+    "season": null,
+    "text": "Alocare combustibil"
+  },
+  {
+    "id": "other_signal",
+    "family": "other",
+    "intent": "signal",
+    "season": null,
+    "text": "Transmitere semnal"
+  },
+  {
+    "id": "other_inventory",
+    "family": "other",
+    "intent": "inventory",
+    "season": null,
+    "text": "Inventar resurse"
+  },
+  {
+    "id": "other_trade",
+    "family": "other",
+    "intent": "trade",
+    "season": null,
+    "text": "Schimb produse"
+  }
+]
