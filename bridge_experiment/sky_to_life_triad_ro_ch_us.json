@@ -1,0 +1,39 @@
+{
+  "triad_id": "T5-TEST4-SKY-TO-LIFE-RO-CH-US-001",
+  "title": "Sky form transferred into human structure",
+  "status": "bounded_functional_triad",
+  "shared_primitive": "P5_FIGURATIVE_ABSTRACTION_TO_P4_SPATIAL_OR_MATERIAL_STRUCTURE",
+  "shared_rule": "observed celestial order becomes a low-entropy prior for organizing material or territorial human life",
+  "members": {
+    "RO": {
+      "primary_node": "Cassiopeia / Șoimuș vessel",
+      "transfer": "celestial M/W form transferred to ceramic vessel and pouring transformation",
+      "seasonal_layer": "night/day and winter/summer transformation in the museum interpretation",
+      "evidence_status": "museum_interpretation_documented",
+      "source": "https://mcdr.ro/index.php/ro/arhiva-2019/exponatul-lunii-august-2019-vas-ceramic-de-cult-avand-un-dublu-semn-asemanator-literei-m"
+    },
+    "CH": {
+      "primary_node": "Azure Dragon / 青龍",
+      "transfer": "seven eastern lunar mansions organized as a dragon-shaped seasonal celestial quadrant",
+      "seasonal_layer": "east and spring; wood only with source-specific correlative qualification",
+      "evidence_status": "historical_uranography_documented",
+      "source": "https://press.uchicago.edu/books/hoc/HOC_V2_B2/HOC_VOLUME2_Book2_chapter13.pdf"
+    },
+    "US": {
+      "primary_node": "Hopi sky-landscape tradition",
+      "transfer": "celestial order interpreted as a template for migration, settlement and landscape memory",
+      "seasonal_layer": "solar and seasonal cycles guide human-land relationships",
+      "evidence_status": "documented_cultural_affiliation_plus_contested_regional_orion_geometry",
+      "source": "https://europegenesys.com/tsegi-canyon-ruins/"
+    }
+  },
+  "dine_tsegi_role": "territorial, historical and comparative context; not the primary US member of this triad",
+  "non_identity_rules": [
+    "The three members do not depict the same constellation.",
+    "No common origin or historical diffusion is claimed.",
+    "The Hopi regional Orion geometry remains a hypothesis until it beats spatial null controls.",
+    "Diné and Hopi cosmologies remain distinct.",
+    "The triad compares a cognitive operation, not cultural content identity."
+  ],
+  "test4_effect": "activates the cross-cultural prior SKY_FORM_TO_HUMAN_STRUCTURE before environmental and linguistic routing"
+}

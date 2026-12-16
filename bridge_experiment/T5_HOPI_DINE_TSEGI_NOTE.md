@@ -25,7 +25,9 @@ Only performance above those controls could support a spatial-correlation observ
 
 ## T5 Test 4 role
 
-The Hopi–Diné–Tsegi node adds a US Indigenous comparative branch to the human sequence:
+Hopi is the primary US member of the Test 4 triad with Romanian Cassiopeia/Șoimuș and the Chinese Azure Dragon. Diné/Navajo and Tsegi Canyon provide territorial, historical and comparative context; their cosmology is not merged into the Hopi label.
+
+The wider Hopi–Diné–Tsegi node adds a US Indigenous comparative branch to the human sequence:
 
 `sky/calendar observation → landscape and season → settlement or daily practice → survival decision`
 
