@@ -22,9 +22,10 @@ T5 contributes the temporal-environmental meaning and the action context. Stabil
 Energy is validated separately with `run_test4_energy_validation.py`. The flat
 arm encodes all 54 distinct candidates; the cascade arm encodes only the distinct candidates
 retained by the frozen T5→T3→T4 constraints. Both arms use the same GPU model,
-cases, query–candidate encoding, batching and gold-retention requirement. The
+cases, query–candidate cross-encoder, batching and accuracy requirement. The
 cascade derives its retained set only from input features; it does not read the
-expected label. Ten paired seeds alternate
+expected label. The cross-encoder emits a real relevance logit for every
+candidate and top-1 routing accuracy is computed from its argmax. Ten paired seeds alternate
 arm order. The primary endpoint is paired measured Wh reduction with a 95%
 bootstrap confidence interval strictly above zero. Wall time and hypotheses
 scored are secondary endpoints. Search-space reduction, retention quality and

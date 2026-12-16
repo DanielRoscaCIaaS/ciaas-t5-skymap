@@ -11,7 +11,7 @@ Corrected Test 4E compares two task-equivalent inference arms on the same GPU mo
 1. **flat search** scores all 54 distinct candidate procedures;
 2. **T5→T3→T4 cascade** applies frozen contextual constraints and scores only the retained distinct candidates.
 
-Both arms use the same cases, catalogue, model, tokenizer, batch size, hardware and repetitions. The primary quality endpoint is **gold-route retention**: whether the correct route remains available after pruning. Energy, elapsed time and candidate count are measured separately.
+Both arms use the same cases, catalogue, cross-encoder, tokenizer, batch size, hardware and repetitions. The model emits a relevance logit for every query–candidate pair and top-1 routing accuracy is calculated from those logits. Gold-route retention, energy, elapsed time and candidate count are reported separately.
 
 The corrected benchmark is [`bridge_experiment/run_test4_energy_validation.py`](bridge_experiment/run_test4_energy_validation.py). It replaces the initial workload calibration, which repeated an identical prompt instead of scoring 54 distinct candidate hypotheses. The earlier 86.58% figure is archived as a calibration result. A replacement percentage will be reported after the corrected paired run completes.
 
@@ -23,7 +23,7 @@ The OPT-125M files test whether semantic text serialization improves language-mo
 |---|---|---|
 | OPT-125M representation | Does semantic serialization improve LM loss and training energy? | Joint gate failed |
 | Test 4 deterministic cascade | Do frozen T5→T3→T4 constraints retain the expected route while pruning candidates? | Mechanics test completed |
-| Corrected Test 4E | Does distinct-candidate pruning reduce GPU inference energy while retaining the gold route? | Protocol corrected; paired rerun required |
+| Corrected Test 4E v3 | Does distinct-candidate pruning reduce GPU inference energy without reducing logit-derived top-1 accuracy? | Paired rerun required |
 
 ## Dataset and files
 
