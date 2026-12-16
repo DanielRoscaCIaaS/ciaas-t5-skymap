@@ -1,0 +1,20 @@
+{
+  "status": "synthetic_prospective_fixture_not_independent",
+  "sha256": {
+    "data": "99b4ce189052f92b9d0c3acbebba2d029ad817fdc7bd4eb2dae02c152587b1f1",
+    "catalogue": "bbd93c1c857da5071aab4731e10dc2b0cec0752dd7e33a9b0c7429e6d1ab9571",
+    "runner": "77e83103801aaff136813615f0da1e434e2365545292537d6f729f412b35a7ec"
+  },
+  "weights": {
+    "symbolic_family": 2,
+    "symbolic_intent": 3,
+    "symbolic_season": 2,
+    "bm25_bounded": 1,
+    "optional_cross_encoder_sigmoid": 1
+  },
+  "gpu_protocol": null,
+  "absolute_top1": 0.75,
+  "flat_noninferiority_margin": 0.05,
+  "energy_primary": "total_estimated_wh",
+  "seed_count": 10
+}
