@@ -14,7 +14,7 @@ V3 compared two inference arms on the same GPU model; V4 adds a third size-match
 
 All arms use the same cases, catalogue, cross-encoder, tokenizer, batch size, hardware and repetitions. The model emits a relevance logit for every query–candidate pair and top-1 routing accuracy is calculated from those logits. Gold-route retention, energy, elapsed time and candidate count are reported separately.
 
-The corrected benchmark is [`bridge_experiment/run_test4_energy_validation.py`](bridge_experiment/run_test4_energy_validation.py). It replaces the initial workload calibration, which repeated an identical prompt instead of scoring 54 distinct candidate hypotheses. The earlier 86.58% figure is archived as a calibration result. V3 measured a 70.63% workload-energy reduction but failed the absolute accuracy gate. V4 GPU results are pending.
+The corrected benchmark is [`bridge_experiment/run_test4_energy_validation.py`](bridge_experiment/run_test4_energy_validation.py). It replaces the initial workload calibration, which repeated an identical prompt instead of scoring 54 distinct candidate hypotheses. The earlier 86.58% figure is archived as a calibration result. V3 reported a 70.63% reduction but failed the absolute accuracy gate. The reported energy ratio is not verified GPU energy: see the [instrumentation erratum](results/T5_TEST4E_INSTRUMENTATION_ERRATUM.md). V4 GPU results are pending. A separate [V4.1 runner](bridge_experiment/run_test4_energy_validation_v4_1.py) and [pinned GPU notebook](CIaaS_T5_Test4E_GPU_V4_1.ipynb) correct the measurement units while preserving the original quality gate.
 
 ## Experiment separation
 
@@ -24,8 +24,10 @@ The OPT-125M files test whether semantic text serialization improves language-mo
 |---|---|---|
 | OPT-125M representation | Does semantic serialization improve LM loss and training energy? | Joint gate failed |
 | Test 4 deterministic cascade | Do frozen T5→T3→T4 constraints retain the expected route while pruning candidates? | Mechanics test completed |
-| Test 4E v3 | Does distinct-candidate pruning reduce GPU inference energy while producing real ranking logits? | Completed: 70.63% workload-energy reduction; failed 75% absolute accuracy gate |
-| Controlled Test 4E v4 | Does CIaaS outperform size-matched random pruning at valid task accuracy? | Preregistered three-arm run |
+| Test 4E v3 | Does distinct-candidate pruning reduce GPU inference energy while producing real ranking logits? | Completed: reported 70.63% ratio (energy unverified); failed 75% absolute accuracy gate |
+| Controlled Test 4E v4 | Does CIaaS outperform size-matched random pruning at valid task accuracy? | Frozen; no final GPU results published |
+| Test 4E v4.1 | Correct the energy units while preserving the V4 gate | Implemented; hardware validation pending |
+| V5 typed-constraint diagnostic | Can explicit logic fix the known-case routing? | Exploratory: 8/8 known cases; 13/20 on a different synthetic action task; no independent validation |
 
 ## Dataset and files
 
@@ -40,11 +42,13 @@ The repository contains ten Romanian, ten Chinese and ten US comparative records
 
 ## Reporting rule
 
-Search-space reduction, task quality and measured GPU energy are independent KPIs. Candidate-count reduction is reported as energy reduction only after paired GPU measurement on the corrected benchmark.
+Search-space reduction, task quality and measured GPU energy are independent KPIs. Candidate counts are never treated as measured energy. GPU energy, total estimated energy and emissions are separately identified. No T5-wide AI energy saving is claimed on the basis of these probes.
 
 V4 preregisters top-1 ≥ 75% and requires CIaaS to exceed the size-matched random
 control on both top-1 and MRR. It additionally reports Recall@3, Recall@5,
 log-loss, Brier score, gold-score margin, paired energy confidence
 intervals and per-case top distractors.
+
+The [V5 diagnostic](bridge_experiment/v5/README.md) replaces the neural ranker with explicit task-specific rules; it is not an improvement to the same neural model. See [exploratory metadata](results/T5_TEST4F_CONSTRAINT_ROUTING_EXPLORATORY.json) and [cross-task transfer](results/T5_V5_CROSS_TASK_TRANSFER_DIAGNOSTIC.json). The latter exposes C16/C17, a pair with identical binary inputs and conflicting action labels. Ten astronomical triads (30 comparative records) are a different target schema and none is marked training-eligible; they cannot be silently repurposed as an independent Test 4E evaluation set.
 
 License: [Public Research Evaluation License](PUBLIC_RESEARCH_EVALUATION_LICENSE.md).
