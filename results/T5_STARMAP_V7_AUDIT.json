@@ -1,0 +1,356 @@
+{
+  "status": "AUDIT_OF_FROZEN_SYNTHETIC_V7",
+  "case_count": 100,
+  "ranking_count": 8000,
+  "metrics": {
+    "flat": {
+      "top1": 0.97,
+      "mrr": 0.9712454212454212,
+      "recall3": 0.97,
+      "recall5": 0.97,
+      "retained": 1,
+      "uncalibrated_log_loss": 0.33777180638317034,
+      "candidate_count": {
+        "min": 54,
+        "median": 54.0,
+        "max": 54,
+        "mean": 54,
+        "histogram": {
+          "54": 1000
+        }
+      },
+      "wilson95_descriptive": [
+        0.9154806357094745,
+        0.9897454759759607
+      ],
+      "wilson_note": "Descriptive only; synthetic queries are clustered. Not computed for varying seed outcomes.",
+      "season_relevant_top1": 1,
+      "distinct_cases": 100
+    },
+    "ciaas": {
+      "top1": 0.97,
+      "mrr": 0.97,
+      "recall3": 0.97,
+      "recall5": 0.97,
+      "retained": 0.97,
+      "uncalibrated_log_loss": 0.8949458564774876,
+      "candidate_count": {
+        "min": 6,
+        "median": 16.0,
+        "max": 16,
+        "mean": 12.95,
+        "histogram": {
+          "6": 210,
+          "11": 190,
+          "16": 600
+        }
+      },
+      "wilson95_descriptive": [
+        0.9154806357094745,
+        0.9897454759759607
+      ],
+      "wilson_note": "Descriptive only; synthetic queries are clustered. Not computed for varying seed outcomes.",
+      "season_relevant_top1": 1,
+      "distinct_cases": 100
+    },
+    "random_matched": {
+      "top1": 0.229,
+      "mrr": 0.23016666666666666,
+      "recall3": 0.231,
+      "recall5": 0.231,
+      "retained": 0.232,
+      "uncalibrated_log_loss": 21.24564077280675,
+      "candidate_count": {
+        "min": 6,
+        "median": 16.0,
+        "max": 16,
+        "mean": 12.95,
+        "histogram": {
+          "6": 210,
+          "11": 190,
+          "16": 600
+        }
+      },
+      "wilson95_descriptive": null,
+      "wilson_note": "Descriptive only; synthetic queries are clustered. Not computed for varying seed outcomes.",
+      "season_relevant_top1": 0.295,
+      "distinct_cases": 100
+    },
+    "bm25": {
+      "top1": 0.39,
+      "mrr": 0.5567892913759787,
+      "recall3": 0.74,
+      "recall5": 0.8,
+      "retained": 1,
+      "uncalibrated_log_loss": 3.566541322674316,
+      "candidate_count": {
+        "min": 54,
+        "median": 54.0,
+        "max": 54,
+        "mean": 54,
+        "histogram": {
+          "54": 1000
+        }
+      },
+      "wilson95_descriptive": [
+        0.30016874006394645,
+        0.48796982954158996
+      ],
+      "wilson_note": "Descriptive only; synthetic queries are clustered. Not computed for varying seed outcomes.",
+      "season_relevant_top1": 0.15,
+      "distinct_cases": 100
+    },
+    "no_t5": {
+      "top1": 0.57,
+      "mrr": 0.7366666666666667,
+      "recall3": 0.97,
+      "recall5": 0.97,
+      "retained": 0.97,
+      "uncalibrated_log_loss": 2.5122492140022916,
+      "candidate_count": {
+        "min": 6,
+        "median": 16.0,
+        "max": 16,
+        "mean": 12.95,
+        "histogram": {
+          "6": 210,
+          "11": 190,
+          "16": 600
+        }
+      },
+      "wilson95_descriptive": [
+        0.4721538954921258,
+        0.6626670147588966
+      ],
+      "wilson_note": "Descriptive only; synthetic queries are clustered. Not computed for varying seed outcomes.",
+      "season_relevant_top1": 0,
+      "distinct_cases": 100
+    },
+    "scrambled_t5": {
+      "top1": 0.682,
+      "mrr": 0.7006666666666667,
+      "recall3": 0.725,
+      "recall5": 0.725,
+      "retained": 0.725,
+      "uncalibrated_log_loss": 7.829825309028222,
+      "candidate_count": {
+        "min": 6,
+        "median": 16.0,
+        "max": 16,
+        "mean": 12.95,
+        "histogram": {
+          "6": 210,
+          "11": 190,
+          "16": 600
+        }
+      },
+      "wilson95_descriptive": null,
+      "wilson_note": "Descriptive only; synthetic queries are clustered. Not computed for varying seed outcomes.",
+      "season_relevant_top1": 0.5025,
+      "distinct_cases": 100
+    },
+    "no_t3": {
+      "top1": 0.5,
+      "mrr": 0.6583333333333333,
+      "recall3": 0.81,
+      "recall5": 0.85,
+      "retained": 0.85,
+      "uncalibrated_log_loss": 5.502610623674461,
+      "candidate_count": {
+        "min": 16,
+        "median": 16.0,
+        "max": 16,
+        "mean": 16,
+        "histogram": {
+          "16": 1000
+        }
+      },
+      "wilson95_descriptive": [
+        0.40383153036599817,
+        0.5961684696340018
+      ],
+      "wilson_note": "Descriptive only; synthetic queries are clustered. Not computed for varying seed outcomes.",
+      "season_relevant_top1": 1,
+      "distinct_cases": 100
+    },
+    "no_t4": {
+      "top1": 0.87,
+      "mrr": 0.889375,
+      "recall3": 0.9,
+      "recall5": 0.9,
+      "retained": 0.97,
+      "uncalibrated_log_loss": 1.532494579884685,
+      "candidate_count": {
+        "min": 6,
+        "median": 16.0,
+        "max": 16,
+        "mean": 12.95,
+        "histogram": {
+          "6": 210,
+          "11": 190,
+          "16": 600
+        }
+      },
+      "wilson95_descriptive": [
+        0.7901964855992383,
+        0.9224283257275938
+      ],
+      "wilson_note": "Descriptive only; synthetic queries are clustered. Not computed for varying seed outcomes.",
+      "season_relevant_top1": 1,
+      "distinct_cases": 100
+    }
+  },
+  "paired_outcomes": {
+    "both_correct": 97,
+    "both_wrong": 3,
+    "flat_only_correct": 0,
+    "ciaas_only_correct": 0
+  },
+  "same_error_ids_all_seeds": true,
+  "failure_cases": {
+    "terrain-03": {
+      "utterance": "Nu traversa porțiunea alunecoasă.",
+      "gold": "terrain_avoid",
+      "parsed": [
+        "clarify",
+        "clarify"
+      ],
+      "season": "winter",
+      "flat": {
+        "case": "terrain-03",
+        "family": "terrain",
+        "season_relevant": false,
+        "arm": "flat",
+        "seed": 42,
+        "predicted": "clarify",
+        "gold": "terrain_avoid",
+        "rank": 42,
+        "candidate_count": 54,
+        "top1": 0,
+        "mrr": 0.023809523809523808,
+        "recall3": 0,
+        "recall5": 0,
+        "retained": 1,
+        "uncalibrated_log_loss": 8.019157991554687,
+        "margin": -8.0
+      },
+      "ciaas": {
+        "case": "terrain-03",
+        "family": "terrain",
+        "season_relevant": false,
+        "arm": "ciaas",
+        "seed": 42,
+        "predicted": "clarify",
+        "gold": "terrain_avoid",
+        "rank": null,
+        "candidate_count": 6,
+        "top1": 0,
+        "mrr": 0,
+        "recall3": 0,
+        "recall5": 0,
+        "retained": 0,
+        "uncalibrated_log_loss": 27.631021115928547,
+        "margin": null
+      },
+      "source_code_diagnosis": "Ambiguous token 'porțiunea' matches the food-serving porti* prefix despite an explicit negative traversal instruction; two intents trigger fallback."
+    },
+    "contradiction-01": {
+      "utterance": "Conservă carnea și evită gheața, ambele.",
+      "gold": "clarify",
+      "parsed": [
+        "terrain",
+        "avoid"
+      ],
+      "season": "winter",
+      "flat": {
+        "case": "contradiction-01",
+        "family": "contradiction",
+        "season_relevant": false,
+        "arm": "flat",
+        "seed": 42,
+        "predicted": "terrain_avoid",
+        "gold": "clarify",
+        "rank": 13,
+        "candidate_count": 54,
+        "top1": 0,
+        "mrr": 0.07692307692307693,
+        "recall3": 0,
+        "recall5": 0,
+        "retained": 1,
+        "uncalibrated_log_loss": 8.783108517290408,
+        "margin": -8.687692085696554
+      },
+      "ciaas": {
+        "case": "contradiction-01",
+        "family": "contradiction",
+        "season_relevant": false,
+        "arm": "ciaas",
+        "seed": 42,
+        "predicted": "terrain_avoid",
+        "gold": "clarify",
+        "rank": null,
+        "candidate_count": 11,
+        "top1": 0,
+        "mrr": 0,
+        "recall3": 0,
+        "recall5": 0,
+        "retained": 0,
+        "uncalibrated_log_loss": 27.631021115928547,
+        "margin": null
+      },
+      "source_code_diagnosis": "Conservation action is recognized as preservation only if fat is mentioned. Thus a real dual-action conflict collapses to terrain-only."
+    },
+    "negated_food-08": {
+      "utterance": "Ocolește porțiunea înghețată, nu vasul.",
+      "gold": "terrain_avoid",
+      "parsed": [
+        "clarify",
+        "clarify"
+      ],
+      "season": "winter",
+      "flat": {
+        "case": "negated_food-08",
+        "family": "negated_food",
+        "season_relevant": false,
+        "arm": "flat",
+        "seed": 42,
+        "predicted": "clarify",
+        "gold": "terrain_avoid",
+        "rank": 42,
+        "candidate_count": 54,
+        "top1": 0,
+        "mrr": 0.023809523809523808,
+        "recall3": 0,
+        "recall5": 0,
+        "retained": 1,
+        "uncalibrated_log_loss": 8.019157991554687,
+        "margin": -8.0
+      },
+      "ciaas": {
+        "case": "negated_food-08",
+        "family": "negated_food",
+        "season_relevant": false,
+        "arm": "ciaas",
+        "seed": 42,
+        "predicted": "clarify",
+        "gold": "terrain_avoid",
+        "rank": null,
+        "candidate_count": 6,
+        "top1": 0,
+        "mrr": 0,
+        "recall3": 0,
+        "recall5": 0,
+        "retained": 0,
+        "uncalibrated_log_loss": 27.631021115928547,
+        "margin": null
+      },
+      "source_code_diagnosis": "The same broad porti* prefix interprets terrain 'porțiunea' as food portion; terrain and food flags trigger fallback despite correct clause-level negation."
+    }
+  },
+  "gpu_energy_measured": false,
+  "notes": [
+    "Shared representation errors; cascade additionally removes the gold candidate in all three failures.",
+    "No independent validation; do not lower flat accuracy deliberately. Use independently selected difficult, realistic distractors.",
+    "No correction to V7 was made."
+  ]
+}
