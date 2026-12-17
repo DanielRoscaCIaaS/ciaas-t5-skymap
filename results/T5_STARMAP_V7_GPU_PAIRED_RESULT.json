@@ -1,0 +1,211 @@
+{
+  "status": "EXPLORATORY_SYNTHETIC_PHYSICAL_GPU_RUN_COMPLETED_SUMMARY_AUDIT_RAW_CSV_PENDING",
+  "source": "https://www.kaggle.com/code/ciaasi/ciaas-t5-v7-gpu-paired-energy?scriptVersionId=383908021",
+  "source_file": "v7_gpu_results/summary.json",
+  "source_access": "Notebook private at inspection; 80 arm/seed records visible through authenticated Kaggle output preview. This artifact transcribes the 20 Flat/CIaaS rows used for all 10 pairs.",
+  "frozen_commit": "109e45fc2821a8b51fea9d5ab3dfc95f1dce77e7",
+  "manifest_sha256": "1db9528bb6feb364a5e7842f6058253af2754ffe8b89381ce9da2c8cb75944eb",
+  "hardware": "Tesla T4; 1 visible GPU; PyTorch CUDA",
+  "codecarbon": "3.1.0",
+  "measurement_units": "Pinned evaluate.py converts CodeCarbon kWh to Wh by x1000. CO2 is not energy. Total energy is estimated by CodeCarbon; no system power meter.",
+  "distinct_cases": 100,
+  "clusters": 10,
+  "arm_count": 8,
+  "seed_count": 10,
+  "arm_seed_runs": 80,
+  "repetitions": 3,
+  "runtime_seconds": 695.1,
+  "pair_columns": [
+    "seed",
+    "flat_gpu_wh",
+    "ciaas_gpu_wh",
+    "flat_total_estimated_wh",
+    "ciaas_total_estimated_wh",
+    "flat_elapsed_seconds",
+    "ciaas_elapsed_seconds"
+  ],
+  "pairs": [
+    [
+      42,
+      0.1082492532659999,
+      0.040360310065999924,
+      0.1301399232329428,
+      0.05620626565929976,
+      5.60849615799998,
+      2.1653657610000323
+    ],
+    [
+      137,
+      0.11239481213800012,
+      0.04020030993799996,
+      0.13570421841687405,
+      0.05554703673741402,
+      5.838467235000053,
+      2.070808518999911
+    ],
+    [
+      314,
+      0.11509925874599991,
+      0.04310725670800004,
+      0.13909273739728192,
+      0.05915205949113777,
+      5.9598724730000185,
+      2.1496060009999383
+    ],
+    [
+      2025,
+      0.11689981574199973,
+      0.04307809001800021,
+      0.14449036589054007,
+      0.05898273865283338,
+      6.077348231999963,
+      2.126901146000023
+    ],
+    [
+      8675309,
+      0.11702342695199974,
+      0.042935867682000056,
+      0.14462644329031707,
+      0.05903702183035119,
+      6.072524855999973,
+      2.165375260000019
+    ],
+    [
+      73,
+      0.11831342798399991,
+      0.04310586781799963,
+      0.14612386256417156,
+      0.0593101723318152,
+      6.091799211999955,
+      2.1817339019999054
+    ],
+    [
+      2718,
+      0.11710981590999908,
+      0.04437197994199872,
+      0.14485236152585015,
+      0.060512469283545776,
+      6.100410625999984,
+      2.1610277949999954
+    ],
+    [
+      4096,
+      0.11615703736999987,
+      0.04355864595799973,
+      0.14372786603579266,
+      0.05961844097507325,
+      6.100937443000021,
+      2.148047826000038
+    ],
+    [
+      65537,
+      0.11633342640000009,
+      0.04346531254999925,
+      0.14414194836523753,
+      0.059282374908991894,
+      6.101396883000007,
+      2.1243507399999544
+    ],
+    [
+      104729,
+      0.11849148368200078,
+      0.04347503478000121,
+      0.14613637380606231,
+      0.05941107975089721,
+      6.122341413999948,
+      2.126820641999984
+    ]
+  ],
+  "metrics": {
+    "gpu_wh": {
+      "flat_mean": 0.1156071758189999,
+      "ciaas_mean": 0.04276586754599987,
+      "paired_mean": 0.6300799317447752,
+      "bootstrap95": [
+        0.6265853805839422,
+        0.6339352802405112
+      ],
+      "min": 0.6211079353407971,
+      "max": 0.642329488583144
+    },
+    "total_estimated_wh": {
+      "flat_mean": 0.141903610052507,
+      "ciaas_mean": 0.05870596596213594,
+      "paired_mean": 0.5860831732785047,
+      "bootstrap95": [
+        0.5805850403897179,
+        0.5906776302919651
+      ],
+      "min": 0.568108968692921,
+      "max": 0.5941102890996423
+    },
+    "elapsed_seconds": {
+      "flat_mean": 6.0073594531999905,
+      "ciaas_mean": 2.14200375919998,
+      "paired_mean": 0.6431960322930983,
+      "bootstrap95": [
+        0.63579469344711,
+        0.6484111922034448
+      ],
+      "min": 0.6139133022474579,
+      "max": 0.6526131918849565
+    }
+  },
+  "bootstrap_method": "Mean of paired fractional reductions, 50000 resamples of ten seeds with replacement; 2.5/97.5% order statistics indices 1250/48750; LCG seed 12345, multiplier 1664525, increment 1013904223, modulo 2^32, sequential across GPU, total, time.",
+  "notebook_total_estimated_energy_reduction": {
+    "mean": 0.5860831732785047,
+    "bootstrap95": [
+      0.5804876940828431,
+      0.5906855915133108
+    ]
+  },
+  "quality": {
+    "flat": {
+      "top1": 0.97,
+      "mrr": 0.9727437070938215,
+      "gold_retention": 1,
+      "candidates": 54
+    },
+    "ciaas": {
+      "top1": 0.97,
+      "mrr": 0.97,
+      "gold_retention": 0.97,
+      "candidates": 12.95
+    },
+    "random_matched": {
+      "top1": 0.229,
+      "mrr": 0.2292909090909091,
+      "gold_retention": 0.232
+    },
+    "bm25": {
+      "top1": 0.39,
+      "mrr": 0.5567892913759787
+    },
+    "no_t5": {
+      "top1": 0.57,
+      "mrr": 0.7366666666666667
+    },
+    "scrambled_t5": {
+      "top1": 0.682,
+      "mrr": 0.7006666666666667
+    },
+    "no_t3": {
+      "top1": 0.5,
+      "mrr": 0.6089892191142191
+    },
+    "no_t4": {
+      "top1": 0.87,
+      "mrr": 0.9034775641025641
+    }
+  },
+  "candidate_reduction": 0.7601851851851852,
+  "notebook_accuracy_point_gate": true,
+  "notebook_energy_gate": true,
+  "notebook_validation_gate": null,
+  "limitations": [
+    "No independent annotation or external replication; ten repeated seeds are not ten independent case sets.",
+    "80 individual CSVs and checkpoint archive not yet re-integrated or hashed; calculations audited at summary level only.",
+    "No separate parser/ranker energy instrumentation; measured workload interval excludes setup/model load.",
+    "Do not conflate standalone SkyMap, T4 Optimization 2, or V3 calibrated workload ratio with this result."
+  ]
+}
