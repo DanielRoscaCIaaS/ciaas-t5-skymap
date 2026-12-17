@@ -1,8 +1,8 @@
 {
-  "status": "EXPLORATORY_SYNTHETIC_PHYSICAL_GPU_RUN_COMPLETED_SUMMARY_AUDIT_RAW_CSV_PENDING",
+  "status": "EXPLORATORY_SYNTHETIC_PHYSICAL_GPU_RUN_COMPLETED_CSV_VALUE_AUDIT_80_OF_80_ARCHIVE_HASH_PENDING",
   "source": "https://www.kaggle.com/code/ciaasi/ciaas-t5-v7-gpu-paired-energy?scriptVersionId=383908021",
   "source_file": "v7_gpu_results/summary.json",
-  "source_access": "Notebook private at inspection; 80 arm/seed records visible through authenticated Kaggle output preview. This artifact transcribes the 20 Flat/CIaaS rows used for all 10 pairs.",
+  "source_access": "Original Kaggle job private at inspection; contents of all 80 individual CodeCarbon CSV output previews were compared with corresponding summary.json entries by arm and seed. Public repository contains the transcribed energy matrix and 10 paired comparisons; not a byte-identical copy of original ZIP.",
   "frozen_commit": "109e45fc2821a8b51fea9d5ab3dfc95f1dce77e7",
   "manifest_sha256": "1db9528bb6feb364a5e7842f6058253af2754ffe8b89381ce9da2c8cb75944eb",
   "hardware": "Tesla T4; 1 visible GPU; PyTorch CUDA",
@@ -175,7 +175,8 @@
     "random_matched": {
       "top1": 0.229,
       "mrr": 0.2292909090909091,
-      "gold_retention": 0.232
+      "gold_retention": 0.232,
+      "candidates": 12.95
     },
     "bm25": {
       "top1": 0.39,
@@ -204,8 +205,88 @@
   "notebook_validation_gate": null,
   "limitations": [
     "No independent annotation or external replication; ten repeated seeds are not ten independent case sets.",
-    "80 individual CSVs and checkpoint archive not yet re-integrated or hashed; calculations audited at summary level only.",
+    "All 80 CSV energy/CO2 values checked against summary via Kaggle UI; original ZIP bytes and checkpoint hash not obtained or independently verified.",
     "No separate parser/ranker energy instrumentation; measured workload interval excludes setup/model load.",
     "Do not conflate standalone SkyMap, T4 Optimization 2, or V3 calibrated workload ratio with this result."
-  ]
+  ],
+  "csv_value_audit": {
+    "file": "T5_STARMAP_V7_GPU_CSV_AUDIT_80.csv",
+    "source": "Kaggle individual output CSV previews",
+    "expected_unique_combinations": 80,
+    "observed_file_names": 80,
+    "verified_csv_rows": 80,
+    "summary_matches": 80,
+    "missing": 0,
+    "duplicates": 0,
+    "metric_checks": "GPU and total kWh × 1000 = summary Wh, plus CO2 matched in original preview comparison. tolerance 1e-12 Wh, 1e-14 kg.",
+    "archive_sha256_verified": false,
+    "aggregate_wh_by_arm": {
+      "flat": {
+        "gpu_wh": 0.1156071758189999,
+        "total_wh": 0.141903610052507
+      },
+      "ciaas": {
+        "gpu_wh": 0.04276586754599987,
+        "total_wh": 0.05870596596213594
+      },
+      "random_matched": {
+        "gpu_wh": 0.04192397798360031,
+        "total_wh": 0.05760950607352613
+      },
+      "bm25": {
+        "gpu_wh": 0.005921754737399625,
+        "total_wh": 0.00997225459019416
+      },
+      "no_t5": {
+        "gpu_wh": 0.04316175675159987,
+        "total_wh": 0.05901831007016277
+      },
+      "scrambled_t5": {
+        "gpu_wh": 0.04265683968099989,
+        "total_wh": 0.05844578890661717
+      },
+      "no_t3": {
+        "gpu_wh": 0.04554217532259967,
+        "total_wh": 0.061964833281780304
+      },
+      "no_t4": {
+        "gpu_wh": 0.042830589820000126,
+        "total_wh": 0.058597945404628704
+      }
+    }
+  },
+  "estimator_comparison": {
+    "paired_mean_reduction": "1 - CIaaS/Flat calculated per seed then averaged",
+    "ratio_of_means_reduction": "1 - mean(CIaaS)/mean(Flat)",
+    "gpu_ratio_of_means": 0.6300760117784026,
+    "total_ratio_of_means": 0.5862968818029815,
+    "elapsed_ratio_of_means": 0.6434367252555562
+  },
+  "quality_contrasts_from_gpu_summary": {
+    "ciaas_vs_flat_top1": {
+      "mean": 0,
+      "cluster_bootstrap95": [
+        0,
+        0
+      ],
+      "clusters": 10
+    },
+    "ciaas_vs_random_matched_top1": {
+      "mean": 0.741,
+      "cluster_bootstrap95": [
+        0.701,
+        0.781
+      ],
+      "clusters": 10
+    },
+    "ciaas_vs_random_matched_mrr": {
+      "mean": 0.7407090909090909,
+      "cluster_bootstrap95": [
+        0.700709090909091,
+        0.7807090909090909
+      ],
+      "clusters": 10
+    },
+    "note": "Descriptive bootstrap on synthetic scenario clusters; not independent external validation"
+  }
 }
