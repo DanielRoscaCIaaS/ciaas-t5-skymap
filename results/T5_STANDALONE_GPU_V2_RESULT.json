@@ -1,0 +1,218 @@
+{
+  "kaggle_version": 2,
+  "kaggle_run_id": 383979628,
+  "source_commit": "74d362759051238f634a7ff9db5da3eb8210c640",
+  "archive_bytes": 41598,
+  "archive_sha256": "22b218061b916699a89558f47da5e549ff48233a76e18ad57cf93ce41a8e9cce",
+  "member_sha256": {
+    "checkpoint.json": "09ee6ed1b948beee829df5ba8af2571dac6b64ecb731c97de1be623fcf118c46",
+    "flat-104729.csv": "c315fefe5894c0b49caf2f681bd64ea44f150247f907119c57f6339181aacce5",
+    "flat-137.csv": "1039171efdffadaac1668759ddba581daa305b4c6e8602033a7561f9ec837ca9",
+    "flat-2025.csv": "b955b9fba75a088ab399f8085068ef9ef675a32d27ece5cfc764cb1a36efa252",
+    "flat-2718.csv": "2a2732fdf88d5bf9cd6efd6fde6333c4ae945cb049a7a949cabf3851aefef66e",
+    "flat-314.csv": "3f12bf30c461c824f69fdf67ebc3d12f0a1272062036863699fe1b0abb724803",
+    "flat-4096.csv": "fc74a5e76c7978389658c9a42908b314cbc3edc9e35a51e31f9bba600e577e0d",
+    "flat-42.csv": "77eca531e519a5db1dfbb4036bab9a3ae45c6101a3997dff0ee237dc986070b2",
+    "flat-65537.csv": "c3aee89da017f869c15292fc8faa8351a259c7b36b8c47467d9996743bd5a005",
+    "flat-73.csv": "977312b3a963567457eb7467e653e89971b2f0db6e9169cf2474871736721173",
+    "flat-8675309.csv": "7916b6c5c535a0a58a0d04893c6e0ca63ed33d60feaf8a26fcf89e7abe329cea",
+    "manifest.json": "6a21fbb601d1892bef6a0b8d501fb324ca4cd49442362ad4c0cfca35594c699a",
+    "no_sky-104729.csv": "8f427a4bc0f1b70a932ce78ceaa3bd74817dae5039e69aa5f570f243349b81b8",
+    "no_sky-137.csv": "a72c29013e5c0e00c1eb396177aca464b10fab6357e3092d487c0f5f86664427",
+    "no_sky-2025.csv": "1affdb12098e05c539911b23be35ffb880e697d7ce5d854dc4c8c36ed8248d23",
+    "no_sky-2718.csv": "50a1bac545a7191cce569d556485945ed397f5e88afe8807e7346706c18e801e",
+    "no_sky-314.csv": "c48dd59ce5622bcb06aff2a7781710fce93da163411bc3648c2649e1eb32d688",
+    "no_sky-4096.csv": "9dacd308506d4d4d70fe9e3b956be1b40e8e1d3f52ecd3279c0c94f6c11fdd17",
+    "no_sky-42.csv": "d0f76433644e609ddab3c61ce87a2a8a68eb81a266be3b3532181b7c9806cefa",
+    "no_sky-65537.csv": "260568adc224f3cf0ac084c7cc7d9955f3718a30180705ce121d7d7c18dcb299",
+    "no_sky-73.csv": "c6c9eae8124774307b82a1c98f7cd4fea18918f84bafefd729cb55c19a578d5f",
+    "no_sky-8675309.csv": "2a79f1b3e5d86e61abc2c02e968a24e3b3be632b412d438cbb5dc13e732ab516",
+    "random_matched-104729.csv": "8f4ba0da38826476cb8308bb827ad5384ade6ee129cacf5b9da97ca01a77bab0",
+    "random_matched-137.csv": "dd80584a9f5d57b7f7e329976a30ec52c02fd803bcc9a96e091621aad2cfbdab",
+    "random_matched-2025.csv": "2b79727ae1cd10c306d3e3936532925037cbfa1609cd0b80055b2e1780f98705",
+    "random_matched-2718.csv": "72af73ca108f135664581f4ea52c4ad78c1c5c26f2da4dfa230a429acb365a40",
+    "random_matched-314.csv": "bcbda8ef9d8f0173f28542af1f2ab0797803cf9605d6715cd0a336ff83409c76",
+    "random_matched-4096.csv": "8d812c0125276e88e05c5a23e3475f88a03596f845c0bf9368b7d91a710a2cf1",
+    "random_matched-42.csv": "e6b04662b539046805ace26474488cdf1063ccb567e8c8b08001166a4df6c0ea",
+    "random_matched-65537.csv": "029397f74046a2019fe7f9f06f0f6bb1bf8d39d14f3c5e31c463056b1a309eb9",
+    "random_matched-73.csv": "c22d7da90ba0a7f38fc1939c050058afbb06919d01a383aa4d4c537910662b30",
+    "random_matched-8675309.csv": "75c2f4ecb8aa14056b79beaf8fa313c137c2e03db0b101fb8705dd0ff39d90e2",
+    "sky_prior-104729.csv": "23377e21237f857c8fa8ed9df54a288e094ba1af23e0c117a1709b152022d8a7",
+    "sky_prior-137.csv": "ccd515484992673f374582b3f81cbef3c46f6c5d77a99b9a5bd01df2d887c55a",
+    "sky_prior-2025.csv": "0570be1164943af290384e8ba080058d2146a6d41cce9c65f976a80274b95fcb",
+    "sky_prior-2718.csv": "bd293c75ebde0fb961c10e8eef35f0c258972984b1f765d322cb0bf9a4101158",
+    "sky_prior-314.csv": "e2af8a9a4c56dafe16cf189a2fd7724be43ec391dd56a78f8e7a7047d3d97f1d",
+    "sky_prior-4096.csv": "36626a6f6a1afcaa70541bad11c33a5b6041d1e7931d97f6897c2adf8cf45a68",
+    "sky_prior-42.csv": "fdf1a66f57e8eb237e68dbf3919004dae22bf0a412f6f2057fb13803bd8fd4df",
+    "sky_prior-65537.csv": "8b942d7b47cae7fd604070d08e5eb1cd83d8551af2a40f7a0d5ca1000926f650",
+    "sky_prior-73.csv": "f186b5f8de960e3bb76dd3903570dd279a4d6877de6a2e55b06e7a159ba2d6bd",
+    "sky_prior-8675309.csv": "703a108a37e3be652404a417be8ec2e2efb7d69120bd2eaa0863dba724ea590a",
+    "summary.json": "5d5d4f280950befe1d21417e13ff2f282a10ab74700b32c3454621552482d23d"
+  },
+  "outer_sha256": "b6a55dfbba4b0cd0a1a937e3e3ef223304088656e6837d01087f0e521cfe0117",
+  "manifest": {
+    "status": "EXPLORATORY_SYNTHETIC_GPU_MICROBENCHMARK",
+    "data_sha256": "99b4ce189052f92b9d0c3acbebba2d029ad817fdc7bd4eb2dae02c152587b1f1",
+    "runner_sha256": "b04ecf508387b4e2218c5f6417cafe3c61d7a8b37d57dcbac4907b1c6487ac7d",
+    "gpu": "Tesla T4",
+    "visible_gpu_count": 1,
+    "torch": "2.11.0+cu130",
+    "repetitions": 183353,
+    "warmup_4000_seconds_by_arm": {
+      "flat": 1.1275576040000033,
+      "sky_prior": 1.068166500000018,
+      "random_matched": 1.0721477809999556,
+      "no_sky": 0.32723872500002926
+    },
+    "calibration_target_fastest_seconds": 15,
+    "protocol_revision": "v2_duration_only",
+    "arms": [
+      "flat",
+      "sky_prior",
+      "random_matched",
+      "no_sky"
+    ],
+    "seeds": [
+      42,
+      137,
+      314,
+      2025,
+      8675309,
+      73,
+      2718,
+      4096,
+      65537,
+      104729
+    ],
+    "distinct_cases": 50,
+    "model": "deterministic CUDA tensor implementation of original standalone season rule; no cross-encoder",
+    "scope": "resident 50-case batch; rule computation, candidate selection, ranking, synchronization; excludes setup, gold checks, data loading and host-device transfers; no artificial model workload",
+    "T3_used": false,
+    "T4_used": false,
+    "independent_validation": false
+  },
+  "energy_csv_verified": 40,
+  "rankings_verified": 2000,
+  "short_interval_count": 0,
+  "energy_gate": true,
+  "validation_gate": null,
+  "quality": {
+    "flat": {
+      "top1": 1,
+      "mrr": 1.0,
+      "retention": 1,
+      "candidates": 3
+    },
+    "sky_prior": {
+      "top1": 1,
+      "mrr": 1.0,
+      "retention": 1,
+      "candidates": 1
+    },
+    "random_matched": {
+      "top1": 0.294,
+      "mrr": 0.294,
+      "retention": 0.294,
+      "candidates": 1
+    },
+    "no_sky": {
+      "top1": 0.2,
+      "mrr": 0.5333333333333333,
+      "retention": 1,
+      "candidates": 3
+    }
+  },
+  "paired_reductions": {
+    "gpu_wh": {
+      "mean": 0.05866841840044677,
+      "bootstrap95": [
+        0.048061407407310706,
+        0.0687915809691814
+      ],
+      "pairs": [
+        0.0641472078099794,
+        0.051098790202899536,
+        0.05091701972621665,
+        0.08555299995876386,
+        0.04569148834790482,
+        0.058304003564956575,
+        0.07381722594918116,
+        0.05505671474946061,
+        0.024849924268524615,
+        0.07724880942658052
+      ]
+    },
+    "total_estimated_wh": {
+      "mean": 0.05364008904626531,
+      "bootstrap95": [
+        0.04353290954117227,
+        0.062072628734902734
+      ],
+      "pairs": [
+        0.05640913848986018,
+        0.054556695082954465,
+        0.04485539391610016,
+        0.07250807487927813,
+        0.05166645552653315,
+        0.06114711017751928,
+        0.06531167540387106,
+        0.04379852425391595,
+        0.017757743788771596,
+        0.06839007894384919
+      ]
+    },
+    "elapsed_seconds": {
+      "mean": 0.03605432692170389,
+      "bootstrap95": [
+        0.030588943836222238,
+        0.04034256681958448
+      ],
+      "pairs": [
+        0.038618865084507625,
+        0.03338357467836994,
+        0.035585758450641936,
+        0.03847733355006688,
+        0.045162467866443956,
+        0.0366214243538181,
+        0.04136765556518163,
+        0.016841300340237453,
+        0.030045526872340633,
+        0.044439362455430786
+      ]
+    }
+  },
+  "mean_by_arm": {
+    "flat": {
+      "gpu_wh": 0.40880096592939996,
+      "total_estimated_wh": 0.5705452741772794,
+      "elapsed_seconds": 51.450911999499986
+    },
+    "sky_prior": {
+      "gpu_wh": 0.38475633558260003,
+      "total_estimated_wh": 0.5398910663124525,
+      "elapsed_seconds": 49.59347636919996
+    },
+    "random_matched": {
+      "gpu_wh": 0.3824597226342,
+      "total_estimated_wh": 0.5371383792637389,
+      "elapsed_seconds": 49.176021407899995
+    },
+    "no_sky": {
+      "gpu_wh": 0.13574141414859983,
+      "total_estimated_wh": 0.18552138522822245,
+      "elapsed_seconds": 14.810678433799989
+    }
+  },
+  "elapsed_min_by_arm": {
+    "flat": 50.813796305000096,
+    "sky_prior": 49.198868711999694,
+    "random_matched": 48.72789865499999,
+    "no_sky": 14.666509168999937
+  },
+  "candidate_reduction": 0.6666666666666667,
+  "limitations": [
+    "Synthetic gold derives from season convention; no cultural validation.",
+    "GPU microbenchmark of deterministic rule, not energy saving for a neural AI model.",
+    "CodeCarbon estimated energy; resident batch excludes setup and transfer. Short intervals invalidate energy gate."
+  ]
+}
