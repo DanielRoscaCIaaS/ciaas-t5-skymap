@@ -1,8 +1,8 @@
 {
-  "status": "EXPLORATORY_SYNTHETIC_PHYSICAL_GPU_RUN_COMPLETED_CSV_VALUE_AUDIT_80_OF_80_ARCHIVE_HASH_PENDING",
+  "status": "EXPLORATORY_SYNTHETIC_PHYSICAL_GPU_RUN_COMPLETED_ORIGINAL_ARCHIVE_AUDITED",
   "source": "https://www.kaggle.com/code/ciaasi/ciaas-t5-v7-gpu-paired-energy?scriptVersionId=383908021",
   "source_file": "v7_gpu_results/summary.json",
-  "source_access": "Original Kaggle job private at inspection; contents of all 80 individual CodeCarbon CSV output previews were compared with corresponding summary.json entries by arm and seed. Public repository contains the transcribed energy matrix and 10 paired comparisons; not a byte-identical copy of original ZIP.",
+  "source_access": "Original Kaggle job private at inspection; complete output export retrieved and original inner ZIP preserved byte-for-byte in public GitHub repository. The archive was verified against its outer export, original summary, checkpoint, all CSVs, and the published evidence extract.",
   "frozen_commit": "109e45fc2821a8b51fea9d5ab3dfc95f1dce77e7",
   "manifest_sha256": "1db9528bb6feb364a5e7842f6058253af2754ffe8b89381ce9da2c8cb75944eb",
   "hardware": "Tesla T4; 1 visible GPU; PyTorch CUDA",
@@ -205,7 +205,7 @@
   "notebook_validation_gate": null,
   "limitations": [
     "No independent annotation or external replication; ten repeated seeds are not ten independent case sets.",
-    "All 80 CSV energy/CO2 values checked against summary via Kaggle UI; original ZIP bytes and checkpoint hash not obtained or independently verified.",
+    "Original ZIP and checkpoint hashed and verified for internal consistency against all CSVs and frozen source files. Independent replication and external Kaggle anonymous access remain outstanding.",
     "No separate parser/ranker energy instrumentation; measured workload interval excludes setup/model load.",
     "Do not conflate standalone SkyMap, T4 Optimization 2, or V3 calibrated workload ratio with this result."
   ],
@@ -219,7 +219,7 @@
     "missing": 0,
     "duplicates": 0,
     "metric_checks": "GPU and total kWh × 1000 = summary Wh, plus CO2 matched in original preview comparison. tolerance 1e-12 Wh, 1e-14 kg.",
-    "archive_sha256_verified": false,
+    "archive_sha256_verified": true,
     "aggregate_wh_by_arm": {
       "flat": {
         "gpu_wh": 0.1156071758189999,
@@ -288,5 +288,33 @@
       "clusters": 10
     },
     "note": "Descriptive bootstrap on synthetic scenario clusters; not independent external validation"
+  },
+  "original_archive_audit": {
+    "file": "T5_STARMAP_V7_GPU_ORIGINAL.zip",
+    "sha256": "811517860f35d5d7f11618729c387fa3647c25ec5d7d709cc659c8ece8d69084",
+    "bytes": 237029,
+    "export_sha256": "a604c5440f5366cba47d95171de72505d815cac91d658fab7f9cef1b8ca35b58",
+    "checkpoint_sha256": "abf9ffd8676a0e57e5b1e3807a4e68592284b3dcc7255e396b32774075419260",
+    "summary_sha256": "44ecb5a5c8dafc59c1db1b6c74ab4857a1ee4c189df74e4ce3f76c66bb210e9b",
+    "manifest_sha256": "1db9528bb6feb364a5e7842f6058253af2754ffe8b89381ce9da2c8cb75944eb",
+    "archive_crc_ok": true,
+    "all_inner_members_match_outer_export": true,
+    "archive_members": 83,
+    "original_csv_count": 80,
+    "checkpoint_rows": 8000,
+    "unique_rankings": 8000,
+    "unique_arm_seed_pairs": 80,
+    "checkpoint_summary_energy_exact_match": true,
+    "published_csv_values_match_original": true,
+    "frozen_data_catalogue_runner_hashes_verified_at_pinned_commit": true,
+    "quality_recomputed_from_checkpoint": true,
+    "paired_energy_recomputed": true,
+    "shared_errors": [
+      "contradiction-01",
+      "negated_food-08",
+      "terrain-03"
+    ],
+    "kaggle_anonymous_access_verified": false,
+    "independent_replication": false
   }
 }
