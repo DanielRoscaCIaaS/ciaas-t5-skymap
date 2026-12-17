@@ -1,0 +1,545 @@
+{
+  "manifest": {
+    "status": "EXPLORATORY_SYNTHETIC_GPU_MICROBENCHMARK",
+    "data_sha256": "99b4ce189052f92b9d0c3acbebba2d029ad817fdc7bd4eb2dae02c152587b1f1",
+    "runner_sha256": "b48a2c3a0ddbd56990f0fc963f92c8849641c5722dd46878419630560e4da0fd",
+    "gpu": "Tesla T4",
+    "visible_gpu_count": 1,
+    "torch": "2.11.0+cu130",
+    "repetitions": 52138,
+    "warmup_flat_2000_seconds": 0.5753966590000061,
+    "arms": [
+      "flat",
+      "sky_prior",
+      "random_matched",
+      "no_sky"
+    ],
+    "seeds": [
+      42,
+      137,
+      314,
+      2025,
+      8675309,
+      73,
+      2718,
+      4096,
+      65537,
+      104729
+    ],
+    "distinct_cases": 50,
+    "model": "deterministic CUDA tensor implementation of original standalone season rule; no cross-encoder",
+    "scope": "resident 50-case batch; rule computation, candidate selection, ranking, synchronization; excludes setup, gold checks, data loading and host-device transfers; no artificial model workload",
+    "T3_used": false,
+    "T4_used": false,
+    "independent_validation": false
+  },
+  "quality": {
+    "flat": {
+      "top1": 1,
+      "mrr": 1,
+      "retention": 1,
+      "candidates": 3
+    },
+    "sky_prior": {
+      "top1": 1,
+      "mrr": 1,
+      "retention": 1,
+      "candidates": 1
+    },
+    "random_matched": {
+      "top1": 0.294,
+      "mrr": 0.294,
+      "retention": 0.294,
+      "candidates": 1
+    },
+    "no_sky": {
+      "top1": 0.2,
+      "mrr": 0.5333333333333333,
+      "retention": 1,
+      "candidates": 3
+    }
+  },
+  "paired_reductions": {
+    "gpu_wh": {
+      "mean": 0.0636017377477286,
+      "bootstrap95": [
+        0.057061417199100316,
+        0.07076508596251121
+      ],
+      "pairs": [
+        0.0812125337607863,
+        0.06306987343904957,
+        0.06693298406461301,
+        0.0509161178232993,
+        0.08171616316777441,
+        0.0712165273888985,
+        0.05210974284679992,
+        0.05875965068260158,
+        0.05754282477906569,
+        0.052540959524397746
+      ]
+    },
+    "total_estimated_wh": {
+      "mean": 0.07562274187698671,
+      "bootstrap95": [
+        0.06826311430223345,
+        0.0822938743858567
+      ],
+      "pairs": [
+        0.069945897657546,
+        0.08152759296333656,
+        0.09239591955899407,
+        0.06922712920452878,
+        0.0743300013635999,
+        0.09063154731772483,
+        0.07450739678495466,
+        0.07975297147308513,
+        0.0506025145750415,
+        0.07330644787105567
+      ]
+    },
+    "elapsed_seconds": {
+      "mean": 0.04935336429627453,
+      "bootstrap95": [
+        0.04414963880525805,
+        0.05437509564891106
+      ],
+      "pairs": [
+        0.05503842393689762,
+        0.04585799122798617,
+        0.0593276866273571,
+        0.03439023721265533,
+        0.06241452220810395,
+        0.0541877243301937,
+        0.04167762792963703,
+        0.04895310149403298,
+        0.05080310813742972,
+        0.04088321985845167
+      ]
+    }
+  },
+  "energy": [
+    {
+      "arm": "random_matched",
+      "seed": 42,
+      "gpu_wh": 0.1142487025100001,
+      "total_estimated_wh": 0.1623817486183909,
+      "elapsed_seconds": 14.548570830000017,
+      "co2_kg": 0.000035486006704519066,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    },
+    {
+      "arm": "sky_prior",
+      "seed": 42,
+      "gpu_wh": 0.1162292596500001,
+      "total_estimated_wh": 0.16594470533285377,
+      "elapsed_seconds": 14.807952915000016,
+      "co2_kg": 0.00003626463550321783,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    },
+    {
+      "arm": "no_sky",
+      "seed": 42,
+      "gpu_wh": 0.04240225614400009,
+      "total_estimated_wh": 0.06609431872883803,
+      "elapsed_seconds": 4.434352605999976,
+      "co2_kg": 0.000014443885827674424,
+      "ranking_evaluations": 2606900,
+      "short_interval": true
+    },
+    {
+      "arm": "flat",
+      "seed": 42,
+      "gpu_wh": 0.12650287898,
+      "total_estimated_wh": 0.1784247872407658,
+      "elapsed_seconds": 15.670428608000009,
+      "co2_kg": 0.00003899196338350742,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    },
+    {
+      "arm": "random_matched",
+      "seed": 137,
+      "gpu_wh": 0.1161603707060001,
+      "total_estimated_wh": 0.16441022989715565,
+      "elapsed_seconds": 14.553303655000008,
+      "co2_kg": 0.000035929299752356625,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    },
+    {
+      "arm": "sky_prior",
+      "seed": 137,
+      "gpu_wh": 0.11739926058599985,
+      "total_estimated_wh": 0.16630770377619125,
+      "elapsed_seconds": 14.66713938800001,
+      "co2_kg": 0.000036343963169680366,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    },
+    {
+      "arm": "no_sky",
+      "seed": 137,
+      "gpu_wh": 0.043865868426000085,
+      "total_estimated_wh": 0.06698618416787662,
+      "elapsed_seconds": 4.412653906000003,
+      "co2_kg": 0.000014638789154055203,
+      "ranking_evaluations": 2606900,
+      "short_interval": true
+    },
+    {
+      "arm": "flat",
+      "seed": 137,
+      "gpu_wh": 0.125302044686,
+      "total_estimated_wh": 0.18106989660447426,
+      "elapsed_seconds": 15.37207171800003,
+      "co2_kg": 0.0000395700109129458,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    },
+    {
+      "arm": "random_matched",
+      "seed": 314,
+      "gpu_wh": 0.11724898268800012,
+      "total_estimated_wh": 0.16562457928508476,
+      "elapsed_seconds": 14.579749493999998,
+      "co2_kg": 0.0000361946769322942,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    },
+    {
+      "arm": "flat",
+      "seed": 314,
+      "gpu_wh": 0.12725010180000004,
+      "total_estimated_wh": 0.1840548569505089,
+      "elapsed_seconds": 15.483697043000006,
+      "co2_kg": 0.000040222327591103016,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    },
+    {
+      "arm": "no_sky",
+      "seed": 314,
+      "gpu_wh": 0.04336003468799997,
+      "total_estimated_wh": 0.06731851016018242,
+      "elapsed_seconds": 4.4719598290000135,
+      "co2_kg": 0.000014711413833191797,
+      "ranking_evaluations": 2606900,
+      "short_interval": true
+    },
+    {
+      "arm": "sky_prior",
+      "seed": 314,
+      "gpu_wh": 0.11873287276400026,
+      "total_estimated_wh": 0.16704893919326752,
+      "elapsed_seconds": 14.565085116999967,
+      "co2_kg": 0.00003650594864651996,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    },
+    {
+      "arm": "no_sky",
+      "seed": 2025,
+      "gpu_wh": 0.043283645737999824,
+      "total_estimated_wh": 0.0669443598836304,
+      "elapsed_seconds": 4.419718140000043,
+      "co2_kg": 0.000014629649106951381,
+      "ranking_evaluations": 2606900,
+      "short_interval": true
+    },
+    {
+      "arm": "sky_prior",
+      "seed": 2025,
+      "gpu_wh": 0.11896565072800008,
+      "total_estimated_wh": 0.16770899000541284,
+      "elapsed_seconds": 14.642508490000012,
+      "co2_kg": 0.00003665019249008242,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    },
+    {
+      "arm": "random_matched",
+      "seed": 2025,
+      "gpu_wh": 0.1184487058700002,
+      "total_estimated_wh": 0.17239786453872918,
+      "elapsed_seconds": 14.503676555000027,
+      "co2_kg": 0.000037674873124092224,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    },
+    {
+      "arm": "flat",
+      "seed": 2025,
+      "gpu_wh": 0.12534787805599992,
+      "total_estimated_wh": 0.18018250774980457,
+      "elapsed_seconds": 15.16400212000002,
+      "co2_kg": 0.000039376085874483946,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    },
+    {
+      "arm": "random_matched",
+      "seed": 8675309,
+      "gpu_wh": 0.11943870666199967,
+      "total_estimated_wh": 0.16820283141154332,
+      "elapsed_seconds": 14.634254930999987,
+      "co2_kg": 0.000036758113851922786,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    },
+    {
+      "arm": "sky_prior",
+      "seed": 8675309,
+      "gpu_wh": 0.1195606512039999,
+      "total_estimated_wh": 0.16859366701410447,
+      "elapsed_seconds": 14.686898252000049,
+      "co2_kg": 0.00003684352489676529,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    },
+    {
+      "arm": "flat",
+      "seed": 8675309,
+      "gpu_wh": 0.13020010415999966,
+      "total_estimated_wh": 0.1821315017905506,
+      "elapsed_seconds": 15.664596561999986,
+      "co2_kg": 0.00003980200822219506,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    },
+    {
+      "arm": "no_sky",
+      "seed": 8675309,
+      "gpu_wh": 0.04380281282000001,
+      "total_estimated_wh": 0.06706119577173608,
+      "elapsed_seconds": 4.419575308999981,
+      "co2_kg": 0.000014655181773916251,
+      "ranking_evaluations": 2606900,
+      "short_interval": true
+    },
+    {
+      "arm": "no_sky",
+      "seed": 73,
+      "gpu_wh": 0.04376336834400031,
+      "total_estimated_wh": 0.06674178203326157,
+      "elapsed_seconds": 4.384717740000042,
+      "co2_kg": 0.000014585378867115073,
+      "ranking_evaluations": 2606900,
+      "short_interval": true
+    },
+    {
+      "arm": "sky_prior",
+      "seed": 73,
+      "gpu_wh": 0.11932426212599981,
+      "total_estimated_wh": 0.16777633667423425,
+      "elapsed_seconds": 14.59411799299994,
+      "co2_kg": 0.00003666491005755326,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    },
+    {
+      "arm": "flat",
+      "seed": 73,
+      "gpu_wh": 0.12847371389000053,
+      "total_estimated_wh": 0.18449764358919732,
+      "elapsed_seconds": 15.430248019000032,
+      "co2_kg": 0.00004031909172723813,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    },
+    {
+      "arm": "random_matched",
+      "seed": 73,
+      "gpu_wh": 0.12021259616999984,
+      "total_estimated_wh": 0.16951626140324888,
+      "elapsed_seconds": 14.71886786999994,
+      "co2_kg": 0.00003704514355746631,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    },
+    {
+      "arm": "random_matched",
+      "seed": 2718,
+      "gpu_wh": 0.11960370679399987,
+      "total_estimated_wh": 0.16770269615421207,
+      "elapsed_seconds": 14.521464781000077,
+      "co2_kg": 0.000036648817066749395,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    },
+    {
+      "arm": "no_sky",
+      "seed": 2718,
+      "gpu_wh": 0.044665313510000235,
+      "total_estimated_wh": 0.06851340684772937,
+      "elapsed_seconds": 4.445126753000068,
+      "co2_kg": 0.000014972539927880844,
+      "ranking_evaluations": 2606900,
+      "short_interval": true
+    },
+    {
+      "arm": "flat",
+      "seed": 2718,
+      "gpu_wh": 0.12884676974400047,
+      "total_estimated_wh": 0.18554684526730345,
+      "elapsed_seconds": 15.429194509000013,
+      "co2_kg": 0.000040548378442650744,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    },
+    {
+      "arm": "sky_prior",
+      "seed": 2718,
+      "gpu_wh": 0.12213259770599977,
+      "total_estimated_wh": 0.1717222328447759,
+      "elapsed_seconds": 14.786142280999911,
+      "co2_kg": 0.000037527224321037665,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    },
+    {
+      "arm": "no_sky",
+      "seed": 4096,
+      "gpu_wh": 0.04490503592400035,
+      "total_estimated_wh": 0.06834307563701879,
+      "elapsed_seconds": 4.467613262999976,
+      "co2_kg": 0.000014935316689821809,
+      "ranking_evaluations": 2606900,
+      "short_interval": true
+    },
+    {
+      "arm": "sky_prior",
+      "seed": 4096,
+      "gpu_wh": 0.12086398558000012,
+      "total_estimated_wh": 0.16938919471137998,
+      "elapsed_seconds": 14.617543058000024,
+      "co2_kg": 0.00003701737510739144,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    },
+    {
+      "arm": "random_matched",
+      "seed": 4096,
+      "gpu_wh": 0.1215453750139997,
+      "total_estimated_wh": 0.17092990303219616,
+      "elapsed_seconds": 14.748471948999963,
+      "co2_kg": 0.0000373540729583961,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    },
+    {
+      "arm": "flat",
+      "seed": 4096,
+      "gpu_wh": 0.12840926939399963,
+      "total_estimated_wh": 0.18406926559983539,
+      "elapsed_seconds": 15.369949769000073,
+      "co2_kg": 0.0000402254763774103,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    },
+    {
+      "arm": "sky_prior",
+      "seed": 65537,
+      "gpu_wh": 0.12249204243800024,
+      "total_estimated_wh": 0.17207780177863508,
+      "elapsed_seconds": 14.774772130999963,
+      "co2_kg": 0.00003760492838370605,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    },
+    {
+      "arm": "flat",
+      "seed": 65537,
+      "gpu_wh": 0.12997093731000053,
+      "total_estimated_wh": 0.18124948129772175,
+      "elapsed_seconds": 15.565550475000009,
+      "co2_kg": 0.000039609256355754685,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    },
+    {
+      "arm": "random_matched",
+      "seed": 65537,
+      "gpu_wh": 0.12093565230399984,
+      "total_estimated_wh": 0.16958382834589936,
+      "elapsed_seconds": 14.6189114660001,
+      "co2_kg": 0.00003705990926235802,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    },
+    {
+      "arm": "no_sky",
+      "seed": 65537,
+      "gpu_wh": 0.04396503517199984,
+      "total_estimated_wh": 0.06745624457137031,
+      "elapsed_seconds": 4.403644663000023,
+      "co2_kg": 0.000014741513547478917,
+      "ranking_evaluations": 2606900,
+      "short_interval": true
+    },
+    {
+      "arm": "flat",
+      "seed": 104729,
+      "gpu_wh": 0.12858232508800027,
+      "total_estimated_wh": 0.1847521853599832,
+      "elapsed_seconds": 15.38172991700003,
+      "co2_kg": 0.000040374717874028285,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    },
+    {
+      "arm": "no_sky",
+      "seed": 104729,
+      "gpu_wh": 0.04415809088200058,
+      "total_estimated_wh": 0.0669884890300372,
+      "elapsed_seconds": 4.363412685999947,
+      "co2_kg": 0.000014639292845848026,
+      "ranking_evaluations": 2606900,
+      "short_interval": true
+    },
+    {
+      "arm": "random_matched",
+      "seed": 104729,
+      "gpu_wh": 0.1203250962600001,
+      "total_estimated_wh": 0.16843288372719709,
+      "elapsed_seconds": 14.541958616999977,
+      "co2_kg": 0.000036808388209017345,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    },
+    {
+      "arm": "sky_prior",
+      "seed": 104729,
+      "gpu_wh": 0.1218264863499987,
+      "total_estimated_wh": 0.17120865891482798,
+      "elapsed_seconds": 14.752875270999994,
+      "co2_kg": 0.00003741499072288725,
+      "ranking_evaluations": 2606900,
+      "short_interval": false
+    }
+  ],
+  "short_interval_count": 10,
+  "energy_gate": false,
+  "validation_gate": null,
+  "limitations": [
+    "Synthetic gold derives from season convention; no cultural validation.",
+    "GPU microbenchmark of deterministic rule, not energy saving for a neural AI model.",
+    "CodeCarbon estimated energy; resident batch excludes setup and transfer. Short intervals invalidate energy gate."
+  ],
+  "source_audit": {
+    "original_zip_sha256": "33964bd03cc63d18fe2e44ab18240ef3de00ff7c49e9e10afd7447992eab5241",
+    "original_zip_bytes": 41932,
+    "checkpoint_sha256": "68d6a526789134848ec15c70a43b128e3dfd4dcd578dadfe6098ed2189dbcbc3",
+    "zip_members_verified": 43,
+    "csv_energy_rows_verified": 40,
+    "unique_rankings_verified": 2000,
+    "archive_members_match_outer_export": true,
+    "quality_and_paired_bootstrap_recomputed": true,
+    "notebook_version_id": 383974457,
+    "status": "INTERNAL_SOURCE_AUDIT_GATE_FAILED_DURATION",
+    "followup": "V2 duration only correction; no changes to quality or gate.",
+    "runner_and_dataset_sha256_match_repository": true
+  }
+}
